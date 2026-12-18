@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>PATCHCRAFT 官网可视化维护后台</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-[#f5f8fc] text-slate-800 antialiased min-h-screen py-10 px-4">
+  <!-- 管理员登录遮罩层 -->
+  <div id="login-gate" class="fixed inset-0 z-50 bg-[#f5f8fc] flex items-center justify-center p-4">
+    <div class="bg-white rounded-3xl p-8 max-w-sm w-full border border-slate-200 shadow-lg">
+      <div class="w-11 h-11 rounded-2xl bg-[#1d63b8] text-white font-extrabold flex items-center justify-center text-lg mb-4">PC</div>
+      <h1 class="text-xl font-extrabold text-slate-900">PATCHCRAFT 维护后台登录</h1>
+      <p class="text-xs text-slate-500 mt-1 mb-6">请输入管理员账号与密码进入可视化维护后台</p>
+      <form onsubmit="handleAdminLogin(event)" class="space-y-4">
+        <div>
+          <label class="block text-xs font-bold text-slate-500 mb-1">管理员账号</label>
+          <input id="login-user" type="text" required autocomplete="username" placeholder="请输入账号"
+            class="w-full border border-slate-200 rounded-xl px-3.5 py-2.5 text-sm focus:outline-none focus:border-[#1d63b8]" />
+        </div>
+        <div>
+          <label class="block text-xs font-bold text-slate-500 mb-1">登录密码</label>
+          <input id="login-pass" type="password" required autocomplete="current-password" placeholder="请输入密码"
+            class="w-full border border-slate-200 rounded-xl px-3.5 py-2.5 text-sm focus:outline-none focus:border-[#1d63b8]" />
+        </div>
+        <div id="login-error" class="text-xs font-semibold text-red-500 hidden">账号或密码错误，请重试。</div>
+        <button type="submit" class="w-full bg-[#1d63b8] hover:bg-[#154d92] text-white font-bold py-3 rounded-full text-sm transition">
+          登录后台
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <div id="admin-app" class="hidden max-w-4xl mx-auto space-y-6">
+    <div class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-xs flex flex-wrap items-center justify-between gap-4">
+      <div>
+        <span class="inline-block bg-[#1d63b8]/10 text-[#1d63b8] text-xs font-bold px-3 py-1 rounded-full mb-2">可视化内容维护后台</span>
+        <h1 class="text-2xl font-extrabold text-slate-900">PATCHCRAFT 独立站内容管理</h1>
+        <p class="text-sm text-slate-500 mt-1">无需懂代码，修改联系方式、首屏轮播图后可下载配置文件或通过 GitHub 一键发布上线。</p>
+      </div>
+      <div class="flex items-center gap-2">
+        <a href="./index.html" class="bg-slate-100 hover:bg-slate-200 text-slate-800 text-xs font-bold px-4 py-2.5 rounded-full">返回官网预览</a>
+        <button onclick="handleAdminLogout()" class="bg-red-50 hover:bg-red-100 text-red-600 text-xs font-bold px-4 py-2.5 rounded-full">退出登录</button>
+      </div>
+    </div>
+
+    <!-- 基础联系方式 -->
+    <div class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-xs space-y-4">
+      <h2 class="text-lg font-extrabold text-slate-900">1. 基础品牌与联系方式</h2>
+      <div class="grid sm:grid-cols-2 gap-4">
+        <div>
+          <label class="block text-xs font-bold text-slate-500 mb-1">品牌名称</label>
+          <input id="cfg-brand" type="text" class="w-full border border-slate-200 rounded-xl px-3.5 py-2.5 text-sm" />
+        </div>
+        <div>
+          <label class="block text-xs font-bold text-slate-500 mb-1">WhatsApp 号码（纯数字带区号）</label>
+          <input id="cfg-wa" type="text" class="w-full border border-slate-200 rounded-xl px-3.5 py-2.5 text-sm" />
+        </div>
+        <div>
+          <label class="block text-xs font-bold text-slate-500 mb-1">联系邮箱</label>
+          <input id="cfg-email" type="email" class="w-full border border-slate-200 rounded-xl px-3.5 py-2.5 text-sm" />
+        </div>
+        <div>
+          <label class="block text-xs font-bold text-slate-500 mb-1">工厂/公司地址</label>
+          <input id="cfg-addr" type="text" class="w-full border border-slate-200 rounded-xl px-3.5 py-2.5 text-sm" />
+        </div>
+      </div>
+    </div>
+
+    <!-- 轮播 Banner 图片 -->
+    <div class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-xs space-y-4">
+      <h2 class="text-lg font-extrabold text-slate-900">2. 首屏 3 屏高清轮播大图</h2>
+      <div id="hero-editor" class="space-y-4"></div>
+    </div>
+
+    <!-- 现货产品发布与管理 -->
+    <div class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-xs space-y-5">
+      <div class="flex flex-wrap items-center justify-between gap-3">
+        <div>
+          <h2 class="text-lg font-extrabold text-slate-900">3. 现货刺绣布贴产品管理（发布 / 编辑 / 删除）</h2>
+          <p class="text-xs text-slate-500 mt-0.5">新增或修改后点击「保存到本地预览」可立即在前台看到效果，发布上线请点下方一键发布。</p>
+        </div>
+        <button onclick="saveLocalPreview()" class="bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold px-4 py-2.5 rounded-full transition">
+          保存到本地预览
+        </button>
+      </div>
+
+      <!-- 新增产品表单 -->
+      <form onsubmit="addNewProduct(event)" class="bg-[#f5f8fc] border border-slate-200 rounded-2xl p-4 space-y-3">
+        <div class="text-xs font-extrabold text-[#1d63b8] uppercase tracking-wider">+ 发布新产品</div>
+        <div class="grid sm:grid-cols-3 gap-3">
+          <input id="np-title" required type="text" placeholder="产品英文标题（如 Vintage Eagle Patch）" class="bg-white border border-slate-200 rounded-xl px-3 py-2 text-sm sm:col-span-2" />
+          <select id="np-cat" class="bg-white border border-slate-200 rounded-xl px-3 py-2 text-sm">
+            <option value="sports">Sports</option>
+            <option value="movies">Movies &amp; TV</option>
+            <option value="music">Music</option>
+            <option value="pop-culture">Pop Culture</option>
+            <option value="travel">Travel</option>
+          </select>
+        </div>
+        <div class="grid sm:grid-cols-4 gap-3">
+          <input id="np-price" required type="number" step="0.01" min="1" placeholder="售价 USD（如 8.99）" class="bg-white border border-slate-200 rounded-xl px-3 py-2 text-sm" />
+          <input id="np-size" type="text" value='3.0" W x 3.0" H' placeholder="尺寸（如 3.0&quot; x 3.0&quot;）" class="bg-white border border-slate-200 rounded-xl px-3 py-2 text-sm" />
+          <input id="np-badge" type="text" placeholder="角标（如 New / Hot）" class="bg-white border border-slate-200 rounded-xl px-3 py-2 text-sm" />
+          <input id="np-image" type="url" placeholder="产品图片 URL（选填）" class="bg-white border border-slate-200 rounded-xl px-3 py-2 text-sm" />
+        </div>
+        <div class="flex flex-wrap items-center justify-between gap-3">
+          <input id="np-desc" type="text" placeholder="产品简介（材质、背胶、适用场景）" class="flex-1 bg-white border border-slate-200 rounded-xl px-3 py-2 text-sm" />
+          <button type="submit" class="bg-[#1d63b8] hover:bg-[#154d92] text-white font-bold px-5 py-2.5 rounded-full text-xs transition">
+            + 添加到产品列表
+          </button>
+        </div>
+      </form>
+
+      <!-- 现有产品列表 -->
+      <div id="product-list" class="space-y-2.5"></div>
+    </div>
+
+    <!-- 发布与导出 -->
+    <div class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-xs space-y-4">
+      <h2 class="text-lg font-extrabold text-slate-900">4. 一键发布到 GitHub Pages 或下载配置</h2>
+      <div class="grid sm:grid-cols-3 gap-3">
+        <input id="gh-repo" type="text" value="minicksolution-a11y/patchcraft-store" placeholder="仓库名 如 user/patchcraft-store" class="border border-slate-200 rounded-xl px-3.5 py-2.5 text-sm" />
+        <input id="gh-branch" type="text" value="main" placeholder="分支名 (main)" class="border border-slate-200 rounded-xl px-3.5 py-2.5 text-sm" />
+        <input id="gh-token" type="password" placeholder="GitHub Personal Access Token" class="border border-slate-200 rounded-xl px-3.5 py-2.5 text-sm" />
+      </div>
+      <div class="flex flex-wrap gap-3 pt-2">
+        <button onclick="publishToGithub()" class="bg-[#1d63b8] hover:bg-[#154d92] text-white font-bold px-6 py-3 rounded-full text-sm transition">一键发布到 GitHub（约1分钟生效）</button>
+        <button onclick="downloadConfig()" class="bg-[#f08a24] hover:bg-[#dc7917] text-white font-bold px-6 py-3 rounded-full text-sm transition">下载更新后的 data.js</button>
+      </div>
+      <div id="status-msg" class="text-xs font-semibold text-slate-500"></div>
+    </div>
+  </div>
+
+  <script src="./data.js"></script>
+  <script>
+    const ADMIN_USER = "admin";
+    const ADMIN_PASS = "patch2026";
+
+    function checkAdminAuth() {
+      const authed = sessionStorage.getItem("patchcraft_admin_authed") === "1";
+      document.getElementById("login-gate").classList.toggle("hidden", authed);
+      document.getElementById("admin-app").classList.toggle("hidden", !authed);
+    }
+
+    function handleAdminLogin(e) {
+      e.preventDefault();
+      const u = document.getElementById("login-user").value.trim();
+      const p = document.getElementById("login-pass").value;
+      if (u === ADMIN_USER && p === ADMIN_PASS) {
+        sessionStorage.setItem("patchcraft_admin_authed", "1");
+        document.getElementById("login-error").classList.add("hidden");
+        checkAdminAuth();
+      } else {
+        document.getElementById("login-error").classList.remove("hidden");
+      }
+    }
+
+    function handleAdminLogout() {
+      sessionStorage.removeItem("patchcraft_admin_authed");
+      document.getElementById("login-pass").value = "";
+      checkAdminAuth();
+    }
+
+    checkAdminAuth();
+
+    const cfg = structuredClone(window.SITE_CONFIG);
+    const storeData = structuredClone(window.STORE_DATA);
+    const savedLocalProducts = localStorage.getItem("patchcraft_local_products");
+    if (savedLocalProducts) {
+      try { storeData.products = JSON.parse(savedLocalProducts); } catch (_) {}
+    }
+
+    document.getElementById("cfg-brand").value = cfg.brandName;
+    document.getElementById("cfg-wa").value = cfg.whatsappNumber;
+    document.getElementById("cfg-email").value = cfg.email;
+    document.getElementById("cfg-addr").value = cfg.address;
+
+    function renderHeroEditor() {
+      document.getElementById("hero-editor").innerHTML = cfg.heroSlides.map((s, i) => `
+        <div class="grid sm:grid-cols-12 gap-4 items-center p-3.5 rounded-2xl bg-[#f5f8fc] border border-slate-200">
+          <img src="${s.image}" class="sm:col-span-3 w-full h-24 object-cover rounded-xl bg-slate-200" />
+          <div class="sm:col-span-9">
+            <label class="block text-xs font-bold text-slate-500 mb-1">第 ${i + 1} 屏背景图片 URL</label>
+            <input type="url" value="${s.image}" onchange="cfg.heroSlides[${i}].image=this.value; renderHeroEditor();"
+              class="w-full bg-white border border-slate-200 rounded-xl px-3 py-2 text-xs" />
+          </div>
+        </div>
+      `).join("");
+    }
+    renderHeroEditor();
+
+    function renderProductList() {
+      document.getElementById("product-list").innerHTML = storeData.products.map((p, idx) => `
+        <div class="flex flex-wrap sm:flex-nowrap items-center gap-3 p-3 rounded-2xl border border-slate-200 bg-white">
+          <img src="${p.image}" class="w-14 h-14 rounded-xl object-cover bg-slate-100 shrink-0" />
+          <div class="flex-1 min-w-0">
+            <div class="font-bold text-sm text-slate-900 truncate">${p.title}</div>
+            <div class="text-xs text-slate-500">${p.category} · $${Number(p.price).toFixed(2)} · ${p.size}</div>
+          </div>
+          <button onclick="deleteProduct(${idx})" class="bg-red-50 hover:bg-red-100 text-red-600 text-xs font-bold px-3 py-1.5 rounded-full">删除</button>
+        </div>
+      `).join("");
+    }
+    renderProductList();
+
+    function addNewProduct(e) {
+      e.preventDefault();
+      const newItem = {
+        id: "pc-" + Date.now().toString().slice(-4),
+        title: document.getElementById("np-title").value.trim(),
+        category: document.getElementById("np-cat").value,
+        price: parseFloat(document.getElementById("np-price").value) || 8.99,
+        compareAt: null,
+        size: document.getElementById("np-size").value.trim() || '3.0" W x 3.0" H',
+        backing: "Iron-On (Heat Seal)",
+        rating: 5.0,
+        reviews: 1,
+        badge: document.getElementById("np-badge").value.trim() || "New",
+        accent: "#1d63b8",
+        stitchLabel: "NEW DROP",
+        image: document.getElementById("np-image").value.trim() || "https://images.unsplash.com/photo-1620799140408-edc6dcb6d633?auto=format&fit=crop&w=600&q=80",
+        description: document.getElementById("np-desc").value.trim() || "High-density 100% embroidered iron-on patch with 30-second heat-seal backing."
+      };
+      storeData.products.unshift(newItem);
+      saveLocalPreview();
+      renderProductList();
+      e.target.reset();
+    }
+
+    function deleteProduct(idx) {
+      storeData.products.splice(idx, 1);
+      saveLocalPreview();
+      renderProductList();
+    }
+
+    function saveLocalPreview() {
+      localStorage.setItem("patchcraft_local_products", JSON.stringify(storeData.products));
+      document.getElementById("status-msg").textContent = "已保存到本地预览！点击右上角「返回官网预览」即可立即看到最新产品。";
+    }
+
+    function buildDataJs() {
+      cfg.brandName = document.getElementById("cfg-brand").value.trim();
+      cfg.whatsappNumber = document.getElementById("cfg-wa").value.trim();
+      cfg.email = document.getElementById("cfg-email").value.trim();
+      cfg.address = document.getElementById("cfg-addr").value.trim();
+      return `window.SITE_CONFIG = ${JSON.stringify(cfg, null, 2)};\n\nwindow.I18N = ${JSON.stringify(window.I18N, null, 2)};\n\nwindow.STORE_DATA = ${JSON.stringify(storeData, null, 2)};\n`;
+    }
+
+    function downloadConfig() {
+      const blob = new Blob([buildDataJs()], { type: "application/javascript" });
+      const a = document.createElement("a");
+      a.href = URL.createObjectURL(blob);
+      a.download = "data.js";
+      a.click();
+      document.getElementById("status-msg").textContent = "已生成并下载新版 data.js，替换仓库内文件即可生效。";
+    }
+
+    async function publishToGithub() {
+      const repo = document.getElementById("gh-repo").value.trim();
+      const branch = document.getElementById("gh-branch").value.trim() || "main";
+      const token = document.getElementById("gh-token").value.trim();
+      const status = document.getElementById("status-msg");
+      if (!repo || !token) { status.textContent = "请先填写 GitHub 仓库名与 Token。"; return; }
+      status.textContent = "正在推送更新到 GitHub...";
+      try {
+        const apiUrl = `https://api.github.com/repos/${repo}/contents/data.js`;
+        const getRes = await fetch(apiUrl, { headers: { Authorization: `Bearer ${token}` } });
+        const existing = getRes.ok ? await getRes.json() : {};
+        const content = btoa(unescape(encodeURIComponent(buildDataJs())));
+        const putRes = await fetch(apiUrl, {
+          method: "PUT",
+          headers: { Authorization: `Bearer ${token}`, "Content-Type": "application/json" },
+          body: JSON.stringify({ message: "Update site config via admin.html", content, branch, sha: existing.sha })
+        });
+        status.textContent = putRes.ok ? "发布成功！GitHub Pages 将在 1 分钟内生效。" : `发布失败：${putRes.status}`;
+      } catch (e) {
+        status.textContent = `发布出错：${e.message}`;
+      }
+    }
+  </script>
+</body>
+</html>
