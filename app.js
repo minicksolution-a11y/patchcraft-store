@@ -405,7 +405,7 @@ function renderHome() {
             class="group relative h-56 sm:h-64 rounded-2xl overflow-hidden text-left shadow-xs hover:shadow-xl transition bg-slate-900">
             <img src="${esc(cat.image)}" alt="${esc(cat.title)}" loading="lazy"
               class="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-108" />
-            <div class="absolute inset-0 bg-gradient-to-t from-slate-900/88 via-slate-900/25 to-slate-900/10"></div>
+            <div class="absolute inset-0 bg-gradient-to-t from-slate-950/92 via-slate-900/35 to-transparent"></div>
             <span class="absolute top-3 left-3 bg-white/95 text-[#1d63b8] text-[10px] font-extrabold uppercase tracking-wider px-2.5 py-0.5 rounded-full shadow-xs">
               ${counts[cat.id] || 0} SKUs
             </span>
