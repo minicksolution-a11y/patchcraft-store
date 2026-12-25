@@ -338,70 +338,70 @@ window.STORE_DATA = {
       "code": "01",
       "title": "Festive & Holiday",
       "subtitle": "Christmas, Halloween, Easter & Seasonal",
-      "image": "./assets/products/xy-0059_denim.webp"
+      "image": "./assets/categories/festive-holiday.webp"
     },
     {
       "id": "culture-statement",
       "code": "02",
       "title": "Culture & Statement",
       "subtitle": "City Badges, Retro Icons & Bold Statements",
-      "image": "./assets/products/xy-n778_denim.webp"
+      "image": "./assets/categories/culture-statement.webp"
     },
     {
       "id": "letters-personalisation",
       "code": "03",
       "title": "Letters & Personalisation",
       "subtitle": "A–Z Varsity, Chenille & Gothic Alphabets",
-      "image": "./assets/products/xy-0337_denim.webp"
+      "image": "./assets/categories/letters-personalisation.webp"
     },
     {
       "id": "sports-team",
       "code": "04",
       "title": "Sports & Team",
       "subtitle": "Baseball, Basketball, Football & Varsity",
-      "image": "./assets/products/xy-n966_denim.webp"
+      "image": "./assets/categories/sports-team.webp"
     },
     {
       "id": "rhinestone-special",
       "code": "05",
       "title": "Rhinestone & Special Craft",
       "subtitle": "Bling Stars, Sequins & Gold-Edge Plush",
-      "image": "./assets/products/xy-0446_denim.webp"
+      "image": "./assets/categories/rhinestone-special.webp"
     },
     {
       "id": "animals-nature-life",
       "code": "06",
       "title": "Animals, Nature & Life",
       "subtitle": "Florals, Travel, Boho & Cute Critters",
-      "image": "./assets/products/xy-0603_denim.webp"
+      "image": "./assets/categories/animals-nature-life.webp"
     },
     {
       "id": "western-cowgirl",
       "code": "07",
       "title": "Western & Cowgirl",
       "subtitle": "Boots, Hats, Longhorns & Rodeo Badges",
-      "image": "./assets/products/xy-n1052_denim.webp"
+      "image": "./assets/categories/western-cowgirl.webp"
     },
     {
       "id": "funny-slogans",
       "code": "08",
       "title": "Funny Slogans",
       "subtitle": "Witty Quotes, Humor & Everyday Moods",
-      "image": "./assets/products/xy-0721_denim.webp"
+      "image": "./assets/categories/funny-slogans.webp"
     },
     {
       "id": "faith-quotes",
       "code": "09",
       "title": "Faith & Quotes",
       "subtitle": "Inspirational Script & Uplifting Messages",
-      "image": "./assets/products/xy-n1042_denim.webp"
+      "image": "./assets/categories/faith-quotes.webp"
     },
     {
       "id": "bows-accessories",
       "code": "10",
       "title": "Bows & Accessories",
       "subtitle": "Embroidered Bows, Ribbons & Zipper Motifs",
-      "image": "./assets/products/xy-n1149_denim.webp"
+      "image": "./assets/categories/bows-accessories.webp"
     }
   ],
   "products": [
