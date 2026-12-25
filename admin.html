@@ -4,16 +4,16 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="robots" content="noindex, nofollow" />
-  <title>PATCHCRAFT 官网可视化维护后台</title>
+  <title>PATCHCRAFT 独立站商品定价与可视化维护后台</title>
   <script src="https://cdn.tailwindcss.com"></script>
 </head>
-<body class="bg-[#f5f8fc] text-slate-800 antialiased min-h-screen py-10 px-4">
+<body class="bg-[#f3f7fc] text-slate-800 antialiased min-h-screen py-8 px-4">
   <!-- 管理员登录遮罩层 -->
-  <div id="login-gate" class="fixed inset-0 z-50 bg-[#f5f8fc] flex items-center justify-center p-4">
+  <div id="login-gate" class="fixed inset-0 z-50 bg-[#f3f7fc] flex items-center justify-center p-4">
     <div class="bg-white rounded-3xl p-8 max-w-sm w-full border border-slate-200 shadow-lg">
       <div class="w-11 h-11 rounded-2xl bg-[#1d63b8] text-white font-extrabold flex items-center justify-center text-lg mb-4">PC</div>
       <h1 class="text-xl font-extrabold text-slate-900">PATCHCRAFT 维护后台登录</h1>
-      <p class="text-xs text-slate-500 mt-1 mb-6">请输入管理员账号与密码进入可视化维护后台</p>
+      <p class="text-xs text-slate-500 mt-1 mb-6">支持按系列批量填价、单个在线改价、管理产品、一键导出 Shopify CSV 及推送上线。</p>
       <form onsubmit="handleAdminLogin(event)" class="space-y-4">
         <div>
           <label class="block text-xs font-bold text-slate-500 mb-1">管理员账号</label>
@@ -26,111 +26,152 @@
             class="w-full border border-slate-200 rounded-xl px-3.5 py-2.5 text-sm focus:outline-none focus:border-[#1d63b8]" />
         </div>
         <div id="login-error" class="text-xs font-semibold text-red-500 hidden">账号或密码错误，请重试。</div>
-        <button type="submit" class="w-full bg-[#1d63b8] hover:bg-[#154d92] text-white font-bold py-3 rounded-full text-sm transition">
+        <button type="submit" class="w-full bg-[#1d63b8] hover:bg-[#14498a] text-white font-bold py-3 rounded-full text-sm transition">
           登录后台
         </button>
       </form>
     </div>
   </div>
 
-  <div id="admin-app" class="hidden max-w-4xl mx-auto space-y-6">
+  <div id="admin-app" class="hidden max-w-6xl mx-auto space-y-6">
+    <!-- Top Header -->
     <div class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-xs flex flex-wrap items-center justify-between gap-4">
       <div>
-        <span class="inline-block bg-[#1d63b8]/10 text-[#1d63b8] text-xs font-bold px-3 py-1 rounded-full mb-2">可视化内容维护后台</span>
-        <h1 class="text-2xl font-extrabold text-slate-900">PATCHCRAFT 独立站内容管理</h1>
-        <p class="text-sm text-slate-500 mt-1">无需懂代码，修改联系方式、首屏轮播图后可下载配置文件或通过 GitHub 一键发布上线。</p>
+        <span class="inline-block bg-[#1d63b8]/10 text-[#1d63b8] text-xs font-bold px-3 py-1 rounded-full mb-2">商品定价 &amp; Shopify 同步后台</span>
+        <h1 class="text-2xl font-extrabold text-slate-900">PATCHCRAFT 独立站内容与价格管理</h1>
+        <p class="text-sm text-slate-500 mt-1">支持按系列批量填价、单品在线改价与编辑、一键生成最新 Shopify 导入 CSV，并推送至 GitHub Pages 自动上线。</p>
       </div>
-      <div class="flex items-center gap-2">
-        <a href="./index.html" class="bg-slate-100 hover:bg-slate-200 text-slate-800 text-xs font-bold px-4 py-2.5 rounded-full">返回官网预览</a>
-        <button onclick="handleAdminLogout()" class="bg-red-50 hover:bg-red-100 text-red-600 text-xs font-bold px-4 py-2.5 rounded-full">退出登录</button>
-      </div>
-    </div>
-
-    <!-- 基础联系方式 -->
-    <div class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-xs space-y-4">
-      <h2 class="text-lg font-extrabold text-slate-900">1. 基础品牌与联系方式</h2>
-      <div class="grid sm:grid-cols-2 gap-4">
-        <div>
-          <label class="block text-xs font-bold text-slate-500 mb-1">品牌名称</label>
-          <input id="cfg-brand" type="text" class="w-full border border-slate-200 rounded-xl px-3.5 py-2.5 text-sm" />
-        </div>
-        <div>
-          <label class="block text-xs font-bold text-slate-500 mb-1">WhatsApp 号码（纯数字带区号）</label>
-          <input id="cfg-wa" type="text" class="w-full border border-slate-200 rounded-xl px-3.5 py-2.5 text-sm" />
-        </div>
-        <div>
-          <label class="block text-xs font-bold text-slate-500 mb-1">联系邮箱</label>
-          <input id="cfg-email" type="email" class="w-full border border-slate-200 rounded-xl px-3.5 py-2.5 text-sm" />
-        </div>
-        <div>
-          <label class="block text-xs font-bold text-slate-500 mb-1">工厂/公司地址</label>
-          <input id="cfg-addr" type="text" class="w-full border border-slate-200 rounded-xl px-3.5 py-2.5 text-sm" />
-        </div>
+      <div class="flex flex-wrap items-center gap-2">
+        <a href="./index.html" target="_blank" class="bg-slate-100 hover:bg-slate-200 text-slate-800 text-xs font-bold px-4 py-2.5 rounded-full">打开前台预览</a>
+        <button onclick="saveLocalPreview()" class="bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold px-4 py-2.5 rounded-full">保存到本地预览</button>
+        <button onclick="resetLocalPreview()" class="bg-amber-50 hover:bg-amber-100 text-amber-800 text-xs font-bold px-4 py-2.5 rounded-full">清除本地缓存</button>
+        <button onclick="handleAdminLogout()" class="bg-red-50 hover:bg-red-100 text-red-600 text-xs font-bold px-4 py-2.5 rounded-full">退出</button>
       </div>
     </div>
 
-    <!-- 轮播 Banner 图片 -->
-    <div class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-xs space-y-4">
-      <h2 class="text-lg font-extrabold text-slate-900">2. 首屏 3 屏高清轮播大图</h2>
-      <div id="hero-editor" class="space-y-4"></div>
+    <!-- 1. 品牌与联系方式 + Shopify 接口预留 -->
+    <div class="grid lg:grid-cols-2 gap-6">
+      <div class="bg-white rounded-3xl p-6 border border-slate-200 shadow-xs space-y-4">
+        <h2 class="text-lg font-extrabold text-slate-900">1. 品牌与联系方式（自动同步前台）</h2>
+        <div class="grid sm:grid-cols-2 gap-3.5">
+          <div>
+            <label class="block text-xs font-bold text-slate-500 mb-1">品牌名称</label>
+            <input id="cfg-brand" type="text" class="w-full border border-slate-200 rounded-xl px-3.5 py-2 text-sm" />
+          </div>
+          <div>
+            <label class="block text-xs font-bold text-slate-500 mb-1">WhatsApp 号码（纯数字带区号）</label>
+            <input id="cfg-wa" type="text" placeholder="如 8618257088081" class="w-full border border-slate-200 rounded-xl px-3.5 py-2 text-sm" />
+          </div>
+          <div>
+            <label class="block text-xs font-bold text-slate-500 mb-1">联系邮箱</label>
+            <input id="cfg-email" type="email" class="w-full border border-slate-200 rounded-xl px-3.5 py-2 text-sm" />
+          </div>
+          <div>
+            <label class="block text-xs font-bold text-slate-500 mb-1">工厂/公司地址</label>
+            <input id="cfg-addr" type="text" class="w-full border border-slate-200 rounded-xl px-3.5 py-2 text-sm" />
+          </div>
+        </div>
+      </div>
+
+      <div class="bg-white rounded-3xl p-6 border border-slate-200 shadow-xs space-y-4">
+        <div class="flex items-center justify-between gap-2">
+          <h2 class="text-lg font-extrabold text-slate-900">2. Shopify 收款接口配置（后期一键开启）</h2>
+          <label class="inline-flex items-center gap-2 text-xs font-bold text-slate-700 cursor-pointer">
+            <input id="cfg-shopify-enabled" type="checkbox" class="w-4 h-4 accent-[#1d63b8]" />
+            <span>启用 Shopify 结账</span>
+          </label>
+        </div>
+        <div class="grid sm:grid-cols-2 gap-3.5">
+          <div>
+            <label class="block text-xs font-bold text-slate-500 mb-1">Shopify 店铺域名</label>
+            <input id="cfg-shopify-domain" type="text" placeholder="your-store.myshopify.com" class="w-full border border-slate-200 rounded-xl px-3.5 py-2 text-sm" />
+          </div>
+          <div>
+            <label class="block text-xs font-bold text-slate-500 mb-1">Storefront Access Token（选填）</label>
+            <input id="cfg-shopify-token" type="password" placeholder="接入 Storefront API 时填写" class="w-full border border-slate-200 rounded-xl px-3.5 py-2 text-sm" />
+          </div>
+        </div>
+        <p class="text-[11px] text-slate-500">未开启或商品未填价时，前台结算自动走「WhatsApp 汇总清单询盘/人工成单」；填好价格、导入 CSV 并填上 Shopify 域名后即可切换为在线刷卡收款。</p>
+      </div>
     </div>
 
-    <!-- 现货产品发布与管理 -->
+    <!-- 3. 批量定价 + 单品定价管理 -->
     <div class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-xs space-y-5">
       <div class="flex flex-wrap items-center justify-between gap-3">
         <div>
-          <h2 class="text-lg font-extrabold text-slate-900">3. 现货刺绣布贴产品管理（发布 / 编辑 / 删除）</h2>
-          <p class="text-xs text-slate-500 mt-0.5">新增或修改后点击「保存到本地预览」可立即在前台看到效果，发布上线请点下方一键发布。</p>
+          <h2 class="text-lg font-extrabold text-slate-900">3. 商品批量定价 &amp; 单品在线管理</h2>
+          <p id="pricing-stats" class="text-xs text-slate-500 mt-0.5"></p>
         </div>
-        <button onclick="saveLocalPreview()" class="bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold px-4 py-2.5 rounded-full transition">
-          保存到本地预览
-        </button>
-      </div>
-
-      <!-- 新增产品表单 -->
-      <form onsubmit="addNewProduct(event)" class="bg-[#f5f8fc] border border-slate-200 rounded-2xl p-4 space-y-3">
-        <div class="text-xs font-extrabold text-[#1d63b8] uppercase tracking-wider">+ 发布新产品</div>
-        <div class="grid sm:grid-cols-3 gap-3">
-          <input id="np-title" required type="text" placeholder="产品英文标题（如 Vintage Eagle Patch）" class="bg-white border border-slate-200 rounded-xl px-3 py-2 text-sm sm:col-span-2" />
-          <select id="np-cat" class="bg-white border border-slate-200 rounded-xl px-3 py-2 text-sm">
-            <option value="sports">Sports</option>
-            <option value="movies">Movies &amp; TV</option>
-            <option value="music">Music</option>
-            <option value="pop-culture">Pop Culture</option>
-            <option value="travel">Travel</option>
-          </select>
-        </div>
-        <div class="grid sm:grid-cols-4 gap-3">
-          <input id="np-price" required type="number" step="0.01" min="1" placeholder="售价 USD（如 8.99）" class="bg-white border border-slate-200 rounded-xl px-3 py-2 text-sm" />
-          <input id="np-size" type="text" value='3.0" W x 3.0" H' placeholder="尺寸（如 3.0&quot; x 3.0&quot;）" class="bg-white border border-slate-200 rounded-xl px-3 py-2 text-sm" />
-          <input id="np-badge" type="text" placeholder="角标（如 New / Hot）" class="bg-white border border-slate-200 rounded-xl px-3 py-2 text-sm" />
-          <input id="np-image" type="url" placeholder="产品图片 URL（选填）" class="bg-white border border-slate-200 rounded-xl px-3 py-2 text-sm" />
-        </div>
-        <div class="flex flex-wrap items-center justify-between gap-3">
-          <input id="np-desc" type="text" placeholder="产品简介（材质、背胶、适用场景）" class="flex-1 bg-white border border-slate-200 rounded-xl px-3 py-2 text-sm" />
-          <button type="submit" class="bg-[#1d63b8] hover:bg-[#154d92] text-white font-bold px-5 py-2.5 rounded-full text-xs transition">
-            + 添加到产品列表
+        <div class="flex flex-wrap items-center gap-2">
+          <button onclick="downloadShopifyCsv()" class="bg-[#e97e1b] hover:bg-[#cf6b10] text-white text-xs font-bold px-4 py-2.5 rounded-full transition">
+            下载最新 Shopify 导入 CSV
           </button>
         </div>
-      </form>
+      </div>
 
-      <!-- 现有产品列表 -->
-      <div id="product-list" class="space-y-2.5"></div>
+      <!-- 按系列批量填价 -->
+      <div class="bg-[#f3f7fc] border border-slate-200 rounded-2xl p-4 space-y-3">
+        <div class="text-xs font-extrabold text-[#1d63b8] uppercase tracking-wider">按系列一键批量填价（USD）</div>
+        <div class="grid sm:grid-cols-12 gap-3 items-center">
+          <select id="bulk-cat" class="sm:col-span-4 bg-white border border-slate-200 rounded-xl px-3 py-2 text-sm font-semibold"></select>
+          <input id="bulk-price" type="number" step="0.01" min="0" placeholder="零售价 USD（如 6.99）" class="sm:col-span-3 bg-white border border-slate-200 rounded-xl px-3 py-2 text-sm" />
+          <input id="bulk-compare" type="number" step="0.01" min="0" placeholder="划线原价（选填，如 9.99）" class="sm:col-span-3 bg-white border border-slate-200 rounded-xl px-3 py-2 text-sm" />
+          <button onclick="applyBulkPricing()" class="sm:col-span-2 bg-[#1d63b8] hover:bg-[#14498a] text-white font-bold py-2.5 px-4 rounded-full text-xs transition">
+            批量应用
+          </button>
+        </div>
+      </div>
+
+      <!-- 筛选与搜索栏 -->
+      <div class="flex flex-wrap items-center gap-3">
+        <select id="filter-cat" onchange="renderProductTable()" class="border border-slate-200 rounded-xl px-3.5 py-2 text-sm bg-white font-semibold"></select>
+        <input id="filter-q" type="search" oninput="renderProductTable()" placeholder="搜索 SKU（如 XY-0001）或标题..."
+          class="flex-1 min-w-[200px] border border-slate-200 rounded-xl px-3.5 py-2 text-sm bg-white" />
+        <label class="inline-flex items-center gap-1.5 text-xs font-semibold text-slate-600 cursor-pointer">
+          <input id="filter-unpriced" type="checkbox" onchange="renderProductTable()" class="accent-[#1d63b8]" />
+          <span>仅看未定价</span>
+        </label>
+      </div>
+
+      <!-- 单品在线改价表格 -->
+      <div class="overflow-x-auto border border-slate-200 rounded-2xl">
+        <table class="w-full text-left text-xs">
+          <thead class="bg-slate-50 text-slate-500 font-bold border-b border-slate-200">
+            <tr>
+              <th class="p-3">展示图</th>
+              <th class="p-3">SKU / 系列</th>
+              <th class="p-3">产品标题 &amp; 尺寸</th>
+              <th class="p-3 w-28">零售价 (USD)</th>
+              <th class="p-3 w-28">划线价 (选填)</th>
+              <th class="p-3 w-36">Shopify Variant ID</th>
+              <th class="p-3 w-16 text-right">操作</th>
+            </tr>
+          </thead>
+          <tbody id="product-tbody" class="divide-y divide-slate-100 bg-white"></tbody>
+        </table>
+      </div>
     </div>
 
-    <!-- 发布与导出 -->
+    <!-- 4. 一键发布到 GitHub Pages 或导出文件 -->
     <div class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-xs space-y-4">
-      <h2 class="text-lg font-extrabold text-slate-900">4. 一键发布到 GitHub Pages 或下载配置</h2>
+      <h2 class="text-lg font-extrabold text-slate-900">4. 一键同步上线（更新 data.js 与 shopify_products.csv）</h2>
       <div class="grid sm:grid-cols-3 gap-3">
         <input id="gh-repo" type="text" value="minicksolution-a11y/patchcraft-store" placeholder="仓库名 如 user/patchcraft-store" class="border border-slate-200 rounded-xl px-3.5 py-2.5 text-sm" />
         <input id="gh-branch" type="text" value="main" placeholder="分支名 (main)" class="border border-slate-200 rounded-xl px-3.5 py-2.5 text-sm" />
         <input id="gh-token" type="password" placeholder="GitHub Personal Access Token" class="border border-slate-200 rounded-xl px-3.5 py-2.5 text-sm" />
       </div>
-      <div class="flex flex-wrap gap-3 pt-2">
-        <button onclick="publishToGithub()" class="bg-[#1d63b8] hover:bg-[#154d92] text-white font-bold px-6 py-3 rounded-full text-sm transition">一键发布到 GitHub（约1分钟生效）</button>
-        <button onclick="downloadConfig()" class="bg-[#f08a24] hover:bg-[#dc7917] text-white font-bold px-6 py-3 rounded-full text-sm transition">下载更新后的 data.js</button>
+      <div class="flex flex-wrap gap-3 pt-1">
+        <button onclick="publishToGithub()" class="bg-[#1d63b8] hover:bg-[#14498a] text-white font-bold px-6 py-3 rounded-full text-sm transition">
+          一键发布 data.js + Shopify CSV 到 GitHub
+        </button>
+        <button onclick="downloadConfig()" class="bg-slate-800 hover:bg-slate-900 text-white font-bold px-6 py-3 rounded-full text-sm transition">
+          下载更新后的 data.js
+        </button>
+        <button onclick="downloadShopifyCsv()" class="bg-[#e97e1b] hover:bg-[#cf6b10] text-white font-bold px-6 py-3 rounded-full text-sm transition">
+          下载 shopify_products.csv
+        </button>
       </div>
-      <div id="status-msg" class="text-xs font-semibold text-slate-500"></div>
+      <div id="status-msg" class="text-xs font-semibold text-slate-600 min-h-[20px]"></div>
     </div>
   </div>
 
@@ -167,119 +208,268 @@
     checkAdminAuth();
 
     const cfg = structuredClone(window.SITE_CONFIG);
+    cfg.shopify = cfg.shopify || { enabled: false, storeDomain: "", storefrontAccessToken: "" };
     const storeData = structuredClone(window.STORE_DATA);
-    const savedLocalProducts = localStorage.getItem("patchcraft_local_products");
-    if (savedLocalProducts) {
-      try { storeData.products = JSON.parse(savedLocalProducts); } catch (_) {}
+
+    if (localStorage.getItem("patchcraft_local_version") === storeData.catalogVersion) {
+      try {
+        const savedP = localStorage.getItem("patchcraft_local_products");
+        if (savedP) storeData.products = JSON.parse(savedP);
+        const savedC = localStorage.getItem("patchcraft_local_config");
+        if (savedC) Object.assign(cfg, JSON.parse(savedC));
+      } catch (_) {}
     }
 
-    document.getElementById("cfg-brand").value = cfg.brandName;
-    document.getElementById("cfg-wa").value = cfg.whatsappNumber;
-    document.getElementById("cfg-email").value = cfg.email;
-    document.getElementById("cfg-addr").value = cfg.address;
+    document.getElementById("cfg-brand").value = cfg.brandName || "";
+    document.getElementById("cfg-wa").value = cfg.whatsappNumber || "";
+    document.getElementById("cfg-email").value = cfg.email || "";
+    document.getElementById("cfg-addr").value = cfg.address || "";
+    document.getElementById("cfg-shopify-enabled").checked = Boolean(cfg.shopify?.enabled);
+    document.getElementById("cfg-shopify-domain").value = cfg.shopify?.storeDomain || "";
+    document.getElementById("cfg-shopify-token").value = cfg.shopify?.storefrontAccessToken || "";
 
-    function renderHeroEditor() {
-      document.getElementById("hero-editor").innerHTML = cfg.heroSlides.map((s, i) => `
-        <div class="grid sm:grid-cols-12 gap-4 items-center p-3.5 rounded-2xl bg-[#f5f8fc] border border-slate-200">
-          <img src="${s.image}" class="sm:col-span-3 w-full h-24 object-cover rounded-xl bg-slate-200" />
-          <div class="sm:col-span-9">
-            <label class="block text-xs font-bold text-slate-500 mb-1">第 ${i + 1} 屏背景图片 URL</label>
-            <input type="url" value="${s.image}" onchange="cfg.heroSlides[${i}].image=this.value; renderHeroEditor();"
-              class="w-full bg-white border border-slate-200 rounded-xl px-3 py-2 text-xs" />
-          </div>
-        </div>
-      `).join("");
+    function populateCategorySelects() {
+      const opts = `<option value="all">全部 10 大系列 (${storeData.products.length} 款)</option>` +
+        storeData.categories.map((c) => {
+          const n = storeData.products.filter((p) => p.category === c.id).length;
+          return `<option value="${c.id}">${c.title} (${n} 款)</option>`;
+        }).join("");
+      document.getElementById("bulk-cat").innerHTML = opts;
+      document.getElementById("filter-cat").innerHTML = opts;
     }
-    renderHeroEditor();
 
-    function renderProductList() {
-      document.getElementById("product-list").innerHTML = storeData.products.map((p, idx) => `
-        <div class="flex flex-wrap sm:flex-nowrap items-center gap-3 p-3 rounded-2xl border border-slate-200 bg-white">
-          <img src="${p.image}" class="w-14 h-14 rounded-xl object-cover bg-slate-100 shrink-0" />
-          <div class="flex-1 min-w-0">
-            <div class="font-bold text-sm text-slate-900 truncate">${p.title}</div>
-            <div class="text-xs text-slate-500">${p.category} · $${Number(p.price).toFixed(2)} · ${p.size}</div>
-          </div>
-          <button onclick="deleteProduct(${idx})" class="bg-red-50 hover:bg-red-100 text-red-600 text-xs font-bold px-3 py-1.5 rounded-full">删除</button>
-        </div>
-      `).join("");
+    function updateStats() {
+      const total = storeData.products.length;
+      const priced = storeData.products.filter((p) => p.price !== null && p.price !== "" && Number(p.price) > 0).length;
+      document.getElementById("pricing-stats").textContent = `当前共 ${total} 款现货单品 · 已定价 ${priced} 款 · 待定价 ${total - priced} 款`;
     }
-    renderProductList();
 
-    function addNewProduct(e) {
-      e.preventDefault();
-      const newItem = {
-        id: "pc-" + Date.now().toString().slice(-4),
-        title: document.getElementById("np-title").value.trim(),
-        category: document.getElementById("np-cat").value,
-        price: parseFloat(document.getElementById("np-price").value) || 8.99,
-        compareAt: null,
-        size: document.getElementById("np-size").value.trim() || '3.0" W x 3.0" H',
-        backing: "Iron-On (Heat Seal)",
-        rating: 5.0,
-        reviews: 1,
-        badge: document.getElementById("np-badge").value.trim() || "New",
-        accent: "#1d63b8",
-        stitchLabel: "NEW DROP",
-        image: document.getElementById("np-image").value.trim() || "https://images.unsplash.com/photo-1620799140408-edc6dcb6d633?auto=format&fit=crop&w=600&q=80",
-        description: document.getElementById("np-desc").value.trim() || "High-density 100% embroidered iron-on patch with 30-second heat-seal backing."
-      };
-      storeData.products.unshift(newItem);
+    function renderProductTable() {
+      updateStats();
+      const cat = document.getElementById("filter-cat").value;
+      const q = document.getElementById("filter-q").value.trim().toLowerCase();
+      const onlyUnpriced = document.getElementById("filter-unpriced").checked;
+
+      const rows = storeData.products
+        .map((p, idx) => ({ p, idx }))
+        .filter(({ p }) => {
+          if (cat !== "all" && p.category !== cat) return false;
+          if (onlyUnpriced && p.price !== null && p.price !== "" && Number(p.price) > 0) return false;
+          if (q && !`${p.sku || ""} ${p.title || ""} ${p.series || ""}`.toLowerCase().includes(q)) return false;
+          return true;
+        });
+
+      document.getElementById("product-tbody").innerHTML = rows.map(({ p, idx }) => {
+        const thumb = (p.images && p.images.display) || p.image || "";
+        return `
+          <tr class="hover:bg-slate-50/70">
+            <td class="p-2.5">
+              <img src="${thumb}" class="w-12 h-12 rounded-xl object-cover bg-slate-100 border border-slate-200" />
+            </td>
+            <td class="p-2.5">
+              <div class="font-extrabold text-[#1d63b8]">${p.sku || p.id}</div>
+              <div class="text-[11px] text-slate-400">${p.category}</div>
+            </td>
+            <td class="p-2.5">
+              <input type="text" value="${(p.title || "").replace(/"/g, "&quot;")}"
+                onchange="storeData.products[${idx}].title=this.value.trim();"
+                class="w-full min-w-[200px] border border-slate-200 rounded-lg px-2.5 py-1.5 text-xs font-semibold text-slate-800" />
+              <div class="text-[11px] text-slate-400 mt-1">${p.sizeCm || ""} (${p.sizeIn || ""}) · ${p.craft || ""}</div>
+            </td>
+            <td class="p-2.5">
+              <input type="number" step="0.01" min="0" placeholder="待定价" value="${p.price ?? ""}"
+                onchange="storeData.products[${idx}].price = this.value === '' ? null : parseFloat(this.value); updateStats();"
+                class="w-24 border border-slate-200 rounded-lg px-2 py-1.5 text-xs font-bold text-[#1d63b8]" />
+            </td>
+            <td class="p-2.5">
+              <input type="number" step="0.01" min="0" placeholder="选填" value="${p.compareAt ?? ""}"
+                onchange="storeData.products[${idx}].compareAt = this.value === '' ? null : parseFloat(this.value);"
+                class="w-24 border border-slate-200 rounded-lg px-2 py-1.5 text-xs text-slate-600" />
+            </td>
+            <td class="p-2.5">
+              <input type="text" placeholder="Shopify Variant ID" value="${p.shopifyVariantId || ""}"
+                onchange="storeData.products[${idx}].shopifyVariantId = this.value.trim();"
+                class="w-32 border border-slate-200 rounded-lg px-2 py-1.5 text-[11px] text-slate-600" />
+            </td>
+            <td class="p-2.5 text-right">
+              <button onclick="deleteProduct(${idx})" class="bg-red-50 hover:bg-red-100 text-red-600 font-bold px-2.5 py-1.5 rounded-full text-[11px]">删除</button>
+            </td>
+          </tr>
+        `;
+      }).join("");
+    }
+
+    function applyBulkPricing() {
+      const cat = document.getElementById("bulk-cat").value;
+      const pVal = document.getElementById("bulk-price").value;
+      const cVal = document.getElementById("bulk-compare").value;
+      if (pVal === "" || Number(pVal) <= 0) {
+        setStatus("请先输入有效的零售价（USD）。");
+        return;
+      }
+      const price = parseFloat(pVal);
+      const compareAt = cVal !== "" && Number(cVal) > price ? parseFloat(cVal) : null;
+      let count = 0;
+      storeData.products.forEach((p) => {
+        if (cat === "all" || p.category === cat) {
+          p.price = price;
+          if (cVal !== "") p.compareAt = compareAt;
+          count++;
+        }
+      });
+      renderProductTable();
       saveLocalPreview();
-      renderProductList();
-      e.target.reset();
+      setStatus(`已为 ${count} 款产品批量设置零售价 $${price.toFixed(2)}！点击右上角「打开前台预览」即可查看。`);
     }
 
     function deleteProduct(idx) {
+      if (!confirm(`确定删除 ${storeData.products[idx].sku}？`)) return;
       storeData.products.splice(idx, 1);
+      populateCategorySelects();
+      renderProductTable();
       saveLocalPreview();
-      renderProductList();
     }
 
-    function saveLocalPreview() {
-      localStorage.setItem("patchcraft_local_products", JSON.stringify(storeData.products));
-      document.getElementById("status-msg").textContent = "已保存到本地预览！点击右上角「返回官网预览」即可立即看到最新产品。";
-    }
-
-    function buildDataJs() {
-      cfg.brandName = document.getElementById("cfg-brand").value.trim();
+    function syncCfgFromInputs() {
+      cfg.brandName = document.getElementById("cfg-brand").value.trim() || "PATCHCRAFT";
       cfg.whatsappNumber = document.getElementById("cfg-wa").value.trim();
       cfg.email = document.getElementById("cfg-email").value.trim();
       cfg.address = document.getElementById("cfg-addr").value.trim();
+      cfg.shopify = {
+        enabled: document.getElementById("cfg-shopify-enabled").checked,
+        storeDomain: document.getElementById("cfg-shopify-domain").value.trim(),
+        storefrontAccessToken: document.getElementById("cfg-shopify-token").value.trim()
+      };
+    }
+
+    function saveLocalPreview() {
+      syncCfgFromInputs();
+      localStorage.setItem("patchcraft_local_version", storeData.catalogVersion);
+      localStorage.setItem("patchcraft_local_products", JSON.stringify(storeData.products));
+      localStorage.setItem("patchcraft_local_config", JSON.stringify(cfg));
+      setStatus("已保存到本地预览！打开前台即可立即看到最新价格与配置。");
+    }
+
+    function resetLocalPreview() {
+      localStorage.removeItem("patchcraft_local_version");
+      localStorage.removeItem("patchcraft_local_products");
+      localStorage.removeItem("patchcraft_local_config");
+      location.reload();
+    }
+
+    function setStatus(msg) {
+      document.getElementById("status-msg").textContent = msg;
+    }
+
+    function buildDataJs() {
+      syncCfgFromInputs();
       return `window.SITE_CONFIG = ${JSON.stringify(cfg, null, 2)};\n\nwindow.I18N = ${JSON.stringify(window.I18N, null, 2)};\n\nwindow.STORE_DATA = ${JSON.stringify(storeData, null, 2)};\n`;
     }
 
-    function downloadConfig() {
-      const blob = new Blob([buildDataJs()], { type: "application/javascript" });
+    function csvEsc(v) {
+      const s = String(v ?? "");
+      return /[",\n]/.test(s) ? `"${s.replace(/"/g, '""')}"` : s;
+    }
+
+    function buildShopifyCsv() {
+      const baseUrl = "https://minicksolution-a11y.github.io/patchcraft-store/";
+      const header = [
+        "Handle", "Title", "Body (HTML)", "Vendor", "Product Category", "Type", "Tags", "Published",
+        "Option1 Name", "Option1 Value", "Variant SKU", "Variant Grams", "Variant Inventory Tracker",
+        "Variant Inventory Qty", "Variant Inventory Policy", "Variant Fulfillment Service",
+        "Variant Price", "Variant Compare At Price", "Variant Requires Shipping", "Variant Taxable",
+        "Image Src", "Image Position", "Image Alt Text", "Status"
+      ];
+      const rows = [header.map(csvEsc).join(",")];
+      const vendor = cfg.brandName || "PATCHCRAFT";
+
+      storeData.products.forEach((p) => {
+        const handle = p.handle || p.id;
+        const price = p.price !== null && p.price !== "" && Number(p.price) > 0 ? Number(p.price).toFixed(2) : "";
+        const compareAt = p.compareAt && Number(p.compareAt) > 0 ? Number(p.compareAt).toFixed(2) : "";
+        const status = price ? "active" : "draft";
+        const imgs = [
+          { src: p.images?.display || p.image, alt: `${p.title} - Studio Display` },
+          { src: p.images?.size, alt: `${p.title} - Size & Spec Guide` },
+          { src: p.images?.scene1, alt: `${p.title} - Denim Jacket Preview` },
+          { src: p.images?.scene2, alt: `${p.title} - ${p.lifestyleType || "Lifestyle Preview"}` }
+        ].filter((x) => x.src);
+
+        const bodyHtml = `<p>${p.description || ""}</p><ul><li><strong>SKU:</strong> ${p.sku}</li><li><strong>Dimensions:</strong> ${p.sizeCm || ""} (${p.sizeIn || ""})</li><li><strong>Craft:</strong> ${p.craft || "Embroidered"}</li><li><strong>Backing:</strong> 30-Second Iron-On Heat Seal / Sew-On</li></ul>`;
+
+        imgs.forEach((im, idx) => {
+          const fullUrl = im.src.startsWith("http") ? im.src : baseUrl + im.src.replace(/^\.\//, "");
+          if (idx === 0) {
+            rows.push([
+              handle, p.title, bodyHtml, vendor, "Apparel & Accessories > Clothing Accessories",
+              p.categoryTitle || p.category, `${p.categoryTitle || p.category}, Iron-On Patch, ${p.sku}`,
+              "TRUE", "Backing", "Iron-On (Heat Seal)", p.sku, p.weightG || 15, "shopify", 200, "deny",
+              "manual", price, compareAt, "TRUE", "TRUE", fullUrl, 1, im.alt, status
+            ].map(csvEsc).join(","));
+          } else {
+            rows.push([
+              handle, "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "",
+              fullUrl, idx + 1, im.alt, ""
+            ].map(csvEsc).join(","));
+          }
+        });
+      });
+      return rows.join("\n") + "\n";
+    }
+
+    function triggerDownload(content, filename, mime) {
+      const blob = new Blob([content], { type: mime });
       const a = document.createElement("a");
       a.href = URL.createObjectURL(blob);
-      a.download = "data.js";
+      a.download = filename;
       a.click();
-      document.getElementById("status-msg").textContent = "已生成并下载新版 data.js，替换仓库内文件即可生效。";
+    }
+
+    function downloadConfig() {
+      triggerDownload(buildDataJs(), "data.js", "application/javascript");
+      setStatus("已下载最新版 data.js。");
+    }
+
+    function downloadShopifyCsv() {
+      syncCfgFromInputs();
+      triggerDownload(buildShopifyCsv(), "shopify_products.csv", "text/csv;charset=utf-8");
+      setStatus("已导出最新版 shopify_products.csv（含全部 4 视图完整链接，已定价商品为 active，未定价商品为 draft）。");
+    }
+
+    async function pushFileToGithub(repo, branch, token, path, rawText, message) {
+      const apiUrl = `https://api.github.com/repos/${repo}/contents/${path}`;
+      const getRes = await fetch(`${apiUrl}?ref=${encodeURIComponent(branch)}`, {
+        headers: { Authorization: `Bearer ${token}` }
+      });
+      const existing = getRes.ok ? await getRes.json() : {};
+      const content = btoa(unescape(encodeURIComponent(rawText)));
+      const putRes = await fetch(apiUrl, {
+        method: "PUT",
+        headers: { Authorization: `Bearer ${token}`, "Content-Type": "application/json" },
+        body: JSON.stringify({ message, content, branch, sha: existing.sha })
+      });
+      if (!putRes.ok) throw new Error(`${path} HTTP ${putRes.status}`);
     }
 
     async function publishToGithub() {
       const repo = document.getElementById("gh-repo").value.trim();
       const branch = document.getElementById("gh-branch").value.trim() || "main";
       const token = document.getElementById("gh-token").value.trim();
-      const status = document.getElementById("status-msg");
-      if (!repo || !token) { status.textContent = "请先填写 GitHub 仓库名与 Token。"; return; }
-      status.textContent = "正在推送更新到 GitHub...";
+      if (!repo || !token) { setStatus("请先填写 GitHub 仓库名与 Token。"); return; }
+      setStatus("正在推送 data.js 与 shopify_products.csv 到 GitHub...");
       try {
-        const apiUrl = `https://api.github.com/repos/${repo}/contents/data.js`;
-        const getRes = await fetch(apiUrl, { headers: { Authorization: `Bearer ${token}` } });
-        const existing = getRes.ok ? await getRes.json() : {};
-        const content = btoa(unescape(encodeURIComponent(buildDataJs())));
-        const putRes = await fetch(apiUrl, {
-          method: "PUT",
-          headers: { Authorization: `Bearer ${token}`, "Content-Type": "application/json" },
-          body: JSON.stringify({ message: "Update site config via admin.html", content, branch, sha: existing.sha })
-        });
-        status.textContent = putRes.ok ? "发布成功！GitHub Pages 将在 1 分钟内生效。" : `发布失败：${putRes.status}`;
+        await pushFileToGithub(repo, branch, token, "data.js", buildDataJs(), "Update catalog pricing & config via admin.html");
+        await pushFileToGithub(repo, branch, token, "shopify_products.csv", buildShopifyCsv(), "Sync Shopify product CSV via admin.html");
+        localStorage.removeItem("patchcraft_local_products");
+        localStorage.removeItem("patchcraft_local_config");
+        setStatus("发布成功！data.js 与 shopify_products.csv 已同步更新，GitHub Pages 约 1 分钟内生效。");
       } catch (e) {
-        status.textContent = `发布出错：${e.message}`;
+        setStatus(`发布出错：${e.message}`);
       }
     }
+
+    populateCategorySelects();
+    renderProductTable();
   </script>
 </body>
 </html>
