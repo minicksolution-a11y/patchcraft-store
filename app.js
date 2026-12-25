@@ -378,7 +378,7 @@ function renderHome() {
     </section>
 
     <!-- Retail Assurance Strip -->
-    <section class="bg-[#f3f7fc] border-b border-slate-200/80">
+    <section class="bg-[#f7f5f0] border-b border-slate-200/80">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 py-4 grid grid-cols-2 lg:grid-cols-4 gap-4 text-xs sm:text-sm font-semibold text-slate-700">
         <div class="flex items-center justify-center gap-2">${ICONS.check}<span>${products.length} Ready-to-Ship Individual SKUs</span></div>
         <div class="flex items-center justify-center gap-2">${ICONS.check}<span>4-View Studio, Size &amp; Scene Photos</span></div>
@@ -419,7 +419,7 @@ function renderHome() {
     </section>
 
     <!-- 3. Curated Individual Ready-to-Ship Showcase -->
-    <section class="bg-[#f3f7fc] mt-16 py-16 border-y border-slate-200/70">
+    <section class="bg-[#f7f5f0] mt-16 py-16 border-y border-slate-200/70">
       <div class="max-w-7xl mx-auto px-4 sm:px-6">
         <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-6">
           <div>
@@ -464,7 +464,7 @@ function renderHome() {
     <section class="max-w-7xl mx-auto px-4 sm:px-6 py-18 mt-14 space-y-16">
       <div class="grid lg:grid-cols-2 gap-10 items-center">
         <div class="rounded-3xl overflow-hidden shadow-lg aspect-[4/3] bg-slate-100">
-          <img src="./assets/hero/hero_ready_to_ship.webp" alt="Embroidered Patches on Denim" loading="lazy" class="w-full h-full object-cover" />
+          <img src="./assets/hero/hero_custom_studio.webp" alt="Embroidered Patches Craft Studio" loading="lazy" class="w-full h-full object-cover" />
         </div>
         <div>
           <span class="inline-block text-xs font-extrabold uppercase tracking-widest text-[#e97e1b] mb-3">${t("sec_zig1_tag")}</span>
@@ -488,20 +488,20 @@ function renderHome() {
               ${ICONS.upload}
               <span>${t("hero2_cta")}</span>
             </button>
-            <button onclick="navigate('custom','bulk')" class="btn-svg bg-[#f3f7fc] hover:bg-slate-200/70 text-slate-800 font-bold px-6 py-3.5 rounded-full text-sm inline-flex items-center gap-2 transition">
+            <button onclick="navigate('custom','bulk')" class="btn-svg bg-[#f7f5f0] hover:bg-slate-200/70 text-slate-800 font-bold px-6 py-3.5 rounded-full text-sm inline-flex items-center gap-2 transition">
               ${ICONS.fileText}
               <span>${t("hero3_cta")}</span>
             </button>
           </div>
         </div>
         <div class="order-1 lg:order-2 rounded-3xl overflow-hidden shadow-lg aspect-[4/3] bg-slate-100">
-          <img src="./assets/hero/hero_custom_studio.webp" alt="Custom Patches on Canvas Tote" loading="lazy" class="w-full h-full object-cover" />
+          <img src="./assets/hero/hero_wholesale_factory.webp" alt="Custom Patches on Apparel Rack" loading="lazy" class="w-full h-full object-cover" />
         </div>
       </div>
     </section>
 
     <!-- 5. Connected 5-Step Timeline -->
-    <section class="bg-[#f3f7fc] py-18 mt-14 border-y border-slate-200/70">
+    <section class="bg-[#f7f5f0] py-18 mt-14 border-y border-slate-200/70">
       <div class="max-w-7xl mx-auto px-4 sm:px-6">
         <div class="text-center max-w-2xl mx-auto mb-12">
           <h2 class="font-heading text-2xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">${t("sec_steps_title")}</h2>
@@ -524,7 +524,7 @@ function renderHome() {
 
     <!-- 6. Custom Tier Pricing Section -->
     <section class="max-w-7xl mx-auto px-4 sm:px-6 pt-16">
-      <div class="grid lg:grid-cols-12 gap-10 items-center bg-gradient-to-br from-[#f3f7fc] via-white to-[#fff7ed] border border-slate-200/80 rounded-3xl p-6 sm:p-12">
+      <div class="grid lg:grid-cols-12 gap-10 items-center bg-gradient-to-br from-[#f7f5f0] via-white to-[#fff7ed] border border-slate-200/80 rounded-3xl p-6 sm:p-12">
         <div class="lg:col-span-5">
           <span class="inline-block bg-[#1d63b8]/10 text-[#1d63b8] text-xs font-extrabold uppercase tracking-wider px-3 py-1 rounded-full mb-4">
             Zero Setup Fee
@@ -604,7 +604,7 @@ function renderProductCard(p) {
               Price TBD
             </span>
             <button onclick="openProductModal('${esc(p.id)}')"
-              class="shrink-0 bg-[#f3f7fc] hover:bg-[#1d63b8] text-[#1d63b8] hover:text-white text-xs font-bold px-3 py-1.5 rounded-full transition">
+              class="shrink-0 bg-[#f7f5f0] hover:bg-[#1d63b8] text-[#1d63b8] hover:text-white text-xs font-bold px-3 py-1.5 rounded-full transition">
               View &amp; Inquire
             </button>
           `}
@@ -697,7 +697,7 @@ function renderCollection() {
 function renderCatalogGridHtml(filtered, visible) {
   if (filtered.length === 0) {
     return `
-      <div class="text-center py-20 bg-[#f3f7fc] rounded-3xl border border-slate-200">
+      <div class="text-center py-20 bg-[#f7f5f0] rounded-3xl border border-slate-200">
         <div class="font-heading font-bold text-lg text-slate-800">No patches matched "${esc(state.searchQuery)}"</div>
         <p class="text-sm text-slate-500 mt-1">Try searching another SKU or switch back to all collections.</p>
         <button onclick="state.searchQuery=''; state.activeCategory='all'; render();"
