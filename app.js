@@ -399,19 +399,26 @@ function renderHome() {
           ${ICONS.arrowRight}
         </button>
       </div>
-      <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-4">
+      <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-4 sm:gap-5">
         ${categories.map((cat) => `
           <button onclick="navigate('collection', '${cat.id}')"
-            class="group relative h-56 sm:h-64 rounded-2xl overflow-hidden text-left shadow-xs hover:shadow-xl transition bg-slate-900">
-            <img src="${esc(cat.image)}" alt="${esc(cat.title)}" loading="lazy"
-              class="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-108" />
-            <div class="absolute inset-0 bg-gradient-to-t from-slate-950/92 via-slate-900/35 to-transparent"></div>
-            <span class="absolute top-3 left-3 bg-white/95 text-[#1d63b8] text-[10px] font-extrabold uppercase tracking-wider px-2.5 py-0.5 rounded-full shadow-xs">
-              ${counts[cat.id] || 0} SKUs
-            </span>
-            <div class="absolute bottom-4 left-4 right-4 text-white">
-              <h3 class="font-heading font-extrabold text-sm sm:text-base leading-snug">${esc(cat.title)}</h3>
-              <p class="text-[11px] text-white/80 mt-0.5 line-clamp-1">${esc(cat.subtitle)}</p>
+            class="group bg-white rounded-2xl overflow-hidden text-left border border-[#e7e4dc] shadow-xs hover:shadow-xl hover:border-[#1d63b8]/40 hover:-translate-y-1 transition-all duration-300 flex flex-col">
+            <div class="relative aspect-square w-full overflow-hidden bg-[#f7f5f0]">
+              <img src="${esc(cat.image)}" alt="${esc(cat.title)}" loading="lazy"
+                class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-106" />
+              <span class="absolute top-2.5 left-2.5 bg-white/95 backdrop-blur-xs text-[#1d63b8] text-[10px] font-extrabold uppercase tracking-wider px-2.5 py-0.5 rounded-full shadow-xs border border-slate-100">
+                ${counts[cat.id] || 0} SKUs
+              </span>
+            </div>
+            <div class="p-3.5 flex-1 flex flex-col justify-between bg-white">
+              <div>
+                <h3 class="font-heading font-extrabold text-sm text-slate-900 group-hover:text-[#1d63b8] transition leading-snug line-clamp-1">${esc(cat.title)}</h3>
+                <p class="text-[11px] text-slate-500 mt-1 line-clamp-1">${esc(cat.subtitle)}</p>
+              </div>
+              <div class="mt-2.5 pt-2 border-t border-slate-100 flex items-center justify-between text-[11px] font-bold text-[#1d63b8]">
+                <span>Shop Collection</span>
+                <span class="transition-transform duration-200 group-hover:translate-x-1">&rarr;</span>
+              </div>
             </div>
           </button>
         `).join("")}
