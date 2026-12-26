@@ -440,7 +440,7 @@ function renderHome() {
         </div>
 
         <!-- Quick Home Filter Pills -->
-        <div class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-4 mb-4">
+        <div class="flex flex-wrap items-center gap-2 mb-6">
           <button onclick="state.homeFeaturedCat='all'; render();"
             class="shrink-0 px-3.5 py-1.5 rounded-full text-xs font-bold border transition ${state.homeFeaturedCat === "all" ? "bg-[#1d63b8] text-white border-[#1d63b8]" : "bg-white text-slate-600 border-slate-200 hover:border-[#1d63b8]"}">
             Featured Mix
@@ -580,7 +580,7 @@ function renderProductCard(p) {
         <span class="absolute top-2.5 left-2.5 bg-white/95 text-slate-700 text-[10px] font-extrabold tracking-wide px-2 py-0.5 rounded-full shadow-xs border border-slate-100">
           ${esc(p.sku || p.id)}
         </span>
-        <span class="absolute top-2.5 right-2.5 bg-slate-900/72 text-white text-[10px] font-semibold px-2 py-0.5 rounded-full backdrop-blur-xs">
+        <span class="absolute top-2.5 right-2.5 bg-slate-900/85 text-white text-[10px] font-bold px-2.5 py-0.5 rounded-full shadow-xs">
           4 Views
         </span>
         ${p.badge ? `<span class="absolute bottom-2.5 left-2.5 bg-[#1d63b8] text-white text-[10px] font-bold uppercase px-2.5 py-0.5 rounded-full shadow-xs">${esc(p.badge)}</span>` : ""}
@@ -958,7 +958,10 @@ function inquireSingleOnWhatsApp(id) {
 function renderProductModal() {
   const p = window.STORE_DATA.products.find((x) => x.id === state.modal.productId);
   if (!p) return;
-  const imgs = getProductImages(p);
+  const imgs = getProductImages(p).map((im) => ({
+    ...im,
+    shortLabel: im.label.replace(" Scene", "")
+  }));
   const activeImg = imgs[state.modal.activeImageIdx] || imgs[0];
   const priced = hasValidPrice(p);
   const backingOptions = ["Iron-On (Heat Seal)", "Sew-On", "Velcro (Hook & Loop)"];
@@ -966,34 +969,34 @@ function renderProductModal() {
   const effectiveUnit = priced ? Number(p.price) + velcroAddon : null;
 
   document.getElementById("product-modal-content").innerHTML = `
-    <div class="p-5 sm:p-8">
-      <div class="flex items-center justify-between gap-3 pb-4 border-b border-slate-100">
-        <div class="flex items-center gap-2 text-xs font-semibold text-slate-500 truncate">
-          <button onclick="closeProductModal(); navigate('collection', '${esc(p.category)}')" class="text-[#1d63b8] hover:underline">${esc(getCategoryTitle(p.category))}</button>
-          <span>/</span>
-          <span class="font-bold text-slate-800">${esc(p.sku || p.id)}</span>
-        </div>
-        <button onclick="closeProductModal()" aria-label="Close modal" class="w-8 h-8 rounded-full hover:bg-slate-100 text-slate-500 text-2xl leading-none flex items-center justify-center">&times;</button>
+    <div class="sticky top-0 z-10 bg-white/95 backdrop-blur-xs px-5 sm:px-7 py-3.5 border-b border-slate-100 flex items-center justify-between gap-3 rounded-t-3xl">
+      <div class="flex items-center gap-2 text-xs font-semibold text-slate-500 truncate">
+        <button onclick="closeProductModal(); navigate('collection', '${esc(p.category)}')" class="text-[#1d63b8] hover:underline">${esc(getCategoryTitle(p.category))}</button>
+        <span>/</span>
+        <span class="font-bold text-slate-800">${esc(p.sku || p.id)}</span>
       </div>
+      <button onclick="closeProductModal()" aria-label="Close modal" class="w-8 h-8 rounded-full hover:bg-slate-100 text-slate-600 text-2xl leading-none flex items-center justify-center shrink-0">&times;</button>
+    </div>
 
-      <div class="grid md:grid-cols-12 gap-7 mt-5 items-start">
+    <div class="p-5 sm:p-6">
+      <div class="grid md:grid-cols-12 gap-6 items-start">
         <!-- Left: 4-View Gallery -->
-        <div class="md:col-span-6 space-y-3">
-          <div class="relative rounded-2xl overflow-hidden bg-[#fafbfd] border border-slate-200/80 aspect-square">
-            <img src="${esc(activeImg.src)}" alt="${esc(p.title)} - ${esc(activeImg.label)}" class="w-full h-full object-cover" />
-            <span class="absolute top-3 left-3 bg-slate-900/75 text-white text-[11px] font-bold px-3 py-1 rounded-full backdrop-blur-xs">
-              ${state.modal.activeImageIdx + 1}/${imgs.length} · ${esc(activeImg.label)}
+        <div class="md:col-span-5 space-y-2.5">
+          <div class="relative rounded-2xl overflow-hidden bg-[#fbfaf8] border border-slate-200/80 aspect-square">
+            <img src="${esc(activeImg.src)}" alt="${esc(p.title)} - ${esc(activeImg.shortLabel)}" class="w-full h-full object-cover" />
+            <span class="absolute top-3 left-3 bg-slate-900/80 text-white text-[11px] font-bold px-3 py-1 rounded-full">
+              ${state.modal.activeImageIdx + 1}/${imgs.length} · ${esc(activeImg.shortLabel)}
             </span>
           </div>
-          <div class="grid grid-cols-4 gap-2.5">
+          <div class="grid grid-cols-4 gap-2">
             ${imgs.map((im, idx) => `
               <button onclick="setModalImage(${idx})"
-                class="gallery-thumb ${idx === state.modal.activeImageIdx ? "active" : "border-slate-200 hover:border-slate-400"} border-2 rounded-xl overflow-hidden bg-[#fafbfd] text-left">
+                class="gallery-thumb ${idx === state.modal.activeImageIdx ? "active" : "border-slate-200 hover:border-slate-400"} border-2 rounded-xl overflow-hidden bg-[#fbfaf8] text-left">
                 <div class="aspect-square overflow-hidden">
-                  <img src="${esc(im.src)}" alt="${esc(im.label)}" class="w-full h-full object-cover" />
+                  <img src="${esc(im.src)}" alt="${esc(im.shortLabel)}" class="w-full h-full object-cover" />
                 </div>
-                <div class="px-1.5 py-1 text-[10px] font-bold text-center truncate ${idx === state.modal.activeImageIdx ? "bg-[#1d63b8] text-white" : "bg-white text-slate-600"}">
-                  ${esc(im.label)}
+                <div class="px-1 py-1 text-[10px] font-bold text-center truncate ${idx === state.modal.activeImageIdx ? "bg-[#1d63b8] text-white" : "bg-white text-slate-600"}">
+                  ${esc(im.shortLabel)}
                 </div>
               </button>
             `).join("")}
@@ -1001,7 +1004,7 @@ function renderProductModal() {
         </div>
 
         <!-- Right: Retail Details & Specs -->
-        <div class="md:col-span-6 space-y-4">
+        <div class="md:col-span-7 space-y-3.5">
           <div class="flex flex-wrap items-center gap-2">
             <span class="inline-flex items-center gap-1 text-[11px] font-bold text-emerald-700 bg-emerald-50 border border-emerald-200/80 px-2.5 py-0.5 rounded-full">
               <span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span>
@@ -1016,33 +1019,33 @@ function renderProductModal() {
 
           ${priced ? `
             <div class="flex items-baseline gap-2.5">
-              <span class="font-heading text-3xl font-extrabold text-[#1d63b8]">${fmtPrice(effectiveUnit)}</span>
+              <span class="font-heading text-2xl sm:text-3xl font-extrabold text-[#1d63b8]">${fmtPrice(effectiveUnit)}</span>
               ${p.compareAt && Number(p.compareAt) > Number(p.price) ? `<span class="text-base text-slate-400 line-through">${fmtPrice(Number(p.compareAt) + velcroAddon)}</span>` : ""}
               <span class="text-xs text-slate-500">per patch</span>
             </div>
           ` : `
-            <div class="bg-amber-50/90 border border-amber-200/90 rounded-2xl p-3.5">
+            <div class="bg-amber-50/90 border border-amber-200/90 rounded-2xl p-3">
               <div class="text-xs font-extrabold uppercase tracking-wider text-amber-800">Price Pending · Ready for Instant Quote</div>
-              <p class="text-xs text-amber-900/80 mt-1">Add this SKU to your bag to collect multiple designs and request one combined quote, or message us directly on WhatsApp.</p>
+              <p class="text-xs text-amber-900/80 mt-0.5">Add this SKU to your bag to collect multiple designs and request one combined quote, or message us directly on WhatsApp.</p>
             </div>
           `}
 
-          <p class="text-sm text-slate-600 leading-relaxed">${esc(p.description)}</p>
+          <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">${esc(p.description)}</p>
 
           <!-- Retail Specifications Table -->
-          <div class="bg-[#f3f7fc] border border-slate-200/80 rounded-2xl p-4">
-            <div class="text-[11px] font-extrabold uppercase tracking-wider text-slate-400 mb-2.5">Product Specifications</div>
-            <div class="grid grid-cols-2 gap-x-4 gap-y-2 text-xs">
-              <div><span class="text-slate-400">Size (cm):</span> <strong class="text-slate-800">${esc(p.sizeCm || "See Size Guide")}</strong></div>
-              <div><span class="text-slate-400">Size (in):</span> <strong class="text-slate-800">${esc(p.sizeIn || "See Size Guide")}</strong></div>
-              <div><span class="text-slate-400">Craft:</span> <strong class="text-slate-800">${esc(p.craft || "Embroidered")}</strong></div>
-              <div><span class="text-slate-400">Series:</span> <strong class="text-slate-800 truncate">${esc(p.series || getCategoryTitle(p.category))}</strong></div>
+          <div class="bg-[#f7f5f0] border border-slate-200/80 rounded-2xl p-3.5">
+            <div class="text-[11px] font-extrabold uppercase tracking-wider text-slate-400 mb-2">Product Specifications</div>
+            <div class="grid grid-cols-2 gap-x-4 gap-y-1.5 text-xs">
+              <div class="min-w-0"><span class="text-slate-400">Size (cm):</span> <strong class="text-slate-800">${esc(p.sizeCm || "See Size Guide")}</strong></div>
+              <div class="min-w-0"><span class="text-slate-400">Size (in):</span> <strong class="text-slate-800">${esc(p.sizeIn || "See Size Guide")}</strong></div>
+              <div class="min-w-0"><span class="text-slate-400">Craft:</span> <strong class="text-slate-800 break-words">${esc(p.craft || "Embroidered")}</strong></div>
+              <div class="min-w-0"><span class="text-slate-400">Series:</span> <strong class="text-slate-800 break-words">${esc(p.series || getCategoryTitle(p.category))}</strong></div>
             </div>
           </div>
 
           <!-- Backing Selector -->
           <div>
-            <div class="text-[11px] font-extrabold uppercase tracking-wider text-slate-500 mb-2">Backing Type</div>
+            <div class="text-[11px] font-extrabold uppercase tracking-wider text-slate-500 mb-1.5">Backing Type</div>
             <div class="grid grid-cols-3 gap-2">
               ${backingOptions.map((bk) => `
                 <button onclick="setModalBacking('${bk}')"
@@ -1054,26 +1057,25 @@ function renderProductModal() {
           </div>
 
           <!-- Quantity + Primary CTA -->
-          <div class="flex flex-wrap items-center gap-3 pt-1">
+          <div class="flex flex-wrap items-center gap-2.5 pt-1">
             <div class="inline-flex items-center border border-slate-200 rounded-full bg-white">
-              <button onclick="stepModalQty(-1)" class="w-10 h-11 font-bold text-slate-600 hover:text-slate-900">-</button>
+              <button onclick="stepModalQty(-1)" class="w-9 h-10 font-bold text-slate-600 hover:text-slate-900">-</button>
               <span class="w-8 text-center text-sm font-extrabold">${state.modal.qty}</span>
-              <button onclick="stepModalQty(1)" class="w-10 h-11 font-bold text-slate-600 hover:text-slate-900">+</button>
+              <button onclick="stepModalQty(1)" class="w-9 h-10 font-bold text-slate-600 hover:text-slate-900">+</button>
             </div>
             <button onclick="addStockToCart('${esc(p.id)}', state.modal.backing, state.modal.qty); closeProductModal();"
-              class="btn-svg flex-1 bg-[#1d63b8] hover:bg-[#14498a] text-white font-bold py-3 px-6 rounded-full text-sm inline-flex items-center justify-center gap-2 shadow-md transition">
+              class="btn-svg flex-1 bg-[#1d63b8] hover:bg-[#14498a] text-white font-bold py-2.5 px-5 rounded-full text-sm inline-flex items-center justify-center gap-2 shadow-md transition">
               ${ICONS.bag}
               <span>${priced ? `Add to Bag · ${fmtPrice(effectiveUnit * state.modal.qty)}` : `Add SKU to Inquiry Bag (${state.modal.qty})`}</span>
             </button>
+            <button onclick="inquireSingleOnWhatsApp('${esc(p.id)}')"
+              class="bg-emerald-50 hover:bg-emerald-100 text-emerald-800 border border-emerald-200 font-bold py-2.5 px-4 rounded-full text-xs transition">
+              WhatsApp
+            </button>
           </div>
 
-          <button onclick="inquireSingleOnWhatsApp('${esc(p.id)}')"
-            class="w-full bg-emerald-50 hover:bg-emerald-100 text-emerald-800 border border-emerald-200 font-bold py-2.5 rounded-full text-xs transition">
-            Ask About ${esc(p.sku || p.id)} on WhatsApp
-          </button>
-
           <!-- Compact Iron-On & Trust Footer -->
-          <div class="pt-2 border-t border-slate-100 grid grid-cols-2 gap-2.5 text-[11px] text-slate-600">
+          <div class="pt-2 border-t border-slate-100 grid grid-cols-2 gap-2 text-[11px] text-slate-600">
             <div class="flex items-start gap-1.5">${ICONS.truck}<span>Fast US &amp; EU tracked shipping · Free over ${fmtPrice(35)}</span></div>
             <div class="flex items-start gap-1.5">${ICONS.shield}<span>30s iron-on heat seal · Wash-tested 50+ cycles</span></div>
           </div>

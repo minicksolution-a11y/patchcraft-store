@@ -337,70 +337,70 @@ window.STORE_DATA = {
       "id": "festive-holiday",
       "code": "01",
       "title": "Festive & Holiday",
-      "subtitle": "Christmas, Halloween, Easter & Seasonal",
+      "subtitle": "Christmas, Halloween & Holiday",
       "image": "./assets/categories/festive-holiday.webp"
     },
     {
       "id": "culture-statement",
       "code": "02",
       "title": "Culture & Statement",
-      "subtitle": "City Badges, Retro Icons & Bold Statements",
+      "subtitle": "City Badges & Bold Icons",
       "image": "./assets/categories/culture-statement.webp"
     },
     {
       "id": "letters-personalisation",
       "code": "03",
       "title": "Letters & Personalisation",
-      "subtitle": "A–Z Varsity, Chenille & Gothic Alphabets",
+      "subtitle": "Varsity & Chenille Letters",
       "image": "./assets/categories/letters-personalisation.webp"
     },
     {
       "id": "sports-team",
       "code": "04",
       "title": "Sports & Team",
-      "subtitle": "Baseball, Basketball, Football & Varsity",
+      "subtitle": "Baseball, Hoops & Varsity",
       "image": "./assets/categories/sports-team.webp"
     },
     {
       "id": "rhinestone-special",
       "code": "05",
       "title": "Rhinestone & Special Craft",
-      "subtitle": "Bling Stars, Sequins & Gold-Edge Plush",
+      "subtitle": "Sequins, Stars & Plush",
       "image": "./assets/categories/rhinestone-special.webp"
     },
     {
       "id": "animals-nature-life",
       "code": "06",
       "title": "Animals, Nature & Life",
-      "subtitle": "Florals, Travel, Boho & Cute Critters",
+      "subtitle": "Florals, Travel & Nature",
       "image": "./assets/categories/animals-nature-life.webp"
     },
     {
       "id": "western-cowgirl",
       "code": "07",
       "title": "Western & Cowgirl",
-      "subtitle": "Boots, Hats, Longhorns & Rodeo Badges",
+      "subtitle": "Boots, Hats & Rodeo Icons",
       "image": "./assets/categories/western-cowgirl.webp"
     },
     {
       "id": "funny-slogans",
       "code": "08",
       "title": "Funny Slogans",
-      "subtitle": "Witty Quotes, Humor & Everyday Moods",
+      "subtitle": "Witty Quotes & Humor",
       "image": "./assets/categories/funny-slogans.webp"
     },
     {
       "id": "faith-quotes",
       "code": "09",
       "title": "Faith & Quotes",
-      "subtitle": "Inspirational Script & Uplifting Messages",
+      "subtitle": "Uplifting Script & Quotes",
       "image": "./assets/categories/faith-quotes.webp"
     },
     {
       "id": "bows-accessories",
       "code": "10",
       "title": "Bows & Accessories",
-      "subtitle": "Embroidered Bows, Ribbons & Zipper Motifs",
+      "subtitle": "Embroidered Bows & Ribbons",
       "image": "./assets/categories/bows-accessories.webp"
     }
   ],
@@ -1053,8 +1053,8 @@ window.STORE_DATA = {
       "id": "xy-0193",
       "sku": "XY-0193",
       "handle": "xy-0193-unapologetically-sorority-collection",
-      "title": "UNapologetically Sorority Collection",
-      "series": "UNapologetically Sorority Collection",
+      "title": "Unapologetically Sorority Collection",
+      "series": "Unapologetically Sorority Collection",
       "category": "culture-statement",
       "categoryTitle": "Culture & Statement",
       "price": null,
@@ -1075,7 +1075,7 @@ window.STORE_DATA = {
         "scene1": "./assets/products/xy-0193_denim.webp",
         "scene2": "./assets/products/xy-0193_lifestyle.webp"
       },
-      "description": "Ready-to-ship UNapologetically Sorority Collection (XY-0193) from our Culture & Statement collection. Crafted with embroidery / heat-applied finish, sized at 7.7 × 7.4 cm (3.03\" × 2.91\"). Ideal for denim jackets, baseball caps, canvas totes, backpacks, and DIY apparel customization."
+      "description": "Ready-to-ship Unapologetically Sorority Collection (XY-0193) from our Culture & Statement collection. Crafted with embroidery / heat-applied finish, sized at 7.7 × 7.4 cm (3.03\" × 2.91\"). Ideal for denim jackets, baseball caps, canvas totes, backpacks, and DIY apparel customization."
     },
     {
       "id": "xy-0177",
