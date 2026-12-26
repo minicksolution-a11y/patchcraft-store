@@ -304,8 +304,8 @@ function renderHome() {
 function renderProductCard(p) {
   return `
     <div class="group flex flex-col">
-      <div onclick="openProductModal('${p.id}')" class="relative cursor-pointer aspect-[4/5] overflow-hidden bg-[#F0EDEC] rounded-[2px] border border-[#DCD8D4]/60">
-        <img src="${p.image}" alt="${p.title}" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-[1.03]" />
+      <div onclick="openProductModal('${p.id}')" class="relative cursor-pointer aspect-square overflow-hidden bg-white rounded-[2px] border border-[#DCD8D4]/70 p-4 flex items-center justify-center">
+        <img src="${p.image}" alt="${p.title}" class="w-full h-full object-contain transition-transform duration-500 group-hover:scale-[1.04]" />
         ${p.badge ? `<span class="absolute top-3 left-3 bg-[#FCF9F7]/95 text-[#090E0B] font-mono-spec text-[10px] uppercase tracking-wider px-2 py-0.5 rounded-[2px]">${p.badge}</span>` : ""}
         <button onclick="event.stopPropagation(); addStockToCart('${p.id}')"
           class="absolute bottom-3 left-3 right-3 bg-[#FCF9F7]/95 hover:bg-[#090E0B] text-[#090E0B] hover:text-white text-[10px] font-semibold uppercase tracking-[0.18em] py-2.5 rounded-[2px] opacity-95 sm:opacity-0 sm:group-hover:opacity-100 transition inline-flex items-center justify-center gap-1.5">
@@ -541,8 +541,8 @@ function openProductModal(id) {
         <button onclick="closeProductModal()" class="text-[#747874] hover:text-[#090E0B] text-2xl leading-none">&times;</button>
       </div>
       <div class="grid md:grid-cols-2 gap-8 items-center mt-2">
-        <div class="aspect-[4/5] bg-[#F0EDEC] overflow-hidden rounded-[2px]">
-          <img src="${p.image}" alt="${p.title}" class="w-full h-full object-cover" />
+        <div class="aspect-square bg-white border border-[#DCD8D4]/70 p-6 overflow-hidden rounded-[2px] flex items-center justify-center">
+          <img src="${p.image}" alt="${p.title}" class="w-full h-full object-contain" />
         </div>
         <div>
           <div class="font-mono-spec text-[11px] uppercase tracking-wider text-[#815433] mb-2">${p.size} · ${p.backing}</div>
