@@ -156,7 +156,7 @@ function renderHome() {
     <section class="relative h-[84vh] min-h-[560px] max-h-[820px] w-full overflow-hidden bg-[#090E0B]"
       onmouseenter="state.heroPaused=true" onmouseleave="state.heroPaused=false">
       <img src="${slide.image}" alt="Editorial Hero" class="hero-slide-img absolute inset-0 w-full h-full object-cover opacity-80" />
-      <div class="absolute inset-0 bg-gradient-to-b from-[#090E0B]/45 via-[#090E0B]/25 to-[#090E0B]/65"></div>
+      <div class="absolute inset-0 bg-gradient-to-b from-[#090E0B]/50 via-[#090E0B]/40 to-[#090E0B]/70"></div>
 
       <div class="relative z-10 h-full max-w-[1320px] mx-auto px-6 sm:px-10 flex flex-col items-center justify-center text-center text-white pt-16">
         <span class="anim-sub text-[10px] sm:text-[11px] font-semibold uppercase tracking-[0.28em] text-[#FFEDE4] mb-5">
@@ -317,8 +317,8 @@ function renderProductCard(p) {
         <div class="font-mono-spec text-[10px] uppercase tracking-wider text-[#747874]">${p.size} · Iron-On</div>
         <h3 onclick="openProductModal('${p.id}')" class="cursor-pointer font-serif-editorial text-base text-[#090E0B] mt-1 leading-snug group-hover:text-[#815433] transition">${p.title}</h3>
         <div class="mt-1.5 font-mono-spec text-sm text-[#090E0B]">
-          ${fmtPrice(p.price)}
-          ${p.compareAt ? `<span class="text-xs text-[#747874] line-through ml-1.5">${fmtPrice(p.compareAt)}</span>` : ""}
+          ${Number(p.price) > 0 ? fmtPrice(p.price) : `<span class="text-xs uppercase tracking-wider text-[#815433]">Price on Request</span>`}
+          ${p.compareAt && Number(p.price) > 0 ? `<span class="text-xs text-[#747874] line-through ml-1.5">${fmtPrice(p.compareAt)}</span>` : ""}
         </div>
       </div>
     </div>
