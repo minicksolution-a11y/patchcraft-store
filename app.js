@@ -216,10 +216,10 @@ function renderHome() {
       <div class="grid grid-cols-2 lg:grid-cols-5 gap-4 sm:gap-6 mt-10">
         ${categories.map((cat) => `
           <button onclick="navigate('collection', '${cat.id}')" class="group text-left">
-            <div class="relative aspect-[3/4] overflow-hidden bg-[#F0EDEC] rounded-[2px]">
+            <div class="relative aspect-[4/5] overflow-hidden bg-[#F0EDEC] rounded-[2px]">
               <img src="${cat.image}" alt="${cat.title}" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-[1.03]" />
               <div class="absolute inset-0 bg-gradient-to-t from-[#090E0B]/60 via-transparent to-transparent"></div>
-              <span class="absolute top-3 left-3 bg-[#FCF9F7]/95 text-[#090E0B] font-mono-spec text-[10px] uppercase tracking-wider px-2 py-0.5 rounded-[2px]">${cat.badge}</span>
+              ${cat.badge ? `<span class="absolute top-3 left-3 bg-[#FCF9F7]/95 text-[#090E0B] font-mono-spec text-[10px] uppercase tracking-wider px-2 py-0.5 rounded-[2px]">${cat.badge}</span>` : ""}
               <div class="absolute bottom-4 left-4 right-4 text-white">
                 <h3 class="font-serif-editorial text-lg sm:text-xl leading-snug">${cat.title}</h3>
               </div>
