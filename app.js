@@ -61,6 +61,7 @@ async function detectCountryByGeoIP() {
 const state = {
   view: "home",
   activeCategory: "all",
+  searchQuery: "",
   sortBy: "featured",
   lang: detectInitialLang(),
   currency: detectInitialCurrency(),
@@ -325,40 +326,110 @@ function renderProductCard(p) {
   `;
 }
 
-function renderCollection() {
-  const { categories, products } = window.STORE_DATA;
-  let filtered = products.filter((p) => state.activeCategory === "all" || p.category === state.activeCategory);
+function getFilteredCollectionProducts() {
+  const { products } = window.STORE_DATA;
+  const q = (state.searchQuery || "").trim().toLowerCase();
+  let filtered = products.filter((p) => {
+    const matchCat = state.activeCategory === "all" || p.category === state.activeCategory;
+    if (!matchCat) return false;
+    if (!q) return true;
+    const haystack = [p.title, p.category, p.description, p.size, p.badge, p.stitchLabel].filter(Boolean).join(" ").toLowerCase();
+    return haystack.includes(q);
+  });
   if (state.sortBy === "price-asc") filtered = [...filtered].sort((a, b) => a.price - b.price);
   if (state.sortBy === "price-desc") filtered = [...filtered].sort((a, b) => b.price - a.price);
+  return filtered;
+}
+
+function renderCollectionGridHtml(filtered) {
+  if (filtered.length === 0) {
+    return `
+      <div class="col-span-full py-16 px-6 text-center bg-[#F6F3F2] border border-[#DCD8D4] rounded-[2px]">
+        <div class="font-serif-editorial text-2xl text-[#090E0B] mb-2">No patches found</div>
+        <p class="text-sm text-[#444845] mb-6">Couldn't find "${state.searchQuery}" in ready-to-ship stock. Upload your own image and we'll embroider it for you.</p>
+        <div class="flex flex-wrap items-center justify-center gap-3">
+          <button onclick="clearCollectionSearch()" class="border border-[#090E0B] text-[#090E0B] text-[11px] font-semibold uppercase tracking-[0.16em] px-5 py-3 rounded-[2px] hover:bg-[#090E0B] hover:text-white transition">
+            Clear Search
+          </button>
+          <button onclick="navigate('custom')" class="bg-[#090E0B] hover:bg-[#815433] text-white text-[11px] font-semibold uppercase tracking-[0.16em] px-5 py-3 rounded-[2px] transition">
+            Upload &amp; Customize
+          </button>
+        </div>
+      </div>
+    `;
+  }
+  return filtered.map(renderProductCard).join("");
+}
+
+function handleCollectionSearch(val) {
+  state.searchQuery = val;
+  const filtered = getFilteredCollectionProducts();
+  const grid = document.getElementById("collection-grid");
+  const countEl = document.getElementById("collection-count");
+  const clearBtn = document.getElementById("collection-search-clear");
+  if (grid) grid.innerHTML = renderCollectionGridHtml(filtered);
+  if (countEl) countEl.textContent = `${filtered.length} ${filtered.length === 1 ? "patch" : "patches"}`;
+  if (clearBtn) clearBtn.classList.toggle("hidden", !val.trim());
+}
+
+function clearCollectionSearch() {
+  state.searchQuery = "";
+  const input = document.getElementById("collection-search-input");
+  if (input) { input.value = ""; input.focus(); }
+  handleCollectionSearch("");
+}
+
+function renderCollection() {
+  const { categories } = window.STORE_DATA;
+  const filtered = getFilteredCollectionProducts();
   const activeCat = categories.find((c) => c.id === state.activeCategory);
 
   return `
     <section class="max-w-[1320px] mx-auto px-5 sm:px-8 pt-28 pb-10">
-      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 pb-6 border-b border-[#DCD8D4]">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-5 pb-6 border-b border-[#DCD8D4]">
         <div>
           <div class="text-[11px] font-semibold uppercase tracking-[0.22em] text-[#815433] mb-2">Ready-To-Ship Archive</div>
           <h1 class="font-serif-editorial text-3xl sm:text-[44px] font-medium text-[#090E0B]">${activeCat ? activeCat.title : "All Iron-On Patches"}</h1>
         </div>
-        <select onchange="state.sortBy = this.value; render();" class="text-xs font-semibold uppercase tracking-wider border border-[#DCD8D4] rounded-[2px] px-3.5 py-2.5 bg-[#FCF9F7] self-start">
-          <option value="featured" ${state.sortBy === "featured" ? "selected" : ""}>Sort: Featured</option>
-          <option value="price-asc" ${state.sortBy === "price-asc" ? "selected" : ""}>Price: Low to High</option>
-          <option value="price-desc" ${state.sortBy === "price-desc" ? "selected" : ""}>Price: High to Low</option>
-        </select>
+        <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 w-full md:w-auto">
+          <!-- Parisian Editorial Keyword Search Box -->
+          <div class="relative flex-1 sm:w-72">
+            <svg class="w-4 h-4 text-[#747874] absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+            <input id="collection-search-input" type="text" value="${state.searchQuery.replace(/"/g, "&quot;")}"
+              oninput="handleCollectionSearch(this.value)"
+              placeholder="Search patches (e.g. western, bow, sports)..."
+              class="w-full bg-[#FCF9F7] border border-[#DCD8D4] focus:border-[#090E0B] rounded-[2px] pl-10 pr-8 py-2.5 text-xs text-[#090E0B] placeholder:text-[#747874] focus:outline-none transition" />
+            <button id="collection-search-clear" onclick="clearCollectionSearch()" aria-label="Clear search"
+              class="${state.searchQuery.trim() ? "" : "hidden"} absolute right-2.5 top-1/2 -translate-y-1/2 text-[#747874] hover:text-[#090E0B] text-base leading-none">&times;</button>
+          </div>
+          <select onchange="state.sortBy = this.value; render();" class="text-xs font-semibold uppercase tracking-wider border border-[#DCD8D4] rounded-[2px] px-3.5 py-2.5 bg-[#FCF9F7]">
+            <option value="featured" ${state.sortBy === "featured" ? "selected" : ""}>Sort: Featured</option>
+            <option value="price-asc" ${state.sortBy === "price-asc" ? "selected" : ""}>Price: Low to High</option>
+            <option value="price-desc" ${state.sortBy === "price-desc" ? "selected" : ""}>Price: High to Low</option>
+          </select>
+        </div>
       </div>
-      <div class="flex flex-wrap gap-2 py-6">
-        <button onclick="state.activeCategory='all'; render();"
-          class="px-4 py-2 rounded-[2px] text-[11px] font-semibold uppercase tracking-[0.14em] border transition ${state.activeCategory === "all" ? "bg-[#090E0B] text-white border-[#090E0B]" : "bg-transparent text-[#444845] border-[#DCD8D4] hover:border-[#090E0B]"}">
-          All
-        </button>
-        ${categories.map((c) => `
-          <button onclick="state.activeCategory='${c.id}'; render();"
-            class="px-4 py-2 rounded-[2px] text-[11px] font-semibold uppercase tracking-[0.14em] border transition ${state.activeCategory === c.id ? "bg-[#090E0B] text-white border-[#090E0B]" : "bg-transparent text-[#444845] border-[#DCD8D4] hover:border-[#090E0B]"}">
-            ${c.title}
+
+      <div class="flex flex-wrap items-center justify-between gap-3 py-6">
+        <div class="flex flex-wrap gap-2">
+          <button onclick="state.activeCategory='all'; render();"
+            class="px-4 py-2 rounded-[2px] text-[11px] font-semibold uppercase tracking-[0.14em] border transition ${state.activeCategory === "all" ? "bg-[#090E0B] text-white border-[#090E0B]" : "bg-transparent text-[#444845] border-[#DCD8D4] hover:border-[#090E0B]"}">
+            All
           </button>
-        `).join("")}
+          ${categories.map((c) => `
+            <button onclick="state.activeCategory='${c.id}'; render();"
+              class="px-4 py-2 rounded-[2px] text-[11px] font-semibold uppercase tracking-[0.14em] border transition ${state.activeCategory === c.id ? "bg-[#090E0B] text-white border-[#090E0B]" : "bg-transparent text-[#444845] border-[#DCD8D4] hover:border-[#090E0B]"}">
+              ${c.title}
+            </button>
+          `).join("")}
+        </div>
+        <div id="collection-count" class="font-mono-spec text-[11px] uppercase tracking-wider text-[#747874]">
+          ${filtered.length} ${filtered.length === 1 ? "patch" : "patches"}
+        </div>
       </div>
-      <div class="grid grid-cols-2 lg:grid-cols-4 gap-x-4 gap-y-8 sm:gap-x-6 sm:gap-y-10 mt-4">
-        ${filtered.map(renderProductCard).join("")}
+
+      <div id="collection-grid" class="grid grid-cols-2 lg:grid-cols-4 gap-x-4 gap-y-8 sm:gap-x-6 sm:gap-y-10 mt-2">
+        ${renderCollectionGridHtml(filtered)}
       </div>
     </section>
   `;
