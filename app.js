@@ -138,7 +138,24 @@ setInterval(() => {
   if (state.view === "home" && !state.heroPaused) setHeroSlide(state.heroIndex + 1);
 }, 7000);
 
+function syncStaticCollectionMenus() {
+  const { categories } = window.STORE_DATA;
+  const mob = document.getElementById("mobile-collections-nav");
+  if (mob) {
+    mob.innerHTML = categories.map((c) =>
+      `<button onclick="navigate('collection', '${c.id}'); toggleMobileMenu(false);" class="text-left py-0.5 text-[#444845] hover:text-[#815433]">${c.title}</button>`
+    ).join("");
+  }
+  const foot = document.getElementById("footer-collections-nav");
+  if (foot) {
+    foot.innerHTML = categories.slice(0, 6).map((c) =>
+      `<li><button onclick="navigate('collection', '${c.id}')" class="hover:text-[#815433] transition">${c.title}</button></li>`
+    ).join("") + `<li><button onclick="navigate('collection', 'all')" class="text-[#815433] font-semibold hover:underline">All ${categories.length} Collections &rarr;</button></li>`;
+  }
+}
+
 function render() {
+  syncStaticCollectionMenus();
   const root = document.getElementById("app-root");
   if (state.view === "home") root.innerHTML = renderHome();
   else if (state.view === "collection") root.innerHTML = renderCollection();
@@ -152,21 +169,34 @@ function renderHome() {
   const slide = window.SITE_CONFIG.heroSlides[state.heroIndex];
   const { categories, products, customPricing } = window.STORE_DATA;
 
+  // Curated 12-item round-robin showcase across all 10 collections (keeps Home scannable instead of 22,000px!)
+  const byCat = {};
+  products.forEach((p) => { (byCat[p.category] = byCat[p.category] || []).push(p); });
+  const featured = [];
+  let round = 0;
+  while (featured.length < 12 && round < 4) {
+    for (const c of categories) {
+      if (featured.length >= 12) break;
+      if (byCat[c.id] && byCat[c.id][round]) featured.push(byCat[c.id][round]);
+    }
+    round++;
+  }
+
   return `
     <!-- 1. Parisian Editorial Full-Bleed Hero -->
     <section class="relative h-[84vh] min-h-[560px] max-h-[820px] w-full overflow-hidden bg-[#090E0B]"
       onmouseenter="state.heroPaused=true" onmouseleave="state.heroPaused=false">
       <img src="${slide.image}" alt="Editorial Hero" class="hero-slide-img absolute inset-0 w-full h-full object-cover opacity-80" />
-      <div class="absolute inset-0 bg-gradient-to-b from-[#090E0B]/50 via-[#090E0B]/40 to-[#090E0B]/70"></div>
+      <div class="absolute inset-0 bg-gradient-to-b from-[#090E0B]/55 via-[#090E0B]/45 to-[#090E0B]/72"></div>
 
       <div class="relative z-10 h-full max-w-[1320px] mx-auto px-6 sm:px-10 flex flex-col items-center justify-center text-center text-white pt-16">
-        <span class="anim-sub text-[10px] sm:text-[11px] font-semibold uppercase tracking-[0.28em] text-[#FFEDE4] mb-5">
+        <span class="anim-sub text-[10px] sm:text-[11px] font-semibold uppercase tracking-[0.26em] text-[#FFEDE4] bg-[#090E0B]/40 backdrop-blur-xs px-3.5 py-1 rounded-[2px] mb-5">
           ${t(slide.eyebrowKey)}
         </span>
         <h1 class="anim-title font-serif-editorial text-4xl sm:text-5xl md:text-[64px] font-medium leading-[1.08] tracking-[-0.015em] max-w-4xl">
           ${t(slide.titleKey)}
         </h1>
-        <p class="anim-sub text-sm sm:text-base text-white/85 max-w-xl mt-6 leading-relaxed font-light">
+        <p class="anim-sub text-sm sm:text-base text-white/90 max-w-xl mt-6 leading-relaxed font-light">
           ${t(slide.subtitleKey)}
         </p>
         <div class="anim-cta mt-10 flex flex-col sm:flex-row items-center justify-center gap-3.5 w-full sm:w-auto">
@@ -218,8 +248,8 @@ function renderHome() {
         ${categories.map((cat) => `
           <button onclick="navigate('collection', '${cat.id}')" class="group text-left">
             <div class="relative aspect-[4/5] overflow-hidden bg-[#F0EDEC] rounded-[2px]">
-              <img src="${cat.image}" alt="${cat.title}" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-[1.03]" />
-              <div class="absolute inset-0 bg-gradient-to-t from-[#090E0B]/60 via-transparent to-transparent"></div>
+              <img src="${cat.image}" alt="${cat.title}" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-[1.03]" />
+              <div class="absolute inset-0 bg-gradient-to-t from-[#090E0B]/65 via-transparent to-transparent"></div>
               ${cat.badge ? `<span class="absolute top-3 left-3 bg-[#FCF9F7]/95 text-[#090E0B] font-mono-spec text-[10px] uppercase tracking-wider px-2 py-0.5 rounded-[2px]">${cat.badge}</span>` : ""}
               <div class="absolute bottom-4 left-4 right-4 text-white">
                 <h3 class="font-serif-editorial text-lg sm:text-xl leading-snug">${cat.title}</h3>
@@ -231,7 +261,7 @@ function renderHome() {
       </div>
     </section>
 
-    <!-- 3. Ready-to-Ship Bestsellers Grid -->
+    <!-- 3. Ready-to-Ship Bestsellers Grid (12 Curated Highlights) -->
     <section class="bg-[#F6F3F2] mt-20 sm:mt-24 py-20 sm:py-24 border-y border-[#DCD8D4]">
       <div class="max-w-[1320px] mx-auto px-5 sm:px-8">
         <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
@@ -242,7 +272,14 @@ function renderHome() {
           <p class="text-sm text-[#444845] max-w-md">${t("sec_best_sub")}</p>
         </div>
         <div class="grid grid-cols-2 lg:grid-cols-4 gap-x-4 gap-y-8 sm:gap-x-6 sm:gap-y-10">
-          ${products.map(renderProductCard).join("")}
+          ${featured.map(renderProductCard).join("")}
+        </div>
+        <div class="mt-12 text-center">
+          <button onclick="navigate('collection', 'all')"
+            class="btn-svg bg-[#090E0B] hover:bg-[#815433] text-white text-[11px] font-semibold uppercase tracking-[0.2em] px-9 py-4 rounded-[2px] inline-flex items-center gap-2.5 transition">
+            <span>Explore All ${products.length} Ready-to-Ship Patches</span>
+            ${ICONS.arrowRight}
+          </button>
         </div>
       </div>
     </section>
@@ -251,7 +288,7 @@ function renderHome() {
     <section class="max-w-[1320px] mx-auto px-5 sm:px-8 py-20 sm:py-28 space-y-20 sm:space-y-28">
       <div class="grid lg:grid-cols-12 gap-10 sm:gap-14 items-center">
         <div class="lg:col-span-6 aspect-[4/3] overflow-hidden bg-[#F0EDEC] rounded-[2px]">
-          <img src="https://images.unsplash.com/photo-1618354691373-d851c5c3a990?auto=format&fit=crop&w=1000&q=80" alt="Atelier Craft" class="w-full h-full object-cover" />
+          <img src="./assets/hero/hero_custom_studio.webp" alt="Atelier Craft Studio" loading="lazy" class="w-full h-full object-cover" />
         </div>
         <div class="lg:col-span-6 lg:pl-6">
           <div class="text-[11px] font-semibold uppercase tracking-[0.22em] text-[#815433] mb-3">${t("sec_zig1_tag")}</div>
@@ -333,7 +370,7 @@ function getFilteredCollectionProducts() {
     const matchCat = state.activeCategory === "all" || p.category === state.activeCategory;
     if (!matchCat) return false;
     if (!q) return true;
-    const haystack = [p.title, p.category, p.description, p.size, p.badge, p.stitchLabel].filter(Boolean).join(" ").toLowerCase();
+    const haystack = [p.sku, p.title, p.category, p.description, p.size, p.badge, p.stitchLabel].filter(Boolean).join(" ").toLowerCase();
     return haystack.includes(q);
   });
   if (state.sortBy === "price-asc") filtered = [...filtered].sort((a, b) => a.price - b.price);
@@ -397,7 +434,7 @@ function renderCollection() {
             <svg class="w-4 h-4 text-[#747874] absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
             <input id="collection-search-input" type="text" value="${state.searchQuery.replace(/"/g, "&quot;")}"
               oninput="handleCollectionSearch(this.value)"
-              placeholder="Search patches (e.g. western, bow, sports)..."
+              placeholder="Search SKU, western, bow, sports..."
               class="w-full bg-[#FCF9F7] border border-[#DCD8D4] focus:border-[#090E0B] rounded-[2px] pl-10 pr-8 py-2.5 text-xs text-[#090E0B] placeholder:text-[#747874] focus:outline-none transition" />
             <button id="collection-search-clear" onclick="clearCollectionSearch()" aria-label="Clear search"
               class="${state.searchQuery.trim() ? "" : "hidden"} absolute right-2.5 top-1/2 -translate-y-1/2 text-[#747874] hover:text-[#090E0B] text-base leading-none">&times;</button>
@@ -603,34 +640,89 @@ function handleCustomImageUpload(event) {
   reader.readAsDataURL(file);
 }
 
+let _modalProductId = null;
+let _modalImgIdx = 0;
+
+function getProductGallery(p) {
+  if (p.images && typeof p.images === "object") {
+    return [
+      { label: "Studio", src: p.images.display || p.image },
+      { label: "Size & Spec", src: p.images.size || p.images.display || p.image },
+      { label: "Denim", src: p.images.scene1 || p.images.display || p.image },
+      { label: (p.lifestyleType || "Lifestyle").replace(" Scene", ""), src: p.images.scene2 || p.images.scene1 || p.image }
+    ];
+  }
+  return [{ label: "Studio", src: p.image }];
+}
+
 function openProductModal(id) {
-  const p = window.STORE_DATA.products.find((x) => x.id === id);
+  _modalProductId = id;
+  _modalImgIdx = 0;
+  renderProductModal();
+  document.getElementById("product-modal").classList.remove("hidden");
+}
+
+function setModalGalleryIdx(idx) {
+  _modalImgIdx = idx;
+  renderProductModal();
+}
+
+function renderProductModal() {
+  const p = window.STORE_DATA.products.find((x) => x.id === _modalProductId);
   if (!p) return;
+  const gallery = getProductGallery(p);
+  const active = gallery[_modalImgIdx] || gallery[0];
   document.getElementById("product-modal-content").innerHTML = `
-    <div class="p-6 sm:p-10">
-      <div class="flex justify-end">
-        <button onclick="closeProductModal()" class="text-[#747874] hover:text-[#090E0B] text-2xl leading-none">&times;</button>
-      </div>
-      <div class="grid md:grid-cols-2 gap-8 items-center mt-2">
-        <div class="aspect-square bg-white border border-[#DCD8D4]/70 p-6 overflow-hidden rounded-[2px] flex items-center justify-center">
-          <img src="${p.image}" alt="${p.title}" class="w-full h-full object-contain" />
+    <div class="sticky top-0 z-10 bg-[#FCF9F7]/95 backdrop-blur-xs px-6 sm:px-8 py-3.5 border-b border-[#DCD8D4] flex items-center justify-between">
+      <span class="font-mono-spec text-[11px] uppercase tracking-wider text-[#815433]">${p.sku || p.id} · ${p.categoryTitle || p.category}</span>
+      <button onclick="closeProductModal()" aria-label="Close" class="text-[#444845] hover:text-[#090E0B] text-2xl leading-none px-1">&times;</button>
+    </div>
+    <div class="p-6 sm:p-8">
+      <div class="grid md:grid-cols-12 gap-7 items-start">
+        <div class="md:col-span-6 space-y-2.5">
+          <div class="relative aspect-square bg-white border border-[#DCD8D4]/80 overflow-hidden rounded-[2px] flex items-center justify-center">
+            <img src="${active.src}" alt="${p.title} - ${active.label}" class="w-full h-full object-cover" />
+            <span class="absolute top-3 left-3 bg-[#090E0B]/80 text-white font-mono-spec text-[10px] uppercase tracking-wider px-2.5 py-1 rounded-[2px]">
+              ${_modalImgIdx + 1}/${gallery.length} · ${active.label}
+            </span>
+          </div>
+          ${gallery.length > 1 ? `
+            <div class="grid grid-cols-4 gap-2">
+              ${gallery.map((g, i) => `
+                <button onclick="setModalGalleryIdx(${i})"
+                  class="border ${i === _modalImgIdx ? "border-[#090E0B] ring-1 ring-[#090E0B]" : "border-[#DCD8D4] hover:border-[#815433]"} rounded-[2px] overflow-hidden bg-white text-left transition">
+                  <div class="aspect-square overflow-hidden">
+                    <img src="${g.src}" alt="${g.label}" class="w-full h-full object-cover" />
+                  </div>
+                  <div class="px-1 py-1 text-[9px] font-mono-spec uppercase text-center truncate ${i === _modalImgIdx ? "bg-[#090E0B] text-white" : "text-[#444845]"}">${g.label}</div>
+                </button>
+              `).join("")}
+            </div>
+          ` : ""}
         </div>
-        <div>
+        <div class="md:col-span-6">
           <div class="font-mono-spec text-[11px] uppercase tracking-wider text-[#815433] mb-2">${p.size} · ${p.backing}</div>
-          <h2 class="font-serif-editorial text-2xl sm:text-3xl text-[#090E0B]">${p.title}</h2>
-          <div class="mt-3 font-mono-spec text-xl text-[#090E0B]">${fmtPrice(p.price)}</div>
+          <h2 class="font-serif-editorial text-2xl sm:text-3xl text-[#090E0B] leading-snug">${p.title}</h2>
+          <div class="mt-3 font-mono-spec text-lg text-[#090E0B]">
+            ${Number(p.price) > 0 ? fmtPrice(p.price) : `<span class="text-xs uppercase tracking-wider text-[#815433]">Price on Request</span>`}
+          </div>
           <p class="text-sm text-[#444845] mt-4 leading-relaxed">${p.description}</p>
-          <div class="mt-6 p-4 bg-[#F6F3F2] border border-[#DCD8D4] rounded-[2px] text-xs text-[#444845] leading-relaxed">
+          <div class="mt-5 p-4 bg-[#F6F3F2] border border-[#DCD8D4] rounded-[2px] grid grid-cols-2 gap-x-4 gap-y-2 text-xs">
+            <div class="min-w-0"><span class="text-[#747874]">Size:</span> <strong class="text-[#090E0B]">${p.sizeCm || p.size}</strong></div>
+            <div class="min-w-0"><span class="text-[#747874]">Inches:</span> <strong class="text-[#090E0B]">${p.sizeIn || "-"}</strong></div>
+            <div class="min-w-0"><span class="text-[#747874]">Craft:</span> <strong class="text-[#090E0B] break-words">${p.craft || "Embroidery"}</strong></div>
+            <div class="min-w-0"><span class="text-[#747874]">Series:</span> <strong class="text-[#090E0B] break-words">${p.series || p.categoryTitle || p.category}</strong></div>
+          </div>
+          <div class="mt-4 p-3.5 bg-[#FCF9F7] border border-[#DCD8D4] rounded-[2px] text-xs text-[#444845] leading-relaxed">
             <strong class="text-[#090E0B] uppercase tracking-wider">Application:</strong> Preheat iron to Cotton (no steam). Cover with a thin cloth and press firmly for 30 seconds.
           </div>
-          <button onclick="addStockToCart('${p.id}'); closeProductModal();" class="mt-6 w-full bg-[#090E0B] hover:bg-[#815433] text-white text-[11px] font-semibold uppercase tracking-[0.18em] py-4 rounded-[2px] transition">
-            Add to Bag — ${fmtPrice(p.price)}
+          <button onclick="addStockToCart('${p.id}'); closeProductModal();" class="mt-5 w-full bg-[#090E0B] hover:bg-[#815433] text-white text-[11px] font-semibold uppercase tracking-[0.18em] py-4 rounded-[2px] transition">
+            ${Number(p.price) > 0 ? `Add to Bag — ${fmtPrice(p.price)}` : "Add to Inquiry Bag"}
           </button>
         </div>
       </div>
     </div>
   `;
-  document.getElementById("product-modal").classList.remove("hidden");
 }
 
 function closeProductModal() {
