@@ -1,4 +1,4 @@
-// PATCHCRAFT Storefront Catalog Data (180 Individual Ready-to-Ship SKUs · 10 Collections)
+// PATCHCRAFT Storefront Catalog Data (226 Ready-to-Ship SKUs · 46 Amazon HD + 180 Factory SKUs · 10 Collections)
 window.SITE_CONFIG = {
   "brandName": "PATCHCRAFT",
   "whatsappNumber": "8618257088051",
@@ -317,7 +317,7 @@ window.I18N = {
 };
 
 window.STORE_DATA = {
-  "catalogVersion": "2026-12-25-v2-180skus",
+  "catalogVersion": "2026-12-31-v3-amazon-hd",
   "currencies": {
     "USD": {
       "symbol": "$",
@@ -405,6 +405,1294 @@ window.STORE_DATA = {
     }
   ],
   "products": [
+    {
+      "id": "amz1-01",
+      "sku": "AMZ1-01",
+      "handle": "amz1-01-i-love-me",
+      "title": "I Love Me Self-Love Embroidered Patch Set",
+      "series": "I Love Me Self-Love Embroidered Patch Set",
+      "category": "faith-quotes",
+      "categoryTitle": "Faith & Quotes",
+      "price": null,
+      "compareAt": null,
+      "size": "Assorted Set · 5.0–8.5 cm (2.0\"–3.3\")",
+      "sizeCm": "5.0–8.5 cm",
+      "sizeIn": "2.0\"–3.3\"",
+      "weightG": 25,
+      "craft": "High-Density Embroidery / Heat-applied",
+      "backing": "Iron-On (Heat Seal)",
+      "lifestyleType": "Apparel & Accessories Scene",
+      "badge": "HD Amazon",
+      "shopifyVariantId": "",
+      "image": "./assets/amazon/i-love-me/img_1.webp",
+      "images": {
+        "display": "./assets/amazon/i-love-me/img_1.webp",
+        "size": "./assets/amazon/i-love-me/img_2.webp",
+        "scene1": "./assets/amazon/i-love-me/img_3.webp",
+        "scene2": "./assets/amazon/i-love-me/img_4.webp"
+      },
+      "description": "Empowering 'I Love Me' self-love embroidered iron-on patch set with crisp lettering and durable heat-seal backing for jackets, totes, and denim."
+    },
+    {
+      "id": "amz1-02",
+      "sku": "AMZ1-02",
+      "handle": "amz1-02-gameday",
+      "title": "Game Day Sports Spirit Embroidered Patch Set",
+      "series": "Game Day Sports Spirit Embroidered Patch Set",
+      "category": "sports-team",
+      "categoryTitle": "Sports & Team",
+      "price": null,
+      "compareAt": null,
+      "size": "Assorted Set · 5.0–8.5 cm (2.0\"–3.3\")",
+      "sizeCm": "5.0–8.5 cm",
+      "sizeIn": "2.0\"–3.3\"",
+      "weightG": 25,
+      "craft": "High-Density Embroidery / Heat-applied",
+      "backing": "Iron-On (Heat Seal)",
+      "lifestyleType": "Apparel & Accessories Scene",
+      "badge": "HD Amazon",
+      "shopifyVariantId": "",
+      "image": "./assets/amazon/gameday/img_1.webp",
+      "images": {
+        "display": "./assets/amazon/gameday/img_1.webp",
+        "size": "./assets/amazon/gameday/img_2.webp",
+        "scene1": "./assets/amazon/gameday/img_3.webp",
+        "scene2": "./assets/amazon/gameday/img_4.webp"
+      },
+      "description": "Bold Game Day embroidered iron-on patches crafted for jerseys, hoodies, caps, and tailgate gear with vibrant team-ready stitching."
+    },
+    {
+      "id": "amz1-03",
+      "sku": "AMZ1-03",
+      "handle": "amz1-03-cactus-desert",
+      "title": "Desert Cactus & Succulent Embroidered Patch Set",
+      "series": "Desert Cactus & Succulent Embroidered Patch Set",
+      "category": "animals-nature-life",
+      "categoryTitle": "Animals, Nature & Life",
+      "price": null,
+      "compareAt": null,
+      "size": "Assorted Set · 5.0–8.5 cm (2.0\"–3.3\")",
+      "sizeCm": "5.0–8.5 cm",
+      "sizeIn": "2.0\"–3.3\"",
+      "weightG": 25,
+      "craft": "High-Density Embroidery / Heat-applied",
+      "backing": "Iron-On (Heat Seal)",
+      "lifestyleType": "Apparel & Accessories Scene",
+      "badge": "HD Amazon",
+      "shopifyVariantId": "",
+      "image": "./assets/amazon/cactus-desert/img_1.webp",
+      "images": {
+        "display": "./assets/amazon/cactus-desert/img_1.webp",
+        "size": "./assets/amazon/cactus-desert/img_2.webp",
+        "scene1": "./assets/amazon/cactus-desert/img_3.webp",
+        "scene2": "./assets/amazon/cactus-desert/img_4.webp"
+      },
+      "description": "Colorful desert cactus and botanical succulent iron-on patches with dense embroidery, perfect for denim jackets, backpacks, and hats."
+    },
+    {
+      "id": "amz1-04",
+      "sku": "AMZ1-04",
+      "handle": "amz1-04-guitar-music",
+      "title": "Rock & Acoustic Guitar Embroidered Patch Set",
+      "series": "Rock & Acoustic Guitar Embroidered Patch Set",
+      "category": "culture-statement",
+      "categoryTitle": "Culture & Statement",
+      "price": null,
+      "compareAt": null,
+      "size": "Assorted Set · 5.0–8.5 cm (2.0\"–3.3\")",
+      "sizeCm": "5.0–8.5 cm",
+      "sizeIn": "2.0\"–3.3\"",
+      "weightG": 25,
+      "craft": "High-Density Embroidery / Heat-applied",
+      "backing": "Iron-On (Heat Seal)",
+      "lifestyleType": "Apparel & Accessories Scene",
+      "badge": "HD Amazon",
+      "shopifyVariantId": "",
+      "image": "./assets/amazon/guitar-music/img_1.webp",
+      "images": {
+        "display": "./assets/amazon/guitar-music/img_1.webp",
+        "size": "./assets/amazon/guitar-music/img_2.webp",
+        "scene1": "./assets/amazon/guitar-music/img_3.webp",
+        "scene2": "./assets/amazon/guitar-music/img_4.webp"
+      },
+      "description": "Vintage rock and acoustic guitar embroidered iron-on patches ideal for music lovers, gig bags, denim vests, and festival jackets."
+    },
+    {
+      "id": "amz1-05",
+      "sku": "AMZ1-05",
+      "handle": "amz1-05-easter-holiday",
+      "title": "Easter Bunny & Spring Egg Embroidered Patch Set",
+      "series": "Easter Bunny & Spring Egg Embroidered Patch Set",
+      "category": "festive-holiday",
+      "categoryTitle": "Festive & Holiday",
+      "price": null,
+      "compareAt": null,
+      "size": "Assorted Set · 5.0–8.5 cm (2.0\"–3.3\")",
+      "sizeCm": "5.0–8.5 cm",
+      "sizeIn": "2.0\"–3.3\"",
+      "weightG": 25,
+      "craft": "High-Density Embroidery / Heat-applied",
+      "backing": "Iron-On (Heat Seal)",
+      "lifestyleType": "Apparel & Accessories Scene",
+      "badge": "HD Amazon",
+      "shopifyVariantId": "",
+      "image": "./assets/amazon/easter-holiday/img_1.webp",
+      "images": {
+        "display": "./assets/amazon/easter-holiday/img_1.webp",
+        "size": "./assets/amazon/easter-holiday/img_2.webp",
+        "scene1": "./assets/amazon/easter-holiday/img_3.webp",
+        "scene2": "./assets/amazon/easter-holiday/img_4.webp"
+      },
+      "description": "Festive Easter bunny, pastel egg, and spring motif embroidered iron-on patches for seasonal outfits, baskets, and DIY crafts."
+    },
+    {
+      "id": "amz1-06",
+      "sku": "AMZ1-06",
+      "handle": "amz1-06-alphabet-letters",
+      "title": "Classic Embroidered Alphabet Letter Patch Set",
+      "series": "Classic Embroidered Alphabet Letter Patch Set",
+      "category": "letters-personalisation",
+      "categoryTitle": "Letters & Personalisation",
+      "price": null,
+      "compareAt": null,
+      "size": "Assorted Set · 5.0–8.5 cm (2.0\"–3.3\")",
+      "sizeCm": "5.0–8.5 cm",
+      "sizeIn": "2.0\"–3.3\"",
+      "weightG": 25,
+      "craft": "High-Density Embroidery / Heat-applied",
+      "backing": "Iron-On (Heat Seal)",
+      "lifestyleType": "Apparel & Accessories Scene",
+      "badge": "HD Amazon",
+      "shopifyVariantId": "",
+      "image": "./assets/amazon/alphabet-letters/img_1.webp",
+      "images": {
+        "display": "./assets/amazon/alphabet-letters/img_1.webp",
+        "size": "./assets/amazon/alphabet-letters/img_2.webp",
+        "scene1": "./assets/amazon/alphabet-letters/img_3.webp",
+        "scene2": "./assets/amazon/alphabet-letters/img_4.webp"
+      },
+      "description": "Versatile embroidered alphabet iron-on letter patches for custom monograms, names, and personalized denim, caps, and varsity jackets."
+    },
+    {
+      "id": "amz1-07",
+      "sku": "AMZ1-07",
+      "handle": "amz1-07-valentines-heart",
+      "title": "Valentine's Day Heart Embroidered Patch Set",
+      "series": "Valentine's Day Heart Embroidered Patch Set",
+      "category": "festive-holiday",
+      "categoryTitle": "Festive & Holiday",
+      "price": null,
+      "compareAt": null,
+      "size": "Assorted Set · 5.0–8.5 cm (2.0\"–3.3\")",
+      "sizeCm": "5.0–8.5 cm",
+      "sizeIn": "2.0\"–3.3\"",
+      "weightG": 25,
+      "craft": "High-Density Embroidery / Heat-applied",
+      "backing": "Iron-On (Heat Seal)",
+      "lifestyleType": "Apparel & Accessories Scene",
+      "badge": "HD Amazon",
+      "shopifyVariantId": "",
+      "image": "./assets/amazon/valentines-heart/img_1.webp",
+      "images": {
+        "display": "./assets/amazon/valentines-heart/img_1.webp",
+        "size": "./assets/amazon/valentines-heart/img_2.webp",
+        "scene1": "./assets/amazon/valentines-heart/img_3.webp",
+        "scene2": "./assets/amazon/valentines-heart/img_4.webp"
+      },
+      "description": "Romantic Valentine's Day heart embroidered iron-on patches with rich red and pink threads for gifts, sweaters, and denim."
+    },
+    {
+      "id": "amz1-08",
+      "sku": "AMZ1-08",
+      "handle": "amz1-08-travel-wanderlust",
+      "title": "Travel & Wanderlust Adventure Embroidered Patch",
+      "series": "Travel & Wanderlust Adventure Embroidered Patch",
+      "category": "animals-nature-life",
+      "categoryTitle": "Animals, Nature & Life",
+      "price": null,
+      "compareAt": null,
+      "size": "Assorted Set · 5.0–8.5 cm (2.0\"–3.3\")",
+      "sizeCm": "5.0–8.5 cm",
+      "sizeIn": "2.0\"–3.3\"",
+      "weightG": 25,
+      "craft": "High-Density Embroidery / Heat-applied",
+      "backing": "Iron-On (Heat Seal)",
+      "lifestyleType": "Apparel & Accessories Scene",
+      "badge": "HD Amazon",
+      "shopifyVariantId": "",
+      "image": "./assets/amazon/travel-wanderlust/img_1.webp",
+      "images": {
+        "display": "./assets/amazon/travel-wanderlust/img_1.webp",
+        "size": "./assets/amazon/travel-wanderlust/img_2.webp",
+        "scene1": "./assets/amazon/travel-wanderlust/img_3.webp",
+        "scene2": "./assets/amazon/travel-wanderlust/img_4.webp"
+      },
+      "description": "Scenic travel and wanderlust embroidered iron-on patch designed for backpacks, luggage, camping gear, and road-trip jackets."
+    },
+    {
+      "id": "amz1-09",
+      "sku": "AMZ1-09",
+      "handle": "amz1-09-heart-lightning",
+      "title": "Heart & Lightning Bolt Chenille Embroidered Patch Set",
+      "series": "Heart & Lightning Bolt Chenille Embroidered Patch Set",
+      "category": "rhinestone-special",
+      "categoryTitle": "Rhinestone & Special Craft",
+      "price": null,
+      "compareAt": null,
+      "size": "Assorted Set · 5.0–8.5 cm (2.0\"–3.3\")",
+      "sizeCm": "5.0–8.5 cm",
+      "sizeIn": "2.0\"–3.3\"",
+      "weightG": 25,
+      "craft": "High-Density Embroidery / Heat-applied",
+      "backing": "Iron-On (Heat Seal)",
+      "lifestyleType": "Apparel & Accessories Scene",
+      "badge": "HD Amazon",
+      "shopifyVariantId": "",
+      "image": "./assets/amazon/heart-lightning/img_1.webp",
+      "images": {
+        "display": "./assets/amazon/heart-lightning/img_1.webp",
+        "size": "./assets/amazon/heart-lightning/img_2.webp",
+        "scene1": "./assets/amazon/heart-lightning/img_3.webp",
+        "scene2": "./assets/amazon/heart-lightning/img_4.webp"
+      },
+      "description": "Eye-catching heart and lightning bolt iron-on patches with vibrant accents, built to customize trucker hats, bags, and streetwear."
+    },
+    {
+      "id": "amz1-10",
+      "sku": "AMZ1-10",
+      "handle": "amz1-10-chenille-gold-numbers",
+      "title": "Gold-Trimmed Chenille Varsity Number Patch Set (0-9)",
+      "series": "Gold-Trimmed Chenille Varsity Number Patch Set (0-9)",
+      "category": "letters-personalisation",
+      "categoryTitle": "Letters & Personalisation",
+      "price": null,
+      "compareAt": null,
+      "size": "Assorted Set · 5.0–8.5 cm (2.0\"–3.3\")",
+      "sizeCm": "5.0–8.5 cm",
+      "sizeIn": "2.0\"–3.3\"",
+      "weightG": 25,
+      "craft": "High-Density Embroidery / Heat-applied",
+      "backing": "Iron-On (Heat Seal)",
+      "lifestyleType": "Apparel & Accessories Scene",
+      "badge": "HD Amazon",
+      "shopifyVariantId": "",
+      "image": "./assets/amazon/chenille-gold-numbers/img_1.webp",
+      "images": {
+        "display": "./assets/amazon/chenille-gold-numbers/img_1.webp",
+        "size": "./assets/amazon/chenille-gold-numbers/img_2.webp",
+        "scene1": "./assets/amazon/chenille-gold-numbers/img_3.webp",
+        "scene2": "./assets/amazon/chenille-gold-numbers/img_4.webp"
+      },
+      "description": "Plush varsity chenille number iron-on patches bordered with metallic gold trim for letterman jackets, sports jerseys, and custom gear."
+    },
+    {
+      "id": "amz1-11",
+      "sku": "AMZ1-11",
+      "handle": "amz1-11-taylor-pop-era",
+      "title": "Pop Music Era Concert Embroidered Patch Set",
+      "series": "Pop Music Era Concert Embroidered Patch Set",
+      "category": "culture-statement",
+      "categoryTitle": "Culture & Statement",
+      "price": null,
+      "compareAt": null,
+      "size": "Assorted Set · 5.0–8.5 cm (2.0\"–3.3\")",
+      "sizeCm": "5.0–8.5 cm",
+      "sizeIn": "2.0\"–3.3\"",
+      "weightG": 25,
+      "craft": "High-Density Embroidery / Heat-applied",
+      "backing": "Iron-On (Heat Seal)",
+      "lifestyleType": "Apparel & Accessories Scene",
+      "badge": "HD Amazon",
+      "shopifyVariantId": "",
+      "image": "./assets/amazon/taylor-pop-era/img_1.webp",
+      "images": {
+        "display": "./assets/amazon/taylor-pop-era/img_1.webp",
+        "size": "./assets/amazon/taylor-pop-era/img_2.webp",
+        "scene1": "./assets/amazon/taylor-pop-era/img_3.webp",
+        "scene2": "./assets/amazon/taylor-pop-era/img_4.webp"
+      },
+      "description": "Concert-ready pop music era embroidered iron-on patches featuring iconic motifs for tour jackets, totes, and fan merch customization."
+    },
+    {
+      "id": "amz1-12",
+      "sku": "AMZ1-12",
+      "handle": "amz1-12-hunting-dog",
+      "title": "Hunting Dog & Hound Embroidered Patch Set",
+      "series": "Hunting Dog & Hound Embroidered Patch Set",
+      "category": "animals-nature-life",
+      "categoryTitle": "Animals, Nature & Life",
+      "price": null,
+      "compareAt": null,
+      "size": "Assorted Set · 5.0–8.5 cm (2.0\"–3.3\")",
+      "sizeCm": "5.0–8.5 cm",
+      "sizeIn": "2.0\"–3.3\"",
+      "weightG": 25,
+      "craft": "High-Density Embroidery / Heat-applied",
+      "backing": "Iron-On (Heat Seal)",
+      "lifestyleType": "Apparel & Accessories Scene",
+      "badge": "HD Amazon",
+      "shopifyVariantId": "",
+      "image": "./assets/amazon/hunting-dog/img_1.webp",
+      "images": {
+        "display": "./assets/amazon/hunting-dog/img_1.webp",
+        "size": "./assets/amazon/hunting-dog/img_2.webp",
+        "scene1": "./assets/amazon/hunting-dog/img_3.webp",
+        "scene2": "./assets/amazon/hunting-dog/img_4.webp"
+      },
+      "description": "Detailed hunting dog and loyal hound embroidered iron-on patches crafted for outdoor vests, caps, and dog lover apparel."
+    },
+    {
+      "id": "amz1-13",
+      "sku": "AMZ1-13",
+      "handle": "amz1-13-made-in-usa",
+      "title": "Made in USA Patriotic Flag Embroidered Patch Set",
+      "series": "Made in USA Patriotic Flag Embroidered Patch Set",
+      "category": "culture-statement",
+      "categoryTitle": "Culture & Statement",
+      "price": null,
+      "compareAt": null,
+      "size": "Assorted Set · 5.0–8.5 cm (2.0\"–3.3\")",
+      "sizeCm": "5.0–8.5 cm",
+      "sizeIn": "2.0\"–3.3\"",
+      "weightG": 25,
+      "craft": "High-Density Embroidery / Heat-applied",
+      "backing": "Iron-On (Heat Seal)",
+      "lifestyleType": "Apparel & Accessories Scene",
+      "badge": "HD Amazon",
+      "shopifyVariantId": "",
+      "image": "./assets/amazon/made-in-usa/img_1.webp",
+      "images": {
+        "display": "./assets/amazon/made-in-usa/img_1.webp",
+        "size": "./assets/amazon/made-in-usa/img_2.webp",
+        "scene1": "./assets/amazon/made-in-usa/img_3.webp",
+        "scene2": "./assets/amazon/made-in-usa/img_4.webp"
+      },
+      "description": "Classic patriotic American flag and 'Made in USA' embroidered iron-on patches with crisp merrowed borders for caps, workwear, and jackets."
+    },
+    {
+      "id": "amz1-14",
+      "sku": "AMZ1-14",
+      "handle": "amz1-14-blue-denim-western",
+      "title": "Blue Denim & Western Cowboy Embroidered Patch Set",
+      "series": "Blue Denim & Western Cowboy Embroidered Patch Set",
+      "category": "western-cowgirl",
+      "categoryTitle": "Western & Cowgirl",
+      "price": null,
+      "compareAt": null,
+      "size": "Assorted Set · 5.0–8.5 cm (2.0\"–3.3\")",
+      "sizeCm": "5.0–8.5 cm",
+      "sizeIn": "2.0\"–3.3\"",
+      "weightG": 25,
+      "craft": "High-Density Embroidery / Heat-applied",
+      "backing": "Iron-On (Heat Seal)",
+      "lifestyleType": "Apparel & Accessories Scene",
+      "badge": "HD Amazon",
+      "shopifyVariantId": "",
+      "image": "./assets/amazon/blue-denim-western/img_1.webp",
+      "images": {
+        "display": "./assets/amazon/blue-denim-western/img_1.webp",
+        "size": "./assets/amazon/blue-denim-western/img_2.webp",
+        "scene1": "./assets/amazon/blue-denim-western/img_3.webp",
+        "scene2": "./assets/amazon/blue-denim-western/img_4.webp"
+      },
+      "description": "Blue denim-inspired western and cowgirl embroidered iron-on patches for jeans repair, rodeo jackets, boots, and hats."
+    },
+    {
+      "id": "amz1-15",
+      "sku": "AMZ1-15",
+      "handle": "amz1-15-cute-frog",
+      "title": "Cute Cartoon Frog Embroidered Patch Set",
+      "series": "Cute Cartoon Frog Embroidered Patch Set",
+      "category": "animals-nature-life",
+      "categoryTitle": "Animals, Nature & Life",
+      "price": null,
+      "compareAt": null,
+      "size": "Assorted Set · 5.0–8.5 cm (2.0\"–3.3\")",
+      "sizeCm": "5.0–8.5 cm",
+      "sizeIn": "2.0\"–3.3\"",
+      "weightG": 25,
+      "craft": "High-Density Embroidery / Heat-applied",
+      "backing": "Iron-On (Heat Seal)",
+      "lifestyleType": "Apparel & Accessories Scene",
+      "badge": "HD Amazon",
+      "shopifyVariantId": "",
+      "image": "./assets/amazon/cute-frog/img_1.webp",
+      "images": {
+        "display": "./assets/amazon/cute-frog/img_1.webp",
+        "size": "./assets/amazon/cute-frog/img_2.webp",
+        "scene1": "./assets/amazon/cute-frog/img_3.webp",
+        "scene2": "./assets/amazon/cute-frog/img_4.webp"
+      },
+      "description": "Playful cartoon frog embroidered iron-on patches with bright green stitching, great for backpacks, bucket hats, and casual streetwear."
+    },
+    {
+      "id": "amz1-16",
+      "sku": "AMZ1-16",
+      "handle": "amz1-16-sweet-spicy-girl-text",
+      "title": "Black & Pink Sweet-Spicy Girl Slogan Patch Set",
+      "series": "Black & Pink Sweet-Spicy Girl Slogan Patch Set",
+      "category": "funny-slogans",
+      "categoryTitle": "Funny Slogans",
+      "price": null,
+      "compareAt": null,
+      "size": "Assorted Set · 5.0–8.5 cm (2.0\"–3.3\")",
+      "sizeCm": "5.0–8.5 cm",
+      "sizeIn": "2.0\"–3.3\"",
+      "weightG": 25,
+      "craft": "High-Density Embroidery / Heat-applied",
+      "backing": "Iron-On (Heat Seal)",
+      "lifestyleType": "Apparel & Accessories Scene",
+      "badge": "HD Amazon",
+      "shopifyVariantId": "",
+      "image": "./assets/amazon/sweet-spicy-girl-text/img_1.webp",
+      "images": {
+        "display": "./assets/amazon/sweet-spicy-girl-text/img_1.webp",
+        "size": "./assets/amazon/sweet-spicy-girl-text/img_2.webp",
+        "scene1": "./assets/amazon/sweet-spicy-girl-text/img_3.webp",
+        "scene2": "./assets/amazon/sweet-spicy-girl-text/img_4.webp"
+      },
+      "description": "Edgy black-and-pink Y2K slogan embroidered iron-on patches with bold typography for hoodies, denim jackets, and statement bags."
+    },
+    {
+      "id": "amz2-01",
+      "sku": "AMZ2-01",
+      "handle": "amz2-01-mama-embroidered-patches",
+      "title": "MAMA Embroidered Iron-On Patch Set",
+      "series": "MAMA Embroidered Iron-On Patch Set",
+      "category": "letters-personalisation",
+      "categoryTitle": "Letters & Personalisation",
+      "price": null,
+      "compareAt": null,
+      "size": "Assorted Set · 5.0–8.5 cm (2.0\"–3.3\")",
+      "sizeCm": "5.0–8.5 cm",
+      "sizeIn": "2.0\"–3.3\"",
+      "weightG": 25,
+      "craft": "High-Density Embroidery / Heat-applied",
+      "backing": "Iron-On (Heat Seal)",
+      "lifestyleType": "Apparel & Accessories Scene",
+      "badge": "HD Amazon",
+      "shopifyVariantId": "",
+      "image": "./assets/amazon/mama-embroidered-patches/img_1.webp",
+      "images": {
+        "display": "./assets/amazon/mama-embroidered-patches/img_1.webp",
+        "size": "./assets/amazon/mama-embroidered-patches/img_2.webp",
+        "scene1": "./assets/amazon/mama-embroidered-patches/img_3.webp",
+        "scene2": "./assets/amazon/mama-embroidered-patches/img_4.webp"
+      },
+      "description": "Bold MAMA embroidered iron-on patches with vibrant lettering and satin-stitch borders. Perfect for sweatshirts, tote bags, denim jackets, and Mother's Day gifts."
+    },
+    {
+      "id": "amz2-02",
+      "sku": "AMZ2-02",
+      "handle": "amz2-02-trouble-maker-patches",
+      "title": "Trouble Maker Statement Iron-On Patch Set",
+      "series": "Trouble Maker Statement Iron-On Patch Set",
+      "category": "funny-slogans",
+      "categoryTitle": "Funny Slogans",
+      "price": null,
+      "compareAt": null,
+      "size": "Assorted Set · 5.0–8.5 cm (2.0\"–3.3\")",
+      "sizeCm": "5.0–8.5 cm",
+      "sizeIn": "2.0\"–3.3\"",
+      "weightG": 25,
+      "craft": "High-Density Embroidery / Heat-applied",
+      "backing": "Iron-On (Heat Seal)",
+      "lifestyleType": "Apparel & Accessories Scene",
+      "badge": "HD Amazon",
+      "shopifyVariantId": "",
+      "image": "./assets/amazon/trouble-maker-patches/img_1.webp",
+      "images": {
+        "display": "./assets/amazon/trouble-maker-patches/img_1.webp",
+        "size": "./assets/amazon/trouble-maker-patches/img_2.webp",
+        "scene1": "./assets/amazon/trouble-maker-patches/img_3.webp",
+        "scene2": "./assets/amazon/trouble-maker-patches/img_4.webp"
+      },
+      "description": "Playful Trouble Maker embroidered patches with crisp lettering and bold attitude. Easy iron-on or sew-on backing for jackets, hats, and backpacks."
+    },
+    {
+      "id": "amz2-03",
+      "sku": "AMZ2-03",
+      "handle": "amz2-03-faith-christian-patches",
+      "title": "Faith & Inspirational Embroidered Patch Set",
+      "series": "Faith & Inspirational Embroidered Patch Set",
+      "category": "faith-quotes",
+      "categoryTitle": "Faith & Quotes",
+      "price": null,
+      "compareAt": null,
+      "size": "Assorted Set · 5.0–8.5 cm (2.0\"–3.3\")",
+      "sizeCm": "5.0–8.5 cm",
+      "sizeIn": "2.0\"–3.3\"",
+      "weightG": 25,
+      "craft": "High-Density Embroidery / Heat-applied",
+      "backing": "Iron-On (Heat Seal)",
+      "lifestyleType": "Apparel & Accessories Scene",
+      "badge": "HD Amazon",
+      "shopifyVariantId": "",
+      "image": "./assets/amazon/faith-christian-patches/img_1.webp",
+      "images": {
+        "display": "./assets/amazon/faith-christian-patches/img_1.webp",
+        "size": "./assets/amazon/faith-christian-patches/img_2.webp",
+        "scene1": "./assets/amazon/faith-christian-patches/img_3.webp",
+        "scene2": "./assets/amazon/faith-christian-patches/img_4.webp"
+      },
+      "description": "Uplifting faith-inspired embroidered iron-on patches featuring crosses, scripture motifs, and positive quotes for jackets, bags, and hats."
+    },
+    {
+      "id": "amz2-04",
+      "sku": "AMZ2-04",
+      "handle": "amz2-04-kiss-lips-embroidered-patches",
+      "title": "Red Kiss Lips Embroidered Iron-On Patch Set",
+      "series": "Red Kiss Lips Embroidered Iron-On Patch Set",
+      "category": "culture-statement",
+      "categoryTitle": "Culture & Statement",
+      "price": null,
+      "compareAt": null,
+      "size": "Assorted Set · 5.0–8.5 cm (2.0\"–3.3\")",
+      "sizeCm": "5.0–8.5 cm",
+      "sizeIn": "2.0\"–3.3\"",
+      "weightG": 25,
+      "craft": "High-Density Embroidery / Heat-applied",
+      "backing": "Iron-On (Heat Seal)",
+      "lifestyleType": "Apparel & Accessories Scene",
+      "badge": "HD Amazon",
+      "shopifyVariantId": "",
+      "image": "./assets/amazon/kiss-lips-embroidered-patches/img_1.webp",
+      "images": {
+        "display": "./assets/amazon/kiss-lips-embroidered-patches/img_1.webp",
+        "size": "./assets/amazon/kiss-lips-embroidered-patches/img_2.webp",
+        "scene1": "./assets/amazon/kiss-lips-embroidered-patches/img_3.webp",
+        "scene2": "./assets/amazon/kiss-lips-embroidered-patches/img_4.webp"
+      },
+      "description": "Chic embroidered lips and kiss-mark iron-on patches in vivid red and pink tones. Ideal for denim jackets, jeans, caps, and DIY fashion customization."
+    },
+    {
+      "id": "amz2-05",
+      "sku": "AMZ2-05",
+      "handle": "amz2-05-summer-vibes-patches",
+      "title": "Summer Vibes & Tropical Iron-On Patch Set",
+      "series": "Summer Vibes & Tropical Iron-On Patch Set",
+      "category": "animals-nature-life",
+      "categoryTitle": "Animals, Nature & Life",
+      "price": null,
+      "compareAt": null,
+      "size": "Assorted Set · 5.0–8.5 cm (2.0\"–3.3\")",
+      "sizeCm": "5.0–8.5 cm",
+      "sizeIn": "2.0\"–3.3\"",
+      "weightG": 25,
+      "craft": "High-Density Embroidery / Heat-applied",
+      "backing": "Iron-On (Heat Seal)",
+      "lifestyleType": "Apparel & Accessories Scene",
+      "badge": "HD Amazon",
+      "shopifyVariantId": "",
+      "image": "./assets/amazon/summer-vibes-patches/img_1.webp",
+      "images": {
+        "display": "./assets/amazon/summer-vibes-patches/img_1.webp",
+        "size": "./assets/amazon/summer-vibes-patches/img_2.webp",
+        "scene1": "./assets/amazon/summer-vibes-patches/img_3.webp",
+        "scene2": "./assets/amazon/summer-vibes-patches/img_4.webp"
+      },
+      "description": "Bright summer-themed embroidered patches featuring sunshine, tropical fruits, palm trees, and vacation icons for beach totes, hats, and tees."
+    },
+    {
+      "id": "amz2-06",
+      "sku": "AMZ2-06",
+      "handle": "amz2-06-dinosaur-embroidered-patches",
+      "title": "Cute Dinosaur Embroidered Iron-On Patch Set",
+      "series": "Cute Dinosaur Embroidered Iron-On Patch Set",
+      "category": "animals-nature-life",
+      "categoryTitle": "Animals, Nature & Life",
+      "price": null,
+      "compareAt": null,
+      "size": "Assorted Set · 5.0–8.5 cm (2.0\"–3.3\")",
+      "sizeCm": "5.0–8.5 cm",
+      "sizeIn": "2.0\"–3.3\"",
+      "weightG": 25,
+      "craft": "High-Density Embroidery / Heat-applied",
+      "backing": "Iron-On (Heat Seal)",
+      "lifestyleType": "Apparel & Accessories Scene",
+      "badge": "HD Amazon",
+      "shopifyVariantId": "",
+      "image": "./assets/amazon/dinosaur-embroidered-patches/img_1.webp",
+      "images": {
+        "display": "./assets/amazon/dinosaur-embroidered-patches/img_1.webp",
+        "size": "./assets/amazon/dinosaur-embroidered-patches/img_2.webp",
+        "scene1": "./assets/amazon/dinosaur-embroidered-patches/img_3.webp",
+        "scene2": "./assets/amazon/dinosaur-embroidered-patches/img_4.webp"
+      },
+      "description": "Colorful embroidered dinosaur iron-on patches including T-Rex, Triceratops, and Stegosaurus designs. Durable and fun for kids' backpacks, jackets, and jeans."
+    },
+    {
+      "id": "amz2-07",
+      "sku": "AMZ2-07",
+      "handle": "amz2-07-outdoor-mountain-adventure-patches",
+      "title": "Outdoor Mountain & Camping Adventure Patch Set",
+      "series": "Outdoor Mountain & Camping Adventure Patch Set",
+      "category": "animals-nature-life",
+      "categoryTitle": "Animals, Nature & Life",
+      "price": null,
+      "compareAt": null,
+      "size": "Assorted Set · 5.0–8.5 cm (2.0\"–3.3\")",
+      "sizeCm": "5.0–8.5 cm",
+      "sizeIn": "2.0\"–3.3\"",
+      "weightG": 25,
+      "craft": "High-Density Embroidery / Heat-applied",
+      "backing": "Iron-On (Heat Seal)",
+      "lifestyleType": "Apparel & Accessories Scene",
+      "badge": "HD Amazon",
+      "shopifyVariantId": "",
+      "image": "./assets/amazon/outdoor-mountain-adventure-patches/img_1.webp",
+      "images": {
+        "display": "./assets/amazon/outdoor-mountain-adventure-patches/img_1.webp",
+        "size": "./assets/amazon/outdoor-mountain-adventure-patches/img_2.webp",
+        "scene1": "./assets/amazon/outdoor-mountain-adventure-patches/img_3.webp",
+        "scene2": "./assets/amazon/outdoor-mountain-adventure-patches/img_4.webp"
+      },
+      "description": "Nature-inspired embroidered patches showcasing mountain peaks, pine forests, campfires, and hiking trails. Built for backpacks, vests, and outdoor gear."
+    },
+    {
+      "id": "amz2-08",
+      "sku": "AMZ2-08",
+      "handle": "amz2-08-travel-wanderlust-patches",
+      "title": "Travel & Wanderlust Explorer Iron-On Patch Set",
+      "series": "Travel & Wanderlust Explorer Iron-On Patch Set",
+      "category": "animals-nature-life",
+      "categoryTitle": "Animals, Nature & Life",
+      "price": null,
+      "compareAt": null,
+      "size": "Assorted Set · 5.0–8.5 cm (2.0\"–3.3\")",
+      "sizeCm": "5.0–8.5 cm",
+      "sizeIn": "2.0\"–3.3\"",
+      "weightG": 25,
+      "craft": "High-Density Embroidery / Heat-applied",
+      "backing": "Iron-On (Heat Seal)",
+      "lifestyleType": "Apparel & Accessories Scene",
+      "badge": "HD Amazon",
+      "shopifyVariantId": "",
+      "image": "./assets/amazon/travel-wanderlust-patches/img_1.webp",
+      "images": {
+        "display": "./assets/amazon/travel-wanderlust-patches/img_1.webp",
+        "size": "./assets/amazon/travel-wanderlust-patches/img_2.webp",
+        "scene1": "./assets/amazon/travel-wanderlust-patches/img_3.webp",
+        "scene2": "./assets/amazon/travel-wanderlust-patches/img_4.webp"
+      },
+      "description": "Vintage-style travel embroidered patches featuring suitcases, airplanes, compasses, and passport stamps. Great for luggage, duffels, and denim jackets."
+    },
+    {
+      "id": "amz2-09",
+      "sku": "AMZ2-09",
+      "handle": "amz2-09-football-sports-patches",
+      "title": "American Football Game Day Embroidered Patch Set",
+      "series": "American Football Game Day Embroidered Patch Set",
+      "category": "sports-team",
+      "categoryTitle": "Sports & Team",
+      "price": null,
+      "compareAt": null,
+      "size": "Assorted Set · 5.0–8.5 cm (2.0\"–3.3\")",
+      "sizeCm": "5.0–8.5 cm",
+      "sizeIn": "2.0\"–3.3\"",
+      "weightG": 25,
+      "craft": "High-Density Embroidery / Heat-applied",
+      "backing": "Iron-On (Heat Seal)",
+      "lifestyleType": "Apparel & Accessories Scene",
+      "badge": "HD Amazon",
+      "shopifyVariantId": "",
+      "image": "./assets/amazon/football-sports-patches/img_1.webp",
+      "images": {
+        "display": "./assets/amazon/football-sports-patches/img_1.webp",
+        "size": "./assets/amazon/football-sports-patches/img_2.webp",
+        "scene1": "./assets/amazon/football-sports-patches/img_3.webp",
+        "scene2": "./assets/amazon/football-sports-patches/img_4.webp"
+      },
+      "description": "Game-day ready American football embroidered iron-on patches with detailed stitching for jerseys, hoodies, trucker hats, and team spirit gear."
+    },
+    {
+      "id": "amz2-10",
+      "sku": "AMZ2-10",
+      "handle": "amz2-10-rhinestone-bow-patches",
+      "title": "Sparkling Rhinestone Bow Iron-On Patch Set",
+      "series": "Sparkling Rhinestone Bow Iron-On Patch Set",
+      "category": "rhinestone-special",
+      "categoryTitle": "Rhinestone & Special Craft",
+      "price": null,
+      "compareAt": null,
+      "size": "Assorted Set · 5.0–8.5 cm (2.0\"–3.3\")",
+      "sizeCm": "5.0–8.5 cm",
+      "sizeIn": "2.0\"–3.3\"",
+      "weightG": 25,
+      "craft": "High-Density Embroidery / Heat-applied",
+      "backing": "Iron-On (Heat Seal)",
+      "lifestyleType": "Apparel & Accessories Scene",
+      "badge": "HD Amazon",
+      "shopifyVariantId": "",
+      "image": "./assets/amazon/rhinestone-bow-patches/img_1.webp",
+      "images": {
+        "display": "./assets/amazon/rhinestone-bow-patches/img_1.webp",
+        "size": "./assets/amazon/rhinestone-bow-patches/img_2.webp",
+        "scene1": "./assets/amazon/rhinestone-bow-patches/img_3.webp",
+        "scene2": "./assets/amazon/rhinestone-bow-patches/img_4.webp"
+      },
+      "description": "Glamorous crystal rhinestone bow patches with dazzling shimmer and secure iron-on backing. Elevates hoodies, handbags, caps, and boutique apparel."
+    },
+    {
+      "id": "amz2-11",
+      "sku": "AMZ2-11",
+      "handle": "amz2-11-ocean-life-beach-girl-patches",
+      "title": "Ocean Life & Beach Girl Embroidered Patch Set",
+      "series": "Ocean Life & Beach Girl Embroidered Patch Set",
+      "category": "animals-nature-life",
+      "categoryTitle": "Animals, Nature & Life",
+      "price": null,
+      "compareAt": null,
+      "size": "Assorted Set · 5.0–8.5 cm (2.0\"–3.3\")",
+      "sizeCm": "5.0–8.5 cm",
+      "sizeIn": "2.0\"–3.3\"",
+      "weightG": 25,
+      "craft": "High-Density Embroidery / Heat-applied",
+      "backing": "Iron-On (Heat Seal)",
+      "lifestyleType": "Apparel & Accessories Scene",
+      "badge": "HD Amazon",
+      "shopifyVariantId": "",
+      "image": "./assets/amazon/ocean-life-beach-girl-patches/img_1.webp",
+      "images": {
+        "display": "./assets/amazon/ocean-life-beach-girl-patches/img_1.webp",
+        "size": "./assets/amazon/ocean-life-beach-girl-patches/img_2.webp",
+        "scene1": "./assets/amazon/ocean-life-beach-girl-patches/img_3.webp",
+        "scene2": "./assets/amazon/ocean-life-beach-girl-patches/img_4.webp"
+      },
+      "description": "Coastal embroidered iron-on patches combining sea turtles, shells, starfish, and beach-girl motifs. Perfect for summer totes, swim cover-ups, and hats."
+    },
+    {
+      "id": "amz2-12",
+      "sku": "AMZ2-12",
+      "handle": "amz2-12-pearl-embellished-patches",
+      "title": "Faux Pearl Embellished Iron-On Patch Set",
+      "series": "Faux Pearl Embellished Iron-On Patch Set",
+      "category": "rhinestone-special",
+      "categoryTitle": "Rhinestone & Special Craft",
+      "price": null,
+      "compareAt": null,
+      "size": "Assorted Set · 5.0–8.5 cm (2.0\"–3.3\")",
+      "sizeCm": "5.0–8.5 cm",
+      "sizeIn": "2.0\"–3.3\"",
+      "weightG": 25,
+      "craft": "High-Density Embroidery / Heat-applied",
+      "backing": "Iron-On (Heat Seal)",
+      "lifestyleType": "Apparel & Accessories Scene",
+      "badge": "HD Amazon",
+      "shopifyVariantId": "",
+      "image": "./assets/amazon/pearl-embellished-patches/img_1.webp",
+      "images": {
+        "display": "./assets/amazon/pearl-embellished-patches/img_1.webp",
+        "size": "./assets/amazon/pearl-embellished-patches/img_2.webp",
+        "scene1": "./assets/amazon/pearl-embellished-patches/img_3.webp",
+        "scene2": "./assets/amazon/pearl-embellished-patches/img_4.webp"
+      },
+      "description": "Elegant faux-pearl beaded iron-on patches with refined metallic trim. Adds a boutique touch to sweaters, denim jackets, makeup bags, and bridal gifts."
+    },
+    {
+      "id": "amz2-13",
+      "sku": "AMZ2-13",
+      "handle": "amz2-13-usa-map-patriotic-patches",
+      "title": "USA Map & Patriotic Flag Embroidered Patch Set",
+      "series": "USA Map & Patriotic Flag Embroidered Patch Set",
+      "category": "festive-holiday",
+      "categoryTitle": "Festive & Holiday",
+      "price": null,
+      "compareAt": null,
+      "size": "Assorted Set · 5.0–8.5 cm (2.0\"–3.3\")",
+      "sizeCm": "5.0–8.5 cm",
+      "sizeIn": "2.0\"–3.3\"",
+      "weightG": 25,
+      "craft": "High-Density Embroidery / Heat-applied",
+      "backing": "Iron-On (Heat Seal)",
+      "lifestyleType": "Apparel & Accessories Scene",
+      "badge": "HD Amazon",
+      "shopifyVariantId": "",
+      "image": "./assets/amazon/usa-map-patriotic-patches/img_1.webp",
+      "images": {
+        "display": "./assets/amazon/usa-map-patriotic-patches/img_1.webp",
+        "size": "./assets/amazon/usa-map-patriotic-patches/img_2.webp",
+        "scene1": "./assets/amazon/usa-map-patriotic-patches/img_3.webp",
+        "scene2": "./assets/amazon/usa-map-patriotic-patches/img_4.webp"
+      },
+      "description": "Patriotic USA map and stars-and-stripes embroidered iron-on patches. Ideal for 4th of July outfits, road-trip backpacks, hats, and denim vests."
+    },
+    {
+      "id": "amz2-14",
+      "sku": "AMZ2-14",
+      "handle": "amz2-14-western-cowboy-brown-patches",
+      "title": "Western Cowboy Brown Embroidered Patch Set",
+      "series": "Western Cowboy Brown Embroidered Patch Set",
+      "category": "western-cowgirl",
+      "categoryTitle": "Western & Cowgirl",
+      "price": null,
+      "compareAt": null,
+      "size": "Assorted Set · 5.0–8.5 cm (2.0\"–3.3\")",
+      "sizeCm": "5.0–8.5 cm",
+      "sizeIn": "2.0\"–3.3\"",
+      "weightG": 25,
+      "craft": "High-Density Embroidery / Heat-applied",
+      "backing": "Iron-On (Heat Seal)",
+      "lifestyleType": "Apparel & Accessories Scene",
+      "badge": "HD Amazon",
+      "shopifyVariantId": "",
+      "image": "./assets/amazon/western-cowboy-brown-patches/img_1.webp",
+      "images": {
+        "display": "./assets/amazon/western-cowboy-brown-patches/img_1.webp",
+        "size": "./assets/amazon/western-cowboy-brown-patches/img_2.webp",
+        "scene1": "./assets/amazon/western-cowboy-brown-patches/img_3.webp",
+        "scene2": "./assets/amazon/western-cowboy-brown-patches/img_4.webp"
+      },
+      "description": "Rustic brown-tone western embroidered patches featuring cowboy boots, hats, cacti, and rodeo icons. Great for denim jackets, trucker hats, and country concerts."
+    },
+    {
+      "id": "amz2-15",
+      "sku": "AMZ2-15",
+      "handle": "amz2-15-black-girl-magic-patches-2",
+      "title": "Black Girl Magic Afro Queen Patch Set (Vol. 2)",
+      "series": "Black Girl Magic Afro Queen Patch Set (Vol. 2)",
+      "category": "culture-statement",
+      "categoryTitle": "Culture & Statement",
+      "price": null,
+      "compareAt": null,
+      "size": "Assorted Set · 5.0–8.5 cm (2.0\"–3.3\")",
+      "sizeCm": "5.0–8.5 cm",
+      "sizeIn": "2.0\"–3.3\"",
+      "weightG": 25,
+      "craft": "High-Density Embroidery / Heat-applied",
+      "backing": "Iron-On (Heat Seal)",
+      "lifestyleType": "Apparel & Accessories Scene",
+      "badge": "HD Amazon",
+      "shopifyVariantId": "",
+      "image": "./assets/amazon/black-girl-magic-patches-2/img_1.webp",
+      "images": {
+        "display": "./assets/amazon/black-girl-magic-patches-2/img_1.webp",
+        "size": "./assets/amazon/black-girl-magic-patches-2/img_2.webp",
+        "scene1": "./assets/amazon/black-girl-magic-patches-2/img_3.webp",
+        "scene2": "./assets/amazon/black-girl-magic-patches-2/img_4.webp"
+      },
+      "description": "Expressive embroidered iron-on patches celebrating Black Girl Magic, natural hair, and confident beauty. Vibrant colors for tote bags, hoodies, and denim."
+    },
+    {
+      "id": "amz3-01",
+      "sku": "AMZ3-01",
+      "handle": "amz3-01-disco-ball",
+      "title": "Sparkle Disco Ball Embroidered Patch Set",
+      "series": "Sparkle Disco Ball Embroidered Patch Set",
+      "category": "rhinestone-special",
+      "categoryTitle": "Rhinestone & Special Craft",
+      "price": null,
+      "compareAt": null,
+      "size": "Assorted Set · 5.0–8.5 cm (2.0\"–3.3\")",
+      "sizeCm": "5.0–8.5 cm",
+      "sizeIn": "2.0\"–3.3\"",
+      "weightG": 25,
+      "craft": "High-Density Embroidery / Heat-applied",
+      "backing": "Iron-On (Heat Seal)",
+      "lifestyleType": "Apparel & Accessories Scene",
+      "badge": "HD Amazon",
+      "shopifyVariantId": "",
+      "image": "./assets/amazon/disco-ball/img_1.webp",
+      "images": {
+        "display": "./assets/amazon/disco-ball/img_1.webp",
+        "size": "./assets/amazon/disco-ball/img_2.webp",
+        "scene1": "./assets/amazon/disco-ball/img_3.webp",
+        "scene2": "./assets/amazon/disco-ball/img_4.webp"
+      },
+      "description": "Retro mirrored disco ball iron-on patches with metallic thread and shimmering accents for festival jackets, totes, and party denim."
+    },
+    {
+      "id": "amz3-02",
+      "sku": "AMZ3-02",
+      "handle": "amz3-02-five-point-star",
+      "title": "Classic Five-Point Star Iron-On Patch Set",
+      "series": "Classic Five-Point Star Iron-On Patch Set",
+      "category": "bows-accessories",
+      "categoryTitle": "Bows & Accessories",
+      "price": null,
+      "compareAt": null,
+      "size": "Assorted Set · 5.0–8.5 cm (2.0\"–3.3\")",
+      "sizeCm": "5.0–8.5 cm",
+      "sizeIn": "2.0\"–3.3\"",
+      "weightG": 25,
+      "craft": "High-Density Embroidery / Heat-applied",
+      "backing": "Iron-On (Heat Seal)",
+      "lifestyleType": "Apparel & Accessories Scene",
+      "badge": "HD Amazon",
+      "shopifyVariantId": "",
+      "image": "./assets/amazon/five-point-star/img_1.webp",
+      "images": {
+        "display": "./assets/amazon/five-point-star/img_1.webp",
+        "size": "./assets/amazon/five-point-star/img_2.webp",
+        "scene1": "./assets/amazon/five-point-star/img_3.webp",
+        "scene2": "./assets/amazon/five-point-star/img_4.webp"
+      },
+      "description": "Vibrant embroidered five-point star patches with crisp merrowed edges for customizing caps, backpacks, jeans, and varsity jackets."
+    },
+    {
+      "id": "amz3-03",
+      "sku": "AMZ3-03",
+      "handle": "amz3-03-paddle-club",
+      "title": "Paddle & Kayak Club Embroidered Patch Set",
+      "series": "Paddle & Kayak Club Embroidered Patch Set",
+      "category": "animals-nature-life",
+      "categoryTitle": "Animals, Nature & Life",
+      "price": null,
+      "compareAt": null,
+      "size": "Assorted Set · 5.0–8.5 cm (2.0\"–3.3\")",
+      "sizeCm": "5.0–8.5 cm",
+      "sizeIn": "2.0\"–3.3\"",
+      "weightG": 25,
+      "craft": "High-Density Embroidery / Heat-applied",
+      "backing": "Iron-On (Heat Seal)",
+      "lifestyleType": "Apparel & Accessories Scene",
+      "badge": "HD Amazon",
+      "shopifyVariantId": "",
+      "image": "./assets/amazon/paddle-club/img_1.webp",
+      "images": {
+        "display": "./assets/amazon/paddle-club/img_1.webp",
+        "size": "./assets/amazon/paddle-club/img_2.webp",
+        "scene1": "./assets/amazon/paddle-club/img_3.webp",
+        "scene2": "./assets/amazon/paddle-club/img_4.webp"
+      },
+      "description": "Outdoor water-sports and paddle club iron-on patches celebrating kayaking, lake days, and coastal adventure gear."
+    },
+    {
+      "id": "amz3-04",
+      "sku": "AMZ3-04",
+      "handle": "amz3-04-christian-lettering",
+      "title": "Christian Faith Lettering Iron-On Patch Set",
+      "series": "Christian Faith Lettering Iron-On Patch Set",
+      "category": "faith-quotes",
+      "categoryTitle": "Faith & Quotes",
+      "price": null,
+      "compareAt": null,
+      "size": "Assorted Set · 5.0–8.5 cm (2.0\"–3.3\")",
+      "sizeCm": "5.0–8.5 cm",
+      "sizeIn": "2.0\"–3.3\"",
+      "weightG": 25,
+      "craft": "High-Density Embroidery / Heat-applied",
+      "backing": "Iron-On (Heat Seal)",
+      "lifestyleType": "Apparel & Accessories Scene",
+      "badge": "HD Amazon",
+      "shopifyVariantId": "",
+      "image": "./assets/amazon/christian-lettering/img_1.webp",
+      "images": {
+        "display": "./assets/amazon/christian-lettering/img_1.webp",
+        "size": "./assets/amazon/christian-lettering/img_2.webp",
+        "scene1": "./assets/amazon/christian-lettering/img_3.webp",
+        "scene2": "./assets/amazon/christian-lettering/img_4.webp"
+      },
+      "description": "Inspirational Christian scripture and faith-quote embroidered patches with clean typography for denim jackets, totes, and hats."
+    },
+    {
+      "id": "amz3-05",
+      "sku": "AMZ3-05",
+      "handle": "amz3-05-quirky-weird",
+      "title": "Quirky & Weird Humor Embroidered Patch Set",
+      "series": "Quirky & Weird Humor Embroidered Patch Set",
+      "category": "funny-slogans",
+      "categoryTitle": "Funny Slogans",
+      "price": null,
+      "compareAt": null,
+      "size": "Assorted Set · 5.0–8.5 cm (2.0\"–3.3\")",
+      "sizeCm": "5.0–8.5 cm",
+      "sizeIn": "2.0\"–3.3\"",
+      "weightG": 25,
+      "craft": "High-Density Embroidery / Heat-applied",
+      "backing": "Iron-On (Heat Seal)",
+      "lifestyleType": "Apparel & Accessories Scene",
+      "badge": "HD Amazon",
+      "shopifyVariantId": "",
+      "image": "./assets/amazon/quirky-weird/img_1.webp",
+      "images": {
+        "display": "./assets/amazon/quirky-weird/img_1.webp",
+        "size": "./assets/amazon/quirky-weird/img_2.webp",
+        "scene1": "./assets/amazon/quirky-weird/img_3.webp",
+        "scene2": "./assets/amazon/quirky-weird/img_4.webp"
+      },
+      "description": "Playful, offbeat, and quirky novelty iron-on patches packed with witty personality for backpacks, hoodies, and streetwear."
+    },
+    {
+      "id": "amz3-06",
+      "sku": "AMZ3-06",
+      "handle": "amz3-06-valentines-day-patches",
+      "title": "Valentine's Day Hearts & Love Patch Set",
+      "series": "Valentine's Day Hearts & Love Patch Set",
+      "category": "festive-holiday",
+      "categoryTitle": "Festive & Holiday",
+      "price": null,
+      "compareAt": null,
+      "size": "Assorted Set · 5.0–8.5 cm (2.0\"–3.3\")",
+      "sizeCm": "5.0–8.5 cm",
+      "sizeIn": "2.0\"–3.3\"",
+      "weightG": 25,
+      "craft": "High-Density Embroidery / Heat-applied",
+      "backing": "Iron-On (Heat Seal)",
+      "lifestyleType": "Apparel & Accessories Scene",
+      "badge": "HD Amazon",
+      "shopifyVariantId": "",
+      "image": "./assets/amazon/valentines-day-patches/img_1.webp",
+      "images": {
+        "display": "./assets/amazon/valentines-day-patches/img_1.webp",
+        "size": "./assets/amazon/valentines-day-patches/img_2.webp",
+        "scene1": "./assets/amazon/valentines-day-patches/img_3.webp",
+        "scene2": "./assets/amazon/valentines-day-patches/img_4.webp"
+      },
+      "description": "Romantic Valentine's Day embroidered iron-on patches featuring hearts, XOXO motifs, and sweet love accents for gifts and apparel."
+    },
+    {
+      "id": "amz3-07",
+      "sku": "AMZ3-07",
+      "handle": "amz3-07-mixed-lettering-pack",
+      "title": "Mixed Word & Slogan Embroidered Patch Pack",
+      "series": "Mixed Word & Slogan Embroidered Patch Pack",
+      "category": "letters-personalisation",
+      "categoryTitle": "Letters & Personalisation",
+      "price": null,
+      "compareAt": null,
+      "size": "Assorted Set · 5.0–8.5 cm (2.0\"–3.3\")",
+      "sizeCm": "5.0–8.5 cm",
+      "sizeIn": "2.0\"–3.3\"",
+      "weightG": 25,
+      "craft": "High-Density Embroidery / Heat-applied",
+      "backing": "Iron-On (Heat Seal)",
+      "lifestyleType": "Apparel & Accessories Scene",
+      "badge": "HD Amazon",
+      "shopifyVariantId": "",
+      "image": "./assets/amazon/mixed-lettering-pack/img_1.webp",
+      "images": {
+        "display": "./assets/amazon/mixed-lettering-pack/img_1.webp",
+        "size": "./assets/amazon/mixed-lettering-pack/img_2.webp",
+        "scene1": "./assets/amazon/mixed-lettering-pack/img_3.webp",
+        "scene2": "./assets/amazon/mixed-lettering-pack/img_4.webp"
+      },
+      "description": "Assorted embroidered word, phrase, and typography iron-on patches for effortless mix-and-match customization on trucker hats and denim."
+    },
+    {
+      "id": "amz3-08",
+      "sku": "AMZ3-08",
+      "handle": "amz3-08-star-patch-bundle",
+      "title": "Assorted Star Embroidered Patch Bundle",
+      "series": "Assorted Star Embroidered Patch Bundle",
+      "category": "bows-accessories",
+      "categoryTitle": "Bows & Accessories",
+      "price": null,
+      "compareAt": null,
+      "size": "Assorted Set · 5.0–8.5 cm (2.0\"–3.3\")",
+      "sizeCm": "5.0–8.5 cm",
+      "sizeIn": "2.0\"–3.3\"",
+      "weightG": 25,
+      "craft": "High-Density Embroidery / Heat-applied",
+      "backing": "Iron-On (Heat Seal)",
+      "lifestyleType": "Apparel & Accessories Scene",
+      "badge": "HD Amazon",
+      "shopifyVariantId": "",
+      "image": "./assets/amazon/star-patch-bundle/img_1.webp",
+      "images": {
+        "display": "./assets/amazon/star-patch-bundle/img_1.webp",
+        "size": "./assets/amazon/star-patch-bundle/img_2.webp",
+        "scene1": "./assets/amazon/star-patch-bundle/img_3.webp",
+        "scene2": "./assets/amazon/star-patch-bundle/img_4.webp"
+      },
+      "description": "Multi-size embroidered star iron-on patch set in coordinated colors, ideal for layering on jackets, jeans, and canvas bags."
+    },
+    {
+      "id": "amz3-09",
+      "sku": "AMZ3-09",
+      "handle": "amz3-09-football-numbers",
+      "title": "Football Jersey Numbers Embroidered Patch Set",
+      "series": "Football Jersey Numbers Embroidered Patch Set",
+      "category": "sports-team",
+      "categoryTitle": "Sports & Team",
+      "price": null,
+      "compareAt": null,
+      "size": "Assorted Set · 5.0–8.5 cm (2.0\"–3.3\")",
+      "sizeCm": "5.0–8.5 cm",
+      "sizeIn": "2.0\"–3.3\"",
+      "weightG": 25,
+      "craft": "High-Density Embroidery / Heat-applied",
+      "backing": "Iron-On (Heat Seal)",
+      "lifestyleType": "Apparel & Accessories Scene",
+      "badge": "HD Amazon",
+      "shopifyVariantId": "",
+      "image": "./assets/amazon/football-numbers/img_1.webp",
+      "images": {
+        "display": "./assets/amazon/football-numbers/img_1.webp",
+        "size": "./assets/amazon/football-numbers/img_2.webp",
+        "scene1": "./assets/amazon/football-numbers/img_3.webp",
+        "scene2": "./assets/amazon/football-numbers/img_4.webp"
+      },
+      "description": "Bold athletic football jersey number iron-on patches with collegiate twill styling for game-day hoodies, caps, and team gear."
+    },
+    {
+      "id": "amz3-10",
+      "sku": "AMZ3-10",
+      "handle": "amz3-10-beach-gold-trim",
+      "title": "Gold-Trim Beach & Coastal Patch Set",
+      "series": "Gold-Trim Beach & Coastal Patch Set",
+      "category": "animals-nature-life",
+      "categoryTitle": "Animals, Nature & Life",
+      "price": null,
+      "compareAt": null,
+      "size": "Assorted Set · 5.0–8.5 cm (2.0\"–3.3\")",
+      "sizeCm": "5.0–8.5 cm",
+      "sizeIn": "2.0\"–3.3\"",
+      "weightG": 25,
+      "craft": "High-Density Embroidery / Heat-applied",
+      "backing": "Iron-On (Heat Seal)",
+      "lifestyleType": "Apparel & Accessories Scene",
+      "badge": "HD Amazon",
+      "shopifyVariantId": "",
+      "image": "./assets/amazon/beach-gold-trim/img_1.webp",
+      "images": {
+        "display": "./assets/amazon/beach-gold-trim/img_1.webp",
+        "size": "./assets/amazon/beach-gold-trim/img_2.webp",
+        "scene1": "./assets/amazon/beach-gold-trim/img_3.webp",
+        "scene2": "./assets/amazon/beach-gold-trim/img_4.webp"
+      },
+      "description": "Sun-soaked beach and ocean iron-on patches finished with luxe metallic gold-trim borders for resort totes, hats, and summer denim."
+    },
+    {
+      "id": "amz3-11",
+      "sku": "AMZ3-11",
+      "handle": "amz3-11-cowboy-hippie",
+      "title": "Cowboy & Retro Hippie Embroidered Patch Set",
+      "series": "Cowboy & Retro Hippie Embroidered Patch Set",
+      "category": "western-cowgirl",
+      "categoryTitle": "Western & Cowgirl",
+      "price": null,
+      "compareAt": null,
+      "size": "Assorted Set · 5.0–8.5 cm (2.0\"–3.3\")",
+      "sizeCm": "5.0–8.5 cm",
+      "sizeIn": "2.0\"–3.3\"",
+      "weightG": 25,
+      "craft": "High-Density Embroidery / Heat-applied",
+      "backing": "Iron-On (Heat Seal)",
+      "lifestyleType": "Apparel & Accessories Scene",
+      "badge": "HD Amazon",
+      "shopifyVariantId": "",
+      "image": "./assets/amazon/cowboy-hippie/img_1.webp",
+      "images": {
+        "display": "./assets/amazon/cowboy-hippie/img_1.webp",
+        "size": "./assets/amazon/cowboy-hippie/img_2.webp",
+        "scene1": "./assets/amazon/cowboy-hippie/img_3.webp",
+        "scene2": "./assets/amazon/cowboy-hippie/img_4.webp"
+      },
+      "description": "Bohemian western iron-on patch collection blending classic cowboy motifs with 70s retro hippie florals and peace vibes."
+    },
+    {
+      "id": "amz3-12",
+      "sku": "AMZ3-12",
+      "handle": "amz3-12-pink-aesthetic-set",
+      "title": "Preppy Pink Aesthetic Embroidered Patch Set",
+      "series": "Preppy Pink Aesthetic Embroidered Patch Set",
+      "category": "bows-accessories",
+      "categoryTitle": "Bows & Accessories",
+      "price": null,
+      "compareAt": null,
+      "size": "Assorted Set · 5.0–8.5 cm (2.0\"–3.3\")",
+      "sizeCm": "5.0–8.5 cm",
+      "sizeIn": "2.0\"–3.3\"",
+      "weightG": 25,
+      "craft": "High-Density Embroidery / Heat-applied",
+      "backing": "Iron-On (Heat Seal)",
+      "lifestyleType": "Apparel & Accessories Scene",
+      "badge": "HD Amazon",
+      "shopifyVariantId": "",
+      "image": "./assets/amazon/pink-aesthetic-set/img_1.webp",
+      "images": {
+        "display": "./assets/amazon/pink-aesthetic-set/img_1.webp",
+        "size": "./assets/amazon/pink-aesthetic-set/img_2.webp",
+        "scene1": "./assets/amazon/pink-aesthetic-set/img_3.webp",
+        "scene2": "./assets/amazon/pink-aesthetic-set/img_4.webp"
+      },
+      "description": "Coordinated pastel and hot-pink embroidered iron-on patches crafted for preppy trucker hats, makeup pouches, and denim jackets."
+    },
+    {
+      "id": "amz3-13",
+      "sku": "AMZ3-13",
+      "handle": "amz3-13-usa-250th-anniversary",
+      "title": "USA 250th Anniversary Patriotic Patch Set",
+      "series": "USA 250th Anniversary Patriotic Patch Set",
+      "category": "festive-holiday",
+      "categoryTitle": "Festive & Holiday",
+      "price": null,
+      "compareAt": null,
+      "size": "Assorted Set · 5.0–8.5 cm (2.0\"–3.3\")",
+      "sizeCm": "5.0–8.5 cm",
+      "sizeIn": "2.0\"–3.3\"",
+      "weightG": 25,
+      "craft": "High-Density Embroidery / Heat-applied",
+      "backing": "Iron-On (Heat Seal)",
+      "lifestyleType": "Apparel & Accessories Scene",
+      "badge": "HD Amazon",
+      "shopifyVariantId": "",
+      "image": "./assets/amazon/usa-250th-anniversary/img_1.webp",
+      "images": {
+        "display": "./assets/amazon/usa-250th-anniversary/img_1.webp",
+        "size": "./assets/amazon/usa-250th-anniversary/img_2.webp",
+        "scene1": "./assets/amazon/usa-250th-anniversary/img_3.webp",
+        "scene2": "./assets/amazon/usa-250th-anniversary/img_4.webp"
+      },
+      "description": "Commemorative America 250th Anniversary (1776-2026) embroidered iron-on patches featuring patriotic red, white, and blue heritage emblems."
+    },
+    {
+      "id": "amz3-14",
+      "sku": "AMZ3-14",
+      "handle": "amz3-14-glitter-hearts-stars",
+      "title": "Glitter Hearts & Stars Iron-On Patch Set",
+      "series": "Glitter Hearts & Stars Iron-On Patch Set",
+      "category": "rhinestone-special",
+      "categoryTitle": "Rhinestone & Special Craft",
+      "price": null,
+      "compareAt": null,
+      "size": "Assorted Set · 5.0–8.5 cm (2.0\"–3.3\")",
+      "sizeCm": "5.0–8.5 cm",
+      "sizeIn": "2.0\"–3.3\"",
+      "weightG": 25,
+      "craft": "High-Density Embroidery / Heat-applied",
+      "backing": "Iron-On (Heat Seal)",
+      "lifestyleType": "Apparel & Accessories Scene",
+      "badge": "HD Amazon",
+      "shopifyVariantId": "",
+      "image": "./assets/amazon/glitter-hearts-stars/img_1.webp",
+      "images": {
+        "display": "./assets/amazon/glitter-hearts-stars/img_1.webp",
+        "size": "./assets/amazon/glitter-hearts-stars/img_2.webp",
+        "scene1": "./assets/amazon/glitter-hearts-stars/img_3.webp",
+        "scene2": "./assets/amazon/glitter-hearts-stars/img_4.webp"
+      },
+      "description": "Sparkling glitter-thread heart and star iron-on patches that add eye-catching shimmer to denim, backpacks, and concert outfits."
+    },
+    {
+      "id": "amz3-15",
+      "sku": "AMZ3-15",
+      "handle": "amz3-15-black-girl-magic-3",
+      "title": "Black Girl Magic Vol. 3 Embroidered Patch Set",
+      "series": "Black Girl Magic Vol. 3 Embroidered Patch Set",
+      "category": "culture-statement",
+      "categoryTitle": "Culture & Statement",
+      "price": null,
+      "compareAt": null,
+      "size": "Assorted Set · 5.0–8.5 cm (2.0\"–3.3\")",
+      "sizeCm": "5.0–8.5 cm",
+      "sizeIn": "2.0\"–3.3\"",
+      "weightG": 25,
+      "craft": "High-Density Embroidery / Heat-applied",
+      "backing": "Iron-On (Heat Seal)",
+      "lifestyleType": "Apparel & Accessories Scene",
+      "badge": "HD Amazon",
+      "shopifyVariantId": "",
+      "image": "./assets/amazon/black-girl-magic-3/img_1.webp",
+      "images": {
+        "display": "./assets/amazon/black-girl-magic-3/img_1.webp",
+        "size": "./assets/amazon/black-girl-magic-3/img_2.webp",
+        "scene1": "./assets/amazon/black-girl-magic-3/img_3.webp",
+        "scene2": "./assets/amazon/black-girl-magic-3/img_4.webp"
+      },
+      "description": "Empowering Black Girl Magic embroidered iron-on patches celebrating beauty, confidence, and culture on jackets, totes, and caps."
+    },
     {
       "id": "xy-0059",
       "sku": "XY-0059",
@@ -508,12 +1796,12 @@ window.STORE_DATA = {
       "lifestyleType": "Canvas Tote Scene",
       "badge": null,
       "shopifyVariantId": "",
-      "image": "./assets/products/xy-n1234_display.webp",
+      "image": "./assets/amazon/easter-holiday/img_1.webp",
       "images": {
-        "display": "./assets/products/xy-n1234_display.webp",
-        "size": "./assets/products/xy-n1234_size.webp",
-        "scene1": "./assets/products/xy-n1234_denim.webp",
-        "scene2": "./assets/products/xy-n1234_lifestyle.webp"
+        "display": "./assets/amazon/easter-holiday/img_1.webp",
+        "size": "./assets/amazon/easter-holiday/img_2.webp",
+        "scene1": "./assets/amazon/easter-holiday/img_3.webp",
+        "scene2": "./assets/amazon/easter-holiday/img_4.webp"
       },
       "description": "Ready-to-ship Easter Egg Patches (Style #3) (XY-N1234) from our Festive & Holiday collection. Crafted with heat-applied finish, sized at 4.5 × 5.6 cm (1.77\" × 2.2\"). Ideal for denim jackets, baseball caps, canvas totes, backpacks, and DIY apparel customization."
     },
@@ -1012,12 +2300,12 @@ window.STORE_DATA = {
       "lifestyleType": "Baseball Cap Scene",
       "badge": null,
       "shopifyVariantId": "",
-      "image": "./assets/products/su-0105_display.webp",
+      "image": "./assets/amazon/valentines-heart/img_1.webp",
       "images": {
-        "display": "./assets/products/su-0105_display.webp",
-        "size": "./assets/products/su-0105_size.webp",
-        "scene1": "./assets/products/su-0105_denim.webp",
-        "scene2": "./assets/products/su-0105_lifestyle.webp"
+        "display": "./assets/amazon/valentines-heart/img_1.webp",
+        "size": "./assets/amazon/valentines-heart/img_2.webp",
+        "scene1": "./assets/amazon/valentines-heart/img_3.webp",
+        "scene2": "./assets/amazon/valentines-heart/img_4.webp"
       },
       "description": "Ready-to-ship Valentine Heart Messages (SU-0105) from our Festive & Holiday collection. Crafted with embroidery / heat-applied finish, sized at Approx. 7.0 × 6.5 cm (2.75\" × 2.55\"). Ideal for denim jackets, baseball caps, canvas totes, backpacks, and DIY apparel customization."
     },
@@ -1096,12 +2384,12 @@ window.STORE_DATA = {
       "lifestyleType": "Canvas Tote Scene",
       "badge": null,
       "shopifyVariantId": "",
-      "image": "./assets/products/xy-0177_display.webp",
+      "image": "./assets/amazon/black-girl-magic-patches-2/img_1.webp",
       "images": {
-        "display": "./assets/products/xy-0177_display.webp",
-        "size": "./assets/products/xy-0177_size.webp",
-        "scene1": "./assets/products/xy-0177_denim.webp",
-        "scene2": "./assets/products/xy-0177_lifestyle.webp"
+        "display": "./assets/amazon/black-girl-magic-patches-2/img_1.webp",
+        "size": "./assets/amazon/black-girl-magic-patches-2/img_2.webp",
+        "scene1": "./assets/amazon/black-girl-magic-patches-2/img_3.webp",
+        "scene2": "./assets/amazon/black-girl-magic-patches-2/img_4.webp"
       },
       "description": "Ready-to-ship Black Girl Magic Collection (XY-0177) from our Culture & Statement collection. Crafted with embroidery / heat-applied finish, sized at 7 × 5.7 cm (2.76\" × 2.24\"). Ideal for denim jackets, baseball caps, canvas totes, backpacks, and DIY apparel customization."
     },
@@ -1292,12 +2580,12 @@ window.STORE_DATA = {
       "lifestyleType": "Baseball Cap Scene",
       "badge": null,
       "shopifyVariantId": "",
-      "image": "./assets/products/xy-n815_display.webp",
+      "image": "./assets/amazon/guitar-music/img_1.webp",
       "images": {
-        "display": "./assets/products/xy-n815_display.webp",
-        "size": "./assets/products/xy-n815_size.webp",
-        "scene1": "./assets/products/xy-n815_denim.webp",
-        "scene2": "./assets/products/xy-n815_lifestyle.webp"
+        "display": "./assets/amazon/guitar-music/img_1.webp",
+        "size": "./assets/amazon/guitar-music/img_2.webp",
+        "scene1": "./assets/amazon/guitar-music/img_3.webp",
+        "scene2": "./assets/amazon/guitar-music/img_4.webp"
       },
       "description": "Ready-to-ship Black Skull Music Collection II (Style #1) (XY-N815) from our Culture & Statement collection. Crafted with heat-applied finish, sized at Approx. 7.0 × 6.5 cm (2.75\" × 2.55\"). Ideal for denim jackets, baseball caps, canvas totes, backpacks, and DIY apparel customization."
     },
@@ -1320,12 +2608,12 @@ window.STORE_DATA = {
       "lifestyleType": "Baseball Cap Scene",
       "badge": null,
       "shopifyVariantId": "",
-      "image": "./assets/products/xy-n1331_display.webp",
+      "image": "./assets/amazon/guitar-music/img_1.webp",
       "images": {
-        "display": "./assets/products/xy-n1331_display.webp",
-        "size": "./assets/products/xy-n1331_size.webp",
-        "scene1": "./assets/products/xy-n1331_denim.webp",
-        "scene2": "./assets/products/xy-n1331_lifestyle.webp"
+        "display": "./assets/amazon/guitar-music/img_1.webp",
+        "size": "./assets/amazon/guitar-music/img_2.webp",
+        "scene1": "./assets/amazon/guitar-music/img_3.webp",
+        "scene2": "./assets/amazon/guitar-music/img_4.webp"
       },
       "description": "Ready-to-ship Hard Rock Music Collection (Style #1) (XY-N1331) from our Culture & Statement collection. Crafted with heat-applied finish, sized at Approx. 7.0 × 6.5 cm (2.75\" × 2.55\"). Ideal for denim jackets, baseball caps, canvas totes, backpacks, and DIY apparel customization."
     },
@@ -1404,12 +2692,12 @@ window.STORE_DATA = {
       "lifestyleType": "Canvas Tote Scene",
       "badge": null,
       "shopifyVariantId": "",
-      "image": "./assets/products/xy-0257_display.webp",
+      "image": "./assets/amazon/taylor-pop-era/img_1.webp",
       "images": {
-        "display": "./assets/products/xy-0257_display.webp",
-        "size": "./assets/products/xy-0257_size.webp",
-        "scene1": "./assets/products/xy-0257_denim.webp",
-        "scene2": "./assets/products/xy-0257_lifestyle.webp"
+        "display": "./assets/amazon/taylor-pop-era/img_1.webp",
+        "size": "./assets/amazon/taylor-pop-era/img_2.webp",
+        "scene1": "./assets/amazon/taylor-pop-era/img_3.webp",
+        "scene2": "./assets/amazon/taylor-pop-era/img_4.webp"
       },
       "description": "Ready-to-ship Taylor Eras - RED & 1989 Collection (XY-0257) from our Culture & Statement collection. Crafted with embroidery / heat-applied finish, sized at 7 cm (2.76\"). Ideal for denim jackets, baseball caps, canvas totes, backpacks, and DIY apparel customization."
     },
@@ -1656,12 +2944,12 @@ window.STORE_DATA = {
       "lifestyleType": "Canvas Tote Scene",
       "badge": null,
       "shopifyVariantId": "",
-      "image": "./assets/products/xy-n799_display.webp",
+      "image": "./assets/amazon/guitar-music/img_1.webp",
       "images": {
-        "display": "./assets/products/xy-n799_display.webp",
-        "size": "./assets/products/xy-n799_size.webp",
-        "scene1": "./assets/products/xy-n799_denim.webp",
-        "scene2": "./assets/products/xy-n799_lifestyle.webp"
+        "display": "./assets/amazon/guitar-music/img_1.webp",
+        "size": "./assets/amazon/guitar-music/img_2.webp",
+        "scene1": "./assets/amazon/guitar-music/img_3.webp",
+        "scene2": "./assets/amazon/guitar-music/img_4.webp"
       },
       "description": "Ready-to-ship Black Skull Music Collection (Style #1) (XY-N799) from our Culture & Statement collection. Crafted with heat-applied finish, sized at 6 cm (2.36\"). Ideal for denim jackets, baseball caps, canvas totes, backpacks, and DIY apparel customization."
     },
@@ -1684,12 +2972,12 @@ window.STORE_DATA = {
       "lifestyleType": "Canvas Tote Scene",
       "badge": "New Arrival",
       "shopifyVariantId": "",
-      "image": "./assets/products/xy-0288_display.webp",
+      "image": "./assets/amazon/made-in-usa/img_1.webp",
       "images": {
-        "display": "./assets/products/xy-0288_display.webp",
-        "size": "./assets/products/xy-0288_size.webp",
-        "scene1": "./assets/products/xy-0288_denim.webp",
-        "scene2": "./assets/products/xy-0288_lifestyle.webp"
+        "display": "./assets/amazon/made-in-usa/img_1.webp",
+        "size": "./assets/amazon/made-in-usa/img_2.webp",
+        "scene1": "./assets/amazon/made-in-usa/img_3.webp",
+        "scene2": "./assets/amazon/made-in-usa/img_4.webp"
       },
       "description": "Ready-to-ship American Flag Patch (XY-0288) from our Culture & Statement collection. Crafted with embroidery / heat-applied finish, sized at Approx. 7.0 × 6.5 cm (2.75\" × 2.55\"). Ideal for denim jackets, baseball caps, canvas totes, backpacks, and DIY apparel customization."
     },
@@ -1712,12 +3000,12 @@ window.STORE_DATA = {
       "lifestyleType": "Canvas Tote Scene",
       "badge": null,
       "shopifyVariantId": "",
-      "image": "./assets/products/xy-0337_display.webp",
+      "image": "./assets/amazon/mama-embroidered-patches/img_1.webp",
       "images": {
-        "display": "./assets/products/xy-0337_display.webp",
-        "size": "./assets/products/xy-0337_size.webp",
-        "scene1": "./assets/products/xy-0337_denim.webp",
-        "scene2": "./assets/products/xy-0337_lifestyle.webp"
+        "display": "./assets/amazon/mama-embroidered-patches/img_1.webp",
+        "size": "./assets/amazon/mama-embroidered-patches/img_2.webp",
+        "scene1": "./assets/amazon/mama-embroidered-patches/img_3.webp",
+        "scene2": "./assets/amazon/mama-embroidered-patches/img_4.webp"
       },
       "description": "Ready-to-ship MAMA Block Letter Patches (Style #1) (XY-0337) from our Letters & Personalisation collection. Crafted with embroidery / heat-applied finish, sized at 8.4 × 7.2 cm (3.31\" × 2.83\"). Ideal for denim jackets, baseball caps, canvas totes, backpacks, and DIY apparel customization."
     },
@@ -1768,12 +3056,12 @@ window.STORE_DATA = {
       "lifestyleType": "Canvas Tote Scene",
       "badge": null,
       "shopifyVariantId": "",
-      "image": "./assets/products/xy-n1105_display.webp",
+      "image": "./assets/amazon/alphabet-letters/img_1.webp",
       "images": {
-        "display": "./assets/products/xy-n1105_display.webp",
-        "size": "./assets/products/xy-n1105_size.webp",
-        "scene1": "./assets/products/xy-n1105_denim.webp",
-        "scene2": "./assets/products/xy-n1105_lifestyle.webp"
+        "display": "./assets/amazon/alphabet-letters/img_1.webp",
+        "size": "./assets/amazon/alphabet-letters/img_2.webp",
+        "scene1": "./assets/amazon/alphabet-letters/img_3.webp",
+        "scene2": "./assets/amazon/alphabet-letters/img_4.webp"
       },
       "description": "Ready-to-ship Alphabet Embroidered Patches (Style #1) (XY-N1105) from our Letters & Personalisation collection. Crafted with heat-applied finish, sized at Approx. 7.0 × 6.5 cm (2.75\" × 2.55\"). Ideal for denim jackets, baseball caps, canvas totes, backpacks, and DIY apparel customization."
     },
@@ -1796,12 +3084,12 @@ window.STORE_DATA = {
       "lifestyleType": "Baseball Cap Scene",
       "badge": null,
       "shopifyVariantId": "",
-      "image": "./assets/products/xy-0359_display.webp",
+      "image": "./assets/amazon/mama-embroidered-patches/img_1.webp",
       "images": {
-        "display": "./assets/products/xy-0359_display.webp",
-        "size": "./assets/products/xy-0359_size.webp",
-        "scene1": "./assets/products/xy-0359_denim.webp",
-        "scene2": "./assets/products/xy-0359_lifestyle.webp"
+        "display": "./assets/amazon/mama-embroidered-patches/img_1.webp",
+        "size": "./assets/amazon/mama-embroidered-patches/img_2.webp",
+        "scene1": "./assets/amazon/mama-embroidered-patches/img_3.webp",
+        "scene2": "./assets/amazon/mama-embroidered-patches/img_4.webp"
       },
       "description": "Ready-to-ship No-Sew MAMA Patches – MAMATIRED (XY-0359) from our Letters & Personalisation collection. Crafted with embroidery / adhesive backing finish, sized at 7.5 × 4.9 cm (2.95\" × 1.93\"). Ideal for denim jackets, baseball caps, canvas totes, backpacks, and DIY apparel customization."
     },
@@ -1852,12 +3140,12 @@ window.STORE_DATA = {
       "lifestyleType": "Canvas Tote Scene",
       "badge": null,
       "shopifyVariantId": "",
-      "image": "./assets/products/xy-0353_display.webp",
+      "image": "./assets/amazon/mama-embroidered-patches/img_1.webp",
       "images": {
-        "display": "./assets/products/xy-0353_display.webp",
-        "size": "./assets/products/xy-0353_size.webp",
-        "scene1": "./assets/products/xy-0353_denim.webp",
-        "scene2": "./assets/products/xy-0353_lifestyle.webp"
+        "display": "./assets/amazon/mama-embroidered-patches/img_1.webp",
+        "size": "./assets/amazon/mama-embroidered-patches/img_2.webp",
+        "scene1": "./assets/amazon/mama-embroidered-patches/img_3.webp",
+        "scene2": "./assets/amazon/mama-embroidered-patches/img_4.webp"
       },
       "description": "Ready-to-ship Gold-Edge Plush MAMA Letters – Blue (XY-0353) from our Letters & Personalisation collection. Crafted with plush embroidery finish, sized at Approx. 7.0 × 6.5 cm (2.75\" × 2.55\"). Ideal for denim jackets, baseball caps, canvas totes, backpacks, and DIY apparel customization."
     },
@@ -1880,12 +3168,12 @@ window.STORE_DATA = {
       "lifestyleType": "Baseball Cap Scene",
       "badge": null,
       "shopifyVariantId": "",
-      "image": "./assets/products/xy-0332_display.webp",
+      "image": "./assets/amazon/alphabet-letters/img_1.webp",
       "images": {
-        "display": "./assets/products/xy-0332_display.webp",
-        "size": "./assets/products/xy-0332_size.webp",
-        "scene1": "./assets/products/xy-0332_denim.webp",
-        "scene2": "./assets/products/xy-0332_lifestyle.webp"
+        "display": "./assets/amazon/alphabet-letters/img_1.webp",
+        "size": "./assets/amazon/alphabet-letters/img_2.webp",
+        "scene1": "./assets/amazon/alphabet-letters/img_3.webp",
+        "scene2": "./assets/amazon/alphabet-letters/img_4.webp"
       },
       "description": "Ready-to-ship Alphabet Patches - 4.8 cm Tall – White26 letters (XY-0332) from our Letters & Personalisation collection. Crafted with embroidery finish, sized at 4.8 cm (1.89\"). Ideal for denim jackets, baseball caps, canvas totes, backpacks, and DIY apparel customization."
     },
@@ -1936,12 +3224,12 @@ window.STORE_DATA = {
       "lifestyleType": "Canvas Tote Scene",
       "badge": "New Arrival",
       "shopifyVariantId": "",
-      "image": "./assets/products/xy-0318_display.webp",
+      "image": "./assets/amazon/alphabet-letters/img_1.webp",
       "images": {
-        "display": "./assets/products/xy-0318_display.webp",
-        "size": "./assets/products/xy-0318_size.webp",
-        "scene1": "./assets/products/xy-0318_denim.webp",
-        "scene2": "./assets/products/xy-0318_lifestyle.webp"
+        "display": "./assets/amazon/alphabet-letters/img_1.webp",
+        "size": "./assets/amazon/alphabet-letters/img_2.webp",
+        "scene1": "./assets/amazon/alphabet-letters/img_3.webp",
+        "scene2": "./assets/amazon/alphabet-letters/img_4.webp"
       },
       "description": "Ready-to-ship Gothic Alphabet Patches – Blue (XY-0318) from our Letters & Personalisation collection. Crafted with embroidery / heat-applied finish, sized at 4.5 cm (1.77\"). Ideal for denim jackets, baseball caps, canvas totes, backpacks, and DIY apparel customization."
     },
@@ -1964,12 +3252,12 @@ window.STORE_DATA = {
       "lifestyleType": "Canvas Tote Scene",
       "badge": null,
       "shopifyVariantId": "",
-      "image": "./assets/products/xy-0327_display.webp",
+      "image": "./assets/amazon/alphabet-letters/img_1.webp",
       "images": {
-        "display": "./assets/products/xy-0327_display.webp",
-        "size": "./assets/products/xy-0327_size.webp",
-        "scene1": "./assets/products/xy-0327_denim.webp",
-        "scene2": "./assets/products/xy-0327_lifestyle.webp"
+        "display": "./assets/amazon/alphabet-letters/img_1.webp",
+        "size": "./assets/amazon/alphabet-letters/img_2.webp",
+        "scene1": "./assets/amazon/alphabet-letters/img_3.webp",
+        "scene2": "./assets/amazon/alphabet-letters/img_4.webp"
       },
       "description": "Ready-to-ship Chenille Alphabet Patches – Red (XY-0327) from our Letters & Personalisation collection. Crafted with chenille finish, sized at Approx. 7.0 × 6.5 cm (2.75\" × 2.55\"). Ideal for denim jackets, baseball caps, canvas totes, backpacks, and DIY apparel customization."
     },
@@ -2020,12 +3308,12 @@ window.STORE_DATA = {
       "lifestyleType": "Canvas Tote Scene",
       "badge": null,
       "shopifyVariantId": "",
-      "image": "./assets/products/xy-0338_display.webp",
+      "image": "./assets/amazon/mama-embroidered-patches/img_1.webp",
       "images": {
-        "display": "./assets/products/xy-0338_display.webp",
-        "size": "./assets/products/xy-0338_size.webp",
-        "scene1": "./assets/products/xy-0338_denim.webp",
-        "scene2": "./assets/products/xy-0338_lifestyle.webp"
+        "display": "./assets/amazon/mama-embroidered-patches/img_1.webp",
+        "size": "./assets/amazon/mama-embroidered-patches/img_2.webp",
+        "scene1": "./assets/amazon/mama-embroidered-patches/img_3.webp",
+        "scene2": "./assets/amazon/mama-embroidered-patches/img_4.webp"
       },
       "description": "Ready-to-ship MAMA Block Letter Patches (Style #2) (XY-0338) from our Letters & Personalisation collection. Crafted with embroidery / heat-applied finish, sized at 8 cm (3.15\"). Ideal for denim jackets, baseball caps, canvas totes, backpacks, and DIY apparel customization."
     },
@@ -2076,12 +3364,12 @@ window.STORE_DATA = {
       "lifestyleType": "Baseball Cap Scene",
       "badge": null,
       "shopifyVariantId": "",
-      "image": "./assets/products/xy-n1106_display.webp",
+      "image": "./assets/amazon/alphabet-letters/img_1.webp",
       "images": {
-        "display": "./assets/products/xy-n1106_display.webp",
-        "size": "./assets/products/xy-n1106_size.webp",
-        "scene1": "./assets/products/xy-n1106_denim.webp",
-        "scene2": "./assets/products/xy-n1106_lifestyle.webp"
+        "display": "./assets/amazon/alphabet-letters/img_1.webp",
+        "size": "./assets/amazon/alphabet-letters/img_2.webp",
+        "scene1": "./assets/amazon/alphabet-letters/img_3.webp",
+        "scene2": "./assets/amazon/alphabet-letters/img_4.webp"
       },
       "description": "Ready-to-ship Alphabet Embroidered Patches (Style #2) (XY-N1106) from our Letters & Personalisation collection. Crafted with heat-applied finish, sized at Approx. 7.0 × 6.5 cm (2.75\" × 2.55\"). Ideal for denim jackets, baseball caps, canvas totes, backpacks, and DIY apparel customization."
     },
@@ -2104,12 +3392,12 @@ window.STORE_DATA = {
       "lifestyleType": "Baseball Cap Scene",
       "badge": null,
       "shopifyVariantId": "",
-      "image": "./assets/products/xy-0360_display.webp",
+      "image": "./assets/amazon/mama-embroidered-patches/img_1.webp",
       "images": {
-        "display": "./assets/products/xy-0360_display.webp",
-        "size": "./assets/products/xy-0360_size.webp",
-        "scene1": "./assets/products/xy-0360_denim.webp",
-        "scene2": "./assets/products/xy-0360_lifestyle.webp"
+        "display": "./assets/amazon/mama-embroidered-patches/img_1.webp",
+        "size": "./assets/amazon/mama-embroidered-patches/img_2.webp",
+        "scene1": "./assets/amazon/mama-embroidered-patches/img_3.webp",
+        "scene2": "./assets/amazon/mama-embroidered-patches/img_4.webp"
       },
       "description": "Ready-to-ship No-Sew MAMA Patches – CLUB (XY-0360) from our Letters & Personalisation collection. Crafted with embroidery / adhesive backing finish, sized at 7.5 × 5.2 cm (2.95\" × 2.05\"). Ideal for denim jackets, baseball caps, canvas totes, backpacks, and DIY apparel customization."
     },
@@ -2188,12 +3476,12 @@ window.STORE_DATA = {
       "lifestyleType": "Baseball Cap Scene",
       "badge": "New Arrival",
       "shopifyVariantId": "",
-      "image": "./assets/products/xy-0369_display.webp",
+      "image": "./assets/amazon/gameday/img_1.webp",
       "images": {
-        "display": "./assets/products/xy-0369_display.webp",
-        "size": "./assets/products/xy-0369_size.webp",
-        "scene1": "./assets/products/xy-0369_denim.webp",
-        "scene2": "./assets/products/xy-0369_lifestyle.webp"
+        "display": "./assets/amazon/gameday/img_1.webp",
+        "size": "./assets/amazon/gameday/img_2.webp",
+        "scene1": "./assets/amazon/gameday/img_3.webp",
+        "scene2": "./assets/amazon/gameday/img_4.webp"
       },
       "description": "Ready-to-ship Football Mom Slogan Patches (Style #6) (XY-0369) from our Sports & Team collection. Crafted with embroidery / heat-applied / canvas base finish, sized at 6.8 cm (2.68\"). Ideal for denim jackets, baseball caps, canvas totes, backpacks, and DIY apparel customization."
     },
@@ -2210,7 +3498,7 @@ window.STORE_DATA = {
       "size": "7.4 cm (2.91\")",
       "sizeCm": "7.4 cm",
       "sizeIn": "2.91\"",
-      "weightG": 9.0,
+      "weightG": 9,
       "craft": "Heat-applied",
       "backing": "Iron-On (Heat Seal)",
       "lifestyleType": "Baseball Cap Scene",
@@ -2328,12 +3616,12 @@ window.STORE_DATA = {
       "lifestyleType": "Baseball Cap Scene",
       "badge": null,
       "shopifyVariantId": "",
-      "image": "./assets/products/xy-n1156_display.webp",
+      "image": "./assets/amazon/gameday/img_1.webp",
       "images": {
-        "display": "./assets/products/xy-n1156_display.webp",
-        "size": "./assets/products/xy-n1156_size.webp",
-        "scene1": "./assets/products/xy-n1156_denim.webp",
-        "scene2": "./assets/products/xy-n1156_lifestyle.webp"
+        "display": "./assets/amazon/gameday/img_1.webp",
+        "size": "./assets/amazon/gameday/img_2.webp",
+        "scene1": "./assets/amazon/gameday/img_3.webp",
+        "scene2": "./assets/amazon/gameday/img_4.webp"
       },
       "description": "Ready-to-ship Canada Football 2026 Collection (Style #2) (XY-N1156) from our Sports & Team collection. Crafted with heat-applied finish, sized at 7 × 7.2 cm (2.76\" × 2.83\"). Ideal for denim jackets, baseball caps, canvas totes, backpacks, and DIY apparel customization."
     },
@@ -2412,12 +3700,12 @@ window.STORE_DATA = {
       "lifestyleType": "Baseball Cap Scene",
       "badge": null,
       "shopifyVariantId": "",
-      "image": "./assets/products/xy-0370_display.webp",
+      "image": "./assets/amazon/gameday/img_1.webp",
       "images": {
-        "display": "./assets/products/xy-0370_display.webp",
-        "size": "./assets/products/xy-0370_size.webp",
-        "scene1": "./assets/products/xy-0370_denim.webp",
-        "scene2": "./assets/products/xy-0370_lifestyle.webp"
+        "display": "./assets/amazon/gameday/img_1.webp",
+        "size": "./assets/amazon/gameday/img_2.webp",
+        "scene1": "./assets/amazon/gameday/img_3.webp",
+        "scene2": "./assets/amazon/gameday/img_4.webp"
       },
       "description": "Ready-to-ship Football Mom Slogan Patches (Style #1) (XY-0370) from our Sports & Team collection. Crafted with embroidery / heat-applied / canvas base finish, sized at 6.5 cm (2.56\"). Ideal for denim jackets, baseball caps, canvas totes, backpacks, and DIY apparel customization."
     },
@@ -2552,12 +3840,12 @@ window.STORE_DATA = {
       "lifestyleType": "Baseball Cap Scene",
       "badge": null,
       "shopifyVariantId": "",
-      "image": "./assets/products/xy-n1161_display.webp",
+      "image": "./assets/amazon/gameday/img_1.webp",
       "images": {
-        "display": "./assets/products/xy-n1161_display.webp",
-        "size": "./assets/products/xy-n1161_size.webp",
-        "scene1": "./assets/products/xy-n1161_denim.webp",
-        "scene2": "./assets/products/xy-n1161_lifestyle.webp"
+        "display": "./assets/amazon/gameday/img_1.webp",
+        "size": "./assets/amazon/gameday/img_2.webp",
+        "scene1": "./assets/amazon/gameday/img_3.webp",
+        "scene2": "./assets/amazon/gameday/img_4.webp"
       },
       "description": "Ready-to-ship Canada Football 2026 Collection (Style #7) (XY-N1161) from our Sports & Team collection. Crafted with heat-applied finish, sized at 7.2 × 4.5 cm (2.83\" × 1.77\"). Ideal for denim jackets, baseball caps, canvas totes, backpacks, and DIY apparel customization."
     },
@@ -2608,12 +3896,12 @@ window.STORE_DATA = {
       "lifestyleType": "Baseball Cap Scene",
       "badge": null,
       "shopifyVariantId": "",
-      "image": "./assets/products/xy-0371_display.webp",
+      "image": "./assets/amazon/gameday/img_1.webp",
       "images": {
-        "display": "./assets/products/xy-0371_display.webp",
-        "size": "./assets/products/xy-0371_size.webp",
-        "scene1": "./assets/products/xy-0371_denim.webp",
-        "scene2": "./assets/products/xy-0371_lifestyle.webp"
+        "display": "./assets/amazon/gameday/img_1.webp",
+        "size": "./assets/amazon/gameday/img_2.webp",
+        "scene1": "./assets/amazon/gameday/img_3.webp",
+        "scene2": "./assets/amazon/gameday/img_4.webp"
       },
       "description": "Ready-to-ship Football Mom Slogan Patches (Style #2) (XY-0371) from our Sports & Team collection. Crafted with embroidery / heat-applied / canvas base finish, sized at 6 cm (2.36\"). Ideal for denim jackets, baseball caps, canvas totes, backpacks, and DIY apparel customization."
     },
@@ -2832,12 +4120,12 @@ window.STORE_DATA = {
       "lifestyleType": "Baseball Cap Scene",
       "badge": null,
       "shopifyVariantId": "",
-      "image": "./assets/products/xy-n828_display.webp",
+      "image": "./assets/amazon/rhinestone-bow-patches/img_1.webp",
       "images": {
-        "display": "./assets/products/xy-n828_display.webp",
-        "size": "./assets/products/xy-n828_size.webp",
-        "scene1": "./assets/products/xy-n828_denim.webp",
-        "scene2": "./assets/products/xy-n828_lifestyle.webp"
+        "display": "./assets/amazon/rhinestone-bow-patches/img_1.webp",
+        "size": "./assets/amazon/rhinestone-bow-patches/img_2.webp",
+        "scene1": "./assets/amazon/rhinestone-bow-patches/img_3.webp",
+        "scene2": "./assets/amazon/rhinestone-bow-patches/img_4.webp"
       },
       "description": "Ready-to-ship Rhinestone Heart Patches (Style #1) (XY-N828) from our Rhinestone & Special Craft collection. Crafted with heat-applied finish, sized at 5.5 cm (2.17\"). Ideal for denim jackets, baseball caps, canvas totes, backpacks, and DIY apparel customization."
     },
@@ -2888,12 +4176,12 @@ window.STORE_DATA = {
       "lifestyleType": "Canvas Tote Scene",
       "badge": null,
       "shopifyVariantId": "",
-      "image": "./assets/products/xy-0445_display.webp",
+      "image": "./assets/amazon/rhinestone-bow-patches/img_1.webp",
       "images": {
-        "display": "./assets/products/xy-0445_display.webp",
-        "size": "./assets/products/xy-0445_size.webp",
-        "scene1": "./assets/products/xy-0445_denim.webp",
-        "scene2": "./assets/products/xy-0445_lifestyle.webp"
+        "display": "./assets/amazon/rhinestone-bow-patches/img_1.webp",
+        "size": "./assets/amazon/rhinestone-bow-patches/img_2.webp",
+        "scene1": "./assets/amazon/rhinestone-bow-patches/img_3.webp",
+        "scene2": "./assets/amazon/rhinestone-bow-patches/img_4.webp"
       },
       "description": "Ready-to-ship Trouble Maker Rhinestone Transfer – Troublemaker/Black & white (XY-0445) from our Rhinestone & Special Craft collection. Crafted with heat-applied finish, sized at Approx. 7.0 × 6.5 cm (2.75\" × 2.55\"). Ideal for denim jackets, baseball caps, canvas totes, backpacks, and DIY apparel customization."
     },
@@ -2916,12 +4204,12 @@ window.STORE_DATA = {
       "lifestyleType": "Canvas Tote Scene",
       "badge": null,
       "shopifyVariantId": "",
-      "image": "./assets/products/xy-n1168_display.webp",
+      "image": "./assets/amazon/rhinestone-bow-patches/img_1.webp",
       "images": {
-        "display": "./assets/products/xy-n1168_display.webp",
-        "size": "./assets/products/xy-n1168_size.webp",
-        "scene1": "./assets/products/xy-n1168_denim.webp",
-        "scene2": "./assets/products/xy-n1168_lifestyle.webp"
+        "display": "./assets/amazon/rhinestone-bow-patches/img_1.webp",
+        "size": "./assets/amazon/rhinestone-bow-patches/img_2.webp",
+        "scene1": "./assets/amazon/rhinestone-bow-patches/img_3.webp",
+        "scene2": "./assets/amazon/rhinestone-bow-patches/img_4.webp"
       },
       "description": "Ready-to-ship Heart & Letter Rhinestone Patch (Style #1) (XY-N1168) from our Rhinestone & Special Craft collection. Crafted with rhinestones / heat-applied finish, sized at 14.5 × 5 cm (5.71\" × 1.97\"). Ideal for denim jackets, baseball caps, canvas totes, backpacks, and DIY apparel customization."
     },
@@ -2944,12 +4232,12 @@ window.STORE_DATA = {
       "lifestyleType": "Canvas Tote Scene",
       "badge": "New Arrival",
       "shopifyVariantId": "",
-      "image": "./assets/products/xy-n1169_display.webp",
+      "image": "./assets/amazon/rhinestone-bow-patches/img_1.webp",
       "images": {
-        "display": "./assets/products/xy-n1169_display.webp",
-        "size": "./assets/products/xy-n1169_size.webp",
-        "scene1": "./assets/products/xy-n1169_denim.webp",
-        "scene2": "./assets/products/xy-n1169_lifestyle.webp"
+        "display": "./assets/amazon/rhinestone-bow-patches/img_1.webp",
+        "size": "./assets/amazon/rhinestone-bow-patches/img_2.webp",
+        "scene1": "./assets/amazon/rhinestone-bow-patches/img_3.webp",
+        "scene2": "./assets/amazon/rhinestone-bow-patches/img_4.webp"
       },
       "description": "Ready-to-ship Rhinestone Lettering Patches (Style #1) (XY-N1169) from our Rhinestone & Special Craft collection. Crafted with heat-applied finish, sized at 6.3 cm (2.48\"). Ideal for denim jackets, baseball caps, canvas totes, backpacks, and DIY apparel customization."
     },
@@ -2994,7 +4282,7 @@ window.STORE_DATA = {
       "size": "4.4 × 6.2 cm (1.73\" × 2.44\")",
       "sizeCm": "4.4 × 6.2 cm",
       "sizeIn": "1.73\" × 2.44\"",
-      "weightG": 1.0,
+      "weightG": 1,
       "craft": "Embroidery / Heat-applied",
       "backing": "Iron-On (Heat Seal)",
       "lifestyleType": "Canvas Tote Scene",
@@ -3168,12 +4456,12 @@ window.STORE_DATA = {
       "lifestyleType": "Canvas Tote Scene",
       "badge": null,
       "shopifyVariantId": "",
-      "image": "./assets/products/xy-0603_display.webp",
+      "image": "./assets/amazon/ocean-life-beach-girl-patches/img_1.webp",
       "images": {
-        "display": "./assets/products/xy-0603_display.webp",
-        "size": "./assets/products/xy-0603_size.webp",
-        "scene1": "./assets/products/xy-0603_denim.webp",
-        "scene2": "./assets/products/xy-0603_lifestyle.webp"
+        "display": "./assets/amazon/ocean-life-beach-girl-patches/img_1.webp",
+        "size": "./assets/amazon/ocean-life-beach-girl-patches/img_2.webp",
+        "scene1": "./assets/amazon/ocean-life-beach-girl-patches/img_3.webp",
+        "scene2": "./assets/amazon/ocean-life-beach-girl-patches/img_4.webp"
       },
       "description": "Ready-to-ship ALOHA Beach & Surf Collection (Style #2) (XY-0603) from our Animals, Nature & Life collection. Crafted with embroidery / heat-applied finish, sized at 4.9 cm (1.93\"). Ideal for denim jackets, baseball caps, canvas totes, backpacks, and DIY apparel customization."
     },
@@ -3224,12 +4512,12 @@ window.STORE_DATA = {
       "lifestyleType": "Canvas Tote Scene",
       "badge": null,
       "shopifyVariantId": "",
-      "image": "./assets/products/xy-0542_display.webp",
+      "image": "./assets/amazon/cute-frog/img_1.webp",
       "images": {
-        "display": "./assets/products/xy-0542_display.webp",
-        "size": "./assets/products/xy-0542_size.webp",
-        "scene1": "./assets/products/xy-0542_denim.webp",
-        "scene2": "./assets/products/xy-0542_lifestyle.webp"
+        "display": "./assets/amazon/cute-frog/img_1.webp",
+        "size": "./assets/amazon/cute-frog/img_2.webp",
+        "scene1": "./assets/amazon/cute-frog/img_3.webp",
+        "scene2": "./assets/amazon/cute-frog/img_4.webp"
       },
       "description": "Ready-to-ship Cartoon Monster Collection (Style #1) (XY-0542) from our Animals, Nature & Life collection. Crafted with embroidery / heat-applied finish, sized at 7 × 7.7 cm (2.76\" × 3.03\"). Ideal for denim jackets, baseball caps, canvas totes, backpacks, and DIY apparel customization."
     },
@@ -3308,12 +4596,12 @@ window.STORE_DATA = {
       "lifestyleType": "Canvas Tote Scene",
       "badge": null,
       "shopifyVariantId": "",
-      "image": "./assets/products/xy-n1262_display.webp",
+      "image": "./assets/amazon/cute-frog/img_1.webp",
       "images": {
-        "display": "./assets/products/xy-n1262_display.webp",
-        "size": "./assets/products/xy-n1262_size.webp",
-        "scene1": "./assets/products/xy-n1262_denim.webp",
-        "scene2": "./assets/products/xy-n1262_lifestyle.webp"
+        "display": "./assets/amazon/cute-frog/img_1.webp",
+        "size": "./assets/amazon/cute-frog/img_2.webp",
+        "scene1": "./assets/amazon/cute-frog/img_3.webp",
+        "scene2": "./assets/amazon/cute-frog/img_4.webp"
       },
       "description": "Ready-to-ship Cute Cartoon Dinosaur Collection (Style #1) (XY-N1262) from our Animals, Nature & Life collection. Crafted with heat-applied finish, sized at 5.5 cm (2.17\"). Ideal for denim jackets, baseball caps, canvas totes, backpacks, and DIY apparel customization."
     },
@@ -3560,12 +4848,12 @@ window.STORE_DATA = {
       "lifestyleType": "Baseball Cap Scene",
       "badge": null,
       "shopifyVariantId": "",
-      "image": "./assets/products/xy-n1249_display.webp",
+      "image": "./assets/amazon/dinosaur-embroidered-patches/img_1.webp",
       "images": {
-        "display": "./assets/products/xy-n1249_display.webp",
-        "size": "./assets/products/xy-n1249_size.webp",
-        "scene1": "./assets/products/xy-n1249_denim.webp",
-        "scene2": "./assets/products/xy-n1249_lifestyle.webp"
+        "display": "./assets/amazon/dinosaur-embroidered-patches/img_1.webp",
+        "size": "./assets/amazon/dinosaur-embroidered-patches/img_2.webp",
+        "scene1": "./assets/amazon/dinosaur-embroidered-patches/img_3.webp",
+        "scene2": "./assets/amazon/dinosaur-embroidered-patches/img_4.webp"
       },
       "description": "Ready-to-ship Playful Dinosaur Collection (Style #1) (XY-N1249) from our Animals, Nature & Life collection. Crafted with heat-applied finish, sized at Approx. 7.0 × 6.5 cm (2.75\" × 2.55\"). Ideal for denim jackets, baseball caps, canvas totes, backpacks, and DIY apparel customization."
     },
@@ -3616,12 +4904,12 @@ window.STORE_DATA = {
       "lifestyleType": "Canvas Tote Scene",
       "badge": null,
       "shopifyVariantId": "",
-      "image": "./assets/products/xy-n1199_display.webp",
+      "image": "./assets/amazon/cactus-desert/img_1.webp",
       "images": {
-        "display": "./assets/products/xy-n1199_display.webp",
-        "size": "./assets/products/xy-n1199_size.webp",
-        "scene1": "./assets/products/xy-n1199_denim.webp",
-        "scene2": "./assets/products/xy-n1199_lifestyle.webp"
+        "display": "./assets/amazon/cactus-desert/img_1.webp",
+        "size": "./assets/amazon/cactus-desert/img_2.webp",
+        "scene1": "./assets/amazon/cactus-desert/img_3.webp",
+        "scene2": "./assets/amazon/cactus-desert/img_4.webp"
       },
       "description": "Ready-to-ship Plant & Insect Patches (Style #1) (XY-N1199) from our Animals, Nature & Life collection. Crafted with heat-applied finish, sized at 8.5 × 8 cm (3.35\" × 3.15\"). Ideal for denim jackets, baseball caps, canvas totes, backpacks, and DIY apparel customization."
     },
@@ -3834,7 +5122,7 @@ window.STORE_DATA = {
       "size": "6.5 cm (2.56\")",
       "sizeCm": "6.5 cm",
       "sizeIn": "2.56\"",
-      "weightG": 1.0,
+      "weightG": 1,
       "craft": "Heat-applied",
       "backing": "Iron-On (Heat Seal)",
       "lifestyleType": "Canvas Tote Scene",
@@ -3952,12 +5240,12 @@ window.STORE_DATA = {
       "lifestyleType": "Baseball Cap Scene",
       "badge": "New Arrival",
       "shopifyVariantId": "",
-      "image": "./assets/products/xy-n1052_display.webp",
+      "image": "./assets/amazon/blue-denim-western/img_1.webp",
       "images": {
-        "display": "./assets/products/xy-n1052_display.webp",
-        "size": "./assets/products/xy-n1052_size.webp",
-        "scene1": "./assets/products/xy-n1052_denim.webp",
-        "scene2": "./assets/products/xy-n1052_lifestyle.webp"
+        "display": "./assets/amazon/blue-denim-western/img_1.webp",
+        "size": "./assets/amazon/blue-denim-western/img_2.webp",
+        "scene1": "./assets/amazon/blue-denim-western/img_3.webp",
+        "scene2": "./assets/amazon/blue-denim-western/img_4.webp"
       },
       "description": "Ready-to-ship Western Cowgirl Collection (Style #1) (XY-N1052) from our Western & Cowgirl collection. Crafted with heat-applied finish, sized at 6.2 × 7.3 cm (2.44\" × 2.87\"). Ideal for denim jackets, baseball caps, canvas totes, backpacks, and DIY apparel customization."
     },
@@ -3980,12 +5268,12 @@ window.STORE_DATA = {
       "lifestyleType": "Baseball Cap Scene",
       "badge": null,
       "shopifyVariantId": "",
-      "image": "./assets/products/xy-n1069_display.webp",
+      "image": "./assets/amazon/blue-denim-western/img_1.webp",
       "images": {
-        "display": "./assets/products/xy-n1069_display.webp",
-        "size": "./assets/products/xy-n1069_size.webp",
-        "scene1": "./assets/products/xy-n1069_denim.webp",
-        "scene2": "./assets/products/xy-n1069_lifestyle.webp"
+        "display": "./assets/amazon/blue-denim-western/img_1.webp",
+        "size": "./assets/amazon/blue-denim-western/img_2.webp",
+        "scene1": "./assets/amazon/blue-denim-western/img_3.webp",
+        "scene2": "./assets/amazon/blue-denim-western/img_4.webp"
       },
       "description": "Ready-to-ship Western Cowboy Collection (Style #1) (XY-N1069) from our Western & Cowgirl collection. Crafted with heat-applied finish, sized at 7 × 7.2 cm (2.76\" × 2.83\"). Ideal for denim jackets, baseball caps, canvas totes, backpacks, and DIY apparel customization."
     },
@@ -4008,12 +5296,12 @@ window.STORE_DATA = {
       "lifestyleType": "Baseball Cap Scene",
       "badge": null,
       "shopifyVariantId": "",
-      "image": "./assets/products/xy-n867_display.webp",
+      "image": "./assets/amazon/blue-denim-western/img_1.webp",
       "images": {
-        "display": "./assets/products/xy-n867_display.webp",
-        "size": "./assets/products/xy-n867_size.webp",
-        "scene1": "./assets/products/xy-n867_denim.webp",
-        "scene2": "./assets/products/xy-n867_lifestyle.webp"
+        "display": "./assets/amazon/blue-denim-western/img_1.webp",
+        "size": "./assets/amazon/blue-denim-western/img_2.webp",
+        "scene1": "./assets/amazon/blue-denim-western/img_3.webp",
+        "scene2": "./assets/amazon/blue-denim-western/img_4.webp"
       },
       "description": "Ready-to-ship Sweetheart Western Collection (Style #1) (XY-N867) from our Western & Cowgirl collection. Crafted with heat-applied finish, sized at 6.8 × 2.5 cm (2.68\" × 0.98\"). Ideal for denim jackets, baseball caps, canvas totes, backpacks, and DIY apparel customization."
     },
@@ -4036,12 +5324,12 @@ window.STORE_DATA = {
       "lifestyleType": "Baseball Cap Scene",
       "badge": null,
       "shopifyVariantId": "",
-      "image": "./assets/products/xy-n959_display.webp",
+      "image": "./assets/amazon/blue-denim-western/img_1.webp",
       "images": {
-        "display": "./assets/products/xy-n959_display.webp",
-        "size": "./assets/products/xy-n959_size.webp",
-        "scene1": "./assets/products/xy-n959_denim.webp",
-        "scene2": "./assets/products/xy-n959_lifestyle.webp"
+        "display": "./assets/amazon/blue-denim-western/img_1.webp",
+        "size": "./assets/amazon/blue-denim-western/img_2.webp",
+        "scene1": "./assets/amazon/blue-denim-western/img_3.webp",
+        "scene2": "./assets/amazon/blue-denim-western/img_4.webp"
       },
       "description": "Ready-to-ship Vintage Western Cattle Skull Patches (Style #1) (XY-N959) from our Western & Cowgirl collection. Crafted with heat-applied finish, sized at 8.2 cm (3.23\"). Ideal for denim jackets, baseball caps, canvas totes, backpacks, and DIY apparel customization."
     },
@@ -4064,12 +5352,12 @@ window.STORE_DATA = {
       "lifestyleType": "Baseball Cap Scene",
       "badge": null,
       "shopifyVariantId": "",
-      "image": "./assets/products/xy-n1083_display.webp",
+      "image": "./assets/amazon/blue-denim-western/img_1.webp",
       "images": {
-        "display": "./assets/products/xy-n1083_display.webp",
-        "size": "./assets/products/xy-n1083_size.webp",
-        "scene1": "./assets/products/xy-n1083_denim.webp",
-        "scene2": "./assets/products/xy-n1083_lifestyle.webp"
+        "display": "./assets/amazon/blue-denim-western/img_1.webp",
+        "size": "./assets/amazon/blue-denim-western/img_2.webp",
+        "scene1": "./assets/amazon/blue-denim-western/img_3.webp",
+        "scene2": "./assets/amazon/blue-denim-western/img_4.webp"
       },
       "description": "Ready-to-ship Vintage Western Fringe Patches (Style #2) (XY-N1083) from our Western & Cowgirl collection. Crafted with sew-on finish, sized at 20 × 21 cm (7.87\" × 8.27\"). Ideal for denim jackets, baseball caps, canvas totes, backpacks, and DIY apparel customization."
     },
@@ -4120,12 +5408,12 @@ window.STORE_DATA = {
       "lifestyleType": "Baseball Cap Scene",
       "badge": null,
       "shopifyVariantId": "",
-      "image": "./assets/products/xy-0707_display.webp",
+      "image": "./assets/amazon/blue-denim-western/img_1.webp",
       "images": {
-        "display": "./assets/products/xy-0707_display.webp",
-        "size": "./assets/products/xy-0707_size.webp",
-        "scene1": "./assets/products/xy-0707_denim.webp",
-        "scene2": "./assets/products/xy-0707_lifestyle.webp"
+        "display": "./assets/amazon/blue-denim-western/img_1.webp",
+        "size": "./assets/amazon/blue-denim-western/img_2.webp",
+        "scene1": "./assets/amazon/blue-denim-western/img_3.webp",
+        "scene2": "./assets/amazon/blue-denim-western/img_4.webp"
       },
       "description": "Ready-to-ship Y'ALL Pink Cowboy Boot Patch (XY-0707) from our Western & Cowgirl collection. Crafted with embroidery / heat-applied finish, sized at 8 × 4.8 cm (3.15\" × 1.89\"). Ideal for denim jackets, baseball caps, canvas totes, backpacks, and DIY apparel customization."
     },
@@ -4148,12 +5436,12 @@ window.STORE_DATA = {
       "lifestyleType": "Baseball Cap Scene",
       "badge": null,
       "shopifyVariantId": "",
-      "image": "./assets/products/su-0002_display.webp",
+      "image": "./assets/amazon/blue-denim-western/img_1.webp",
       "images": {
-        "display": "./assets/products/su-0002_display.webp",
-        "size": "./assets/products/su-0002_size.webp",
-        "scene1": "./assets/products/su-0002_denim.webp",
-        "scene2": "./assets/products/su-0002_lifestyle.webp"
+        "display": "./assets/amazon/blue-denim-western/img_1.webp",
+        "size": "./assets/amazon/blue-denim-western/img_2.webp",
+        "scene1": "./assets/amazon/blue-denim-western/img_3.webp",
+        "scene2": "./assets/amazon/blue-denim-western/img_4.webp"
       },
       "description": "Ready-to-ship Cowgirl Slogan Patch (SU-0002) from our Western & Cowgirl collection. Crafted with embroidery / heat-applied finish, sized at 7.6 cm (2.99\"). Ideal for denim jackets, baseball caps, canvas totes, backpacks, and DIY apparel customization."
     },
@@ -4176,12 +5464,12 @@ window.STORE_DATA = {
       "lifestyleType": "Baseball Cap Scene",
       "badge": null,
       "shopifyVariantId": "",
-      "image": "./assets/products/su-0003_display.webp",
+      "image": "./assets/amazon/blue-denim-western/img_1.webp",
       "images": {
-        "display": "./assets/products/su-0003_display.webp",
-        "size": "./assets/products/su-0003_size.webp",
-        "scene1": "./assets/products/su-0003_denim.webp",
-        "scene2": "./assets/products/su-0003_lifestyle.webp"
+        "display": "./assets/amazon/blue-denim-western/img_1.webp",
+        "size": "./assets/amazon/blue-denim-western/img_2.webp",
+        "scene1": "./assets/amazon/blue-denim-western/img_3.webp",
+        "scene2": "./assets/amazon/blue-denim-western/img_4.webp"
       },
       "description": "Ready-to-ship Cowgirl Social Club (SU-0003) from our Western & Cowgirl collection. Crafted with embroidery / heat-applied finish, sized at 7.5 cm (2.95\"). Ideal for denim jackets, baseball caps, canvas totes, backpacks, and DIY apparel customization."
     },
@@ -4232,12 +5520,12 @@ window.STORE_DATA = {
       "lifestyleType": "Baseball Cap Scene",
       "badge": null,
       "shopifyVariantId": "",
-      "image": "./assets/products/su-0007_display.webp",
+      "image": "./assets/amazon/blue-denim-western/img_1.webp",
       "images": {
-        "display": "./assets/products/su-0007_display.webp",
-        "size": "./assets/products/su-0007_size.webp",
-        "scene1": "./assets/products/su-0007_denim.webp",
-        "scene2": "./assets/products/su-0007_lifestyle.webp"
+        "display": "./assets/amazon/blue-denim-western/img_1.webp",
+        "size": "./assets/amazon/blue-denim-western/img_2.webp",
+        "scene1": "./assets/amazon/blue-denim-western/img_3.webp",
+        "scene2": "./assets/amazon/blue-denim-western/img_4.webp"
       },
       "description": "Ready-to-ship Red Western Boot (SU-0007) from our Western & Cowgirl collection. Crafted with embroidery / heat-applied finish, sized at 7.2 × 7.6 cm (2.83\" × 2.99\"). Ideal for denim jackets, baseball caps, canvas totes, backpacks, and DIY apparel customization."
     },
@@ -4260,12 +5548,12 @@ window.STORE_DATA = {
       "lifestyleType": "Baseball Cap Scene",
       "badge": null,
       "shopifyVariantId": "",
-      "image": "./assets/products/su-0008_display.webp",
+      "image": "./assets/amazon/blue-denim-western/img_1.webp",
       "images": {
-        "display": "./assets/products/su-0008_display.webp",
-        "size": "./assets/products/su-0008_size.webp",
-        "scene1": "./assets/products/su-0008_denim.webp",
-        "scene2": "./assets/products/su-0008_lifestyle.webp"
+        "display": "./assets/amazon/blue-denim-western/img_1.webp",
+        "size": "./assets/amazon/blue-denim-western/img_2.webp",
+        "scene1": "./assets/amazon/blue-denim-western/img_3.webp",
+        "scene2": "./assets/amazon/blue-denim-western/img_4.webp"
       },
       "description": "Ready-to-ship Cowboy Hat & Boot (SU-0008) from our Western & Cowgirl collection. Crafted with embroidery / heat-applied finish, sized at 7.5 × 8 cm (2.95\" × 3.15\"). Ideal for denim jackets, baseball caps, canvas totes, backpacks, and DIY apparel customization."
     },
@@ -4288,12 +5576,12 @@ window.STORE_DATA = {
       "lifestyleType": "Baseball Cap Scene",
       "badge": null,
       "shopifyVariantId": "",
-      "image": "./assets/products/su-0049_display.webp",
+      "image": "./assets/amazon/blue-denim-western/img_1.webp",
       "images": {
-        "display": "./assets/products/su-0049_display.webp",
-        "size": "./assets/products/su-0049_size.webp",
-        "scene1": "./assets/products/su-0049_denim.webp",
-        "scene2": "./assets/products/su-0049_lifestyle.webp"
+        "display": "./assets/amazon/blue-denim-western/img_1.webp",
+        "size": "./assets/amazon/blue-denim-western/img_2.webp",
+        "scene1": "./assets/amazon/blue-denim-western/img_3.webp",
+        "scene2": "./assets/amazon/blue-denim-western/img_4.webp"
       },
       "description": "Ready-to-ship Boots, Bling & Cowgirl Things (SU-0049) from our Western & Cowgirl collection. Crafted with embroidery / heat-applied finish, sized at Approx. 7.0 × 6.5 cm (2.75\" × 2.55\"). Ideal for denim jackets, baseball caps, canvas totes, backpacks, and DIY apparel customization."
     },
@@ -4316,12 +5604,12 @@ window.STORE_DATA = {
       "lifestyleType": "Baseball Cap Scene",
       "badge": null,
       "shopifyVariantId": "",
-      "image": "./assets/products/xy-n1053_display.webp",
+      "image": "./assets/amazon/blue-denim-western/img_1.webp",
       "images": {
-        "display": "./assets/products/xy-n1053_display.webp",
-        "size": "./assets/products/xy-n1053_size.webp",
-        "scene1": "./assets/products/xy-n1053_denim.webp",
-        "scene2": "./assets/products/xy-n1053_lifestyle.webp"
+        "display": "./assets/amazon/blue-denim-western/img_1.webp",
+        "size": "./assets/amazon/blue-denim-western/img_2.webp",
+        "scene1": "./assets/amazon/blue-denim-western/img_3.webp",
+        "scene2": "./assets/amazon/blue-denim-western/img_4.webp"
       },
       "description": "Ready-to-ship Western Cowgirl Collection (Style #2) (XY-N1053) from our Western & Cowgirl collection. Crafted with heat-applied finish, sized at 5 × 7 cm (1.97\" × 2.76\"). Ideal for denim jackets, baseball caps, canvas totes, backpacks, and DIY apparel customization."
     },
@@ -4344,12 +5632,12 @@ window.STORE_DATA = {
       "lifestyleType": "Baseball Cap Scene",
       "badge": null,
       "shopifyVariantId": "",
-      "image": "./assets/products/xy-n1070_display.webp",
+      "image": "./assets/amazon/blue-denim-western/img_1.webp",
       "images": {
-        "display": "./assets/products/xy-n1070_display.webp",
-        "size": "./assets/products/xy-n1070_size.webp",
-        "scene1": "./assets/products/xy-n1070_denim.webp",
-        "scene2": "./assets/products/xy-n1070_lifestyle.webp"
+        "display": "./assets/amazon/blue-denim-western/img_1.webp",
+        "size": "./assets/amazon/blue-denim-western/img_2.webp",
+        "scene1": "./assets/amazon/blue-denim-western/img_3.webp",
+        "scene2": "./assets/amazon/blue-denim-western/img_4.webp"
       },
       "description": "Ready-to-ship Western Cowboy Collection (Style #2) (XY-N1070) from our Western & Cowgirl collection. Crafted with heat-applied finish, sized at 7 × 5.5 cm (2.76\" × 2.17\"). Ideal for denim jackets, baseball caps, canvas totes, backpacks, and DIY apparel customization."
     },
@@ -4372,12 +5660,12 @@ window.STORE_DATA = {
       "lifestyleType": "Baseball Cap Scene",
       "badge": null,
       "shopifyVariantId": "",
-      "image": "./assets/products/xy-n868_display.webp",
+      "image": "./assets/amazon/blue-denim-western/img_1.webp",
       "images": {
-        "display": "./assets/products/xy-n868_display.webp",
-        "size": "./assets/products/xy-n868_size.webp",
-        "scene1": "./assets/products/xy-n868_denim.webp",
-        "scene2": "./assets/products/xy-n868_lifestyle.webp"
+        "display": "./assets/amazon/blue-denim-western/img_1.webp",
+        "size": "./assets/amazon/blue-denim-western/img_2.webp",
+        "scene1": "./assets/amazon/blue-denim-western/img_3.webp",
+        "scene2": "./assets/amazon/blue-denim-western/img_4.webp"
       },
       "description": "Ready-to-ship Sweetheart Western Collection (Style #2) (XY-N868) from our Western & Cowgirl collection. Crafted with heat-applied finish, sized at 6.5 × 3.2 cm (2.56\" × 1.26\"). Ideal for denim jackets, baseball caps, canvas totes, backpacks, and DIY apparel customization."
     },
@@ -4400,12 +5688,12 @@ window.STORE_DATA = {
       "lifestyleType": "Baseball Cap Scene",
       "badge": null,
       "shopifyVariantId": "",
-      "image": "./assets/products/xy-n960_display.webp",
+      "image": "./assets/amazon/blue-denim-western/img_1.webp",
       "images": {
-        "display": "./assets/products/xy-n960_display.webp",
-        "size": "./assets/products/xy-n960_size.webp",
-        "scene1": "./assets/products/xy-n960_denim.webp",
-        "scene2": "./assets/products/xy-n960_lifestyle.webp"
+        "display": "./assets/amazon/blue-denim-western/img_1.webp",
+        "size": "./assets/amazon/blue-denim-western/img_2.webp",
+        "scene1": "./assets/amazon/blue-denim-western/img_3.webp",
+        "scene2": "./assets/amazon/blue-denim-western/img_4.webp"
       },
       "description": "Ready-to-ship Vintage Western Cattle Skull Patches (Style #2) (XY-N960) from our Western & Cowgirl collection. Crafted with heat-applied finish, sized at 8.2 cm (3.23\"). Ideal for denim jackets, baseball caps, canvas totes, backpacks, and DIY apparel customization."
     },
@@ -4428,12 +5716,12 @@ window.STORE_DATA = {
       "lifestyleType": "Baseball Cap Scene",
       "badge": null,
       "shopifyVariantId": "",
-      "image": "./assets/products/xy-n1084_display.webp",
+      "image": "./assets/amazon/blue-denim-western/img_1.webp",
       "images": {
-        "display": "./assets/products/xy-n1084_display.webp",
-        "size": "./assets/products/xy-n1084_size.webp",
-        "scene1": "./assets/products/xy-n1084_denim.webp",
-        "scene2": "./assets/products/xy-n1084_lifestyle.webp"
+        "display": "./assets/amazon/blue-denim-western/img_1.webp",
+        "size": "./assets/amazon/blue-denim-western/img_2.webp",
+        "scene1": "./assets/amazon/blue-denim-western/img_3.webp",
+        "scene2": "./assets/amazon/blue-denim-western/img_4.webp"
       },
       "description": "Ready-to-ship Vintage Western Fringe Patches (Style #3) (XY-N1084) from our Western & Cowgirl collection. Crafted with sew-on finish, sized at 23 × 15.9 cm (9.06\" × 6.26\"). Ideal for denim jackets, baseball caps, canvas totes, backpacks, and DIY apparel customization."
     },
@@ -4512,12 +5800,12 @@ window.STORE_DATA = {
       "lifestyleType": "Baseball Cap Scene",
       "badge": null,
       "shopifyVariantId": "",
-      "image": "./assets/products/su-0045_display.webp",
+      "image": "./assets/amazon/sweet-spicy-girl-text/img_1.webp",
       "images": {
-        "display": "./assets/products/su-0045_display.webp",
-        "size": "./assets/products/su-0045_size.webp",
-        "scene1": "./assets/products/su-0045_denim.webp",
-        "scene2": "./assets/products/su-0045_lifestyle.webp"
+        "display": "./assets/amazon/sweet-spicy-girl-text/img_1.webp",
+        "size": "./assets/amazon/sweet-spicy-girl-text/img_2.webp",
+        "scene1": "./assets/amazon/sweet-spicy-girl-text/img_3.webp",
+        "scene2": "./assets/amazon/sweet-spicy-girl-text/img_4.webp"
       },
       "description": "Ready-to-ship Around & Find Out Slogan (SU-0045) from our Funny Slogans collection. Crafted with embroidery / heat-applied finish, sized at Approx. 7.0 × 6.5 cm (2.75\" × 2.55\"). Ideal for denim jackets, baseball caps, canvas totes, backpacks, and DIY apparel customization."
     },
@@ -4932,12 +6220,12 @@ window.STORE_DATA = {
       "lifestyleType": "Baseball Cap Scene",
       "badge": null,
       "shopifyVariantId": "",
-      "image": "./assets/products/su-0015_display.webp",
+      "image": "./assets/amazon/christian-lettering/img_1.webp",
       "images": {
-        "display": "./assets/products/su-0015_display.webp",
-        "size": "./assets/products/su-0015_size.webp",
-        "scene1": "./assets/products/su-0015_denim.webp",
-        "scene2": "./assets/products/su-0015_lifestyle.webp"
+        "display": "./assets/amazon/christian-lettering/img_1.webp",
+        "size": "./assets/amazon/christian-lettering/img_2.webp",
+        "scene1": "./assets/amazon/christian-lettering/img_3.webp",
+        "scene2": "./assets/amazon/christian-lettering/img_4.webp"
       },
       "description": "Ready-to-ship Just a Girl Who Loves Jesus (SU-0015) from our Faith & Quotes collection. Crafted with embroidery / heat-applied finish, sized at 7.8 × 5.2 cm (3.07\" × 2.05\"). Ideal for denim jackets, baseball caps, canvas totes, backpacks, and DIY apparel customization."
     },
@@ -4988,12 +6276,12 @@ window.STORE_DATA = {
       "lifestyleType": "Baseball Cap Scene",
       "badge": null,
       "shopifyVariantId": "",
-      "image": "./assets/products/su-0040_display.webp",
+      "image": "./assets/amazon/christian-lettering/img_1.webp",
       "images": {
-        "display": "./assets/products/su-0040_display.webp",
-        "size": "./assets/products/su-0040_size.webp",
-        "scene1": "./assets/products/su-0040_denim.webp",
-        "scene2": "./assets/products/su-0040_lifestyle.webp"
+        "display": "./assets/amazon/christian-lettering/img_1.webp",
+        "size": "./assets/amazon/christian-lettering/img_2.webp",
+        "scene1": "./assets/amazon/christian-lettering/img_3.webp",
+        "scene2": "./assets/amazon/christian-lettering/img_4.webp"
       },
       "description": "Ready-to-ship Jesus Is King (SU-0040) from our Faith & Quotes collection. Crafted with embroidery / heat-applied finish, sized at Approx. 7.0 × 6.5 cm (2.75\" × 2.55\"). Ideal for denim jackets, baseball caps, canvas totes, backpacks, and DIY apparel customization."
     },
@@ -5072,12 +6360,12 @@ window.STORE_DATA = {
       "lifestyleType": "Canvas Tote Scene",
       "badge": null,
       "shopifyVariantId": "",
-      "image": "./assets/products/su-0158_display.webp",
+      "image": "./assets/amazon/faith-christian-patches/img_1.webp",
       "images": {
-        "display": "./assets/products/su-0158_display.webp",
-        "size": "./assets/products/su-0158_size.webp",
-        "scene1": "./assets/products/su-0158_denim.webp",
-        "scene2": "./assets/products/su-0158_lifestyle.webp"
+        "display": "./assets/amazon/faith-christian-patches/img_1.webp",
+        "size": "./assets/amazon/faith-christian-patches/img_2.webp",
+        "scene1": "./assets/amazon/faith-christian-patches/img_3.webp",
+        "scene2": "./assets/amazon/faith-christian-patches/img_4.webp"
       },
       "description": "Ready-to-ship Faith Script Patch (SU-0158) from our Faith & Quotes collection. Crafted with embroidery / heat-applied finish, sized at 7.5 cm (2.95\"). Ideal for denim jackets, baseball caps, canvas totes, backpacks, and DIY apparel customization."
     },
